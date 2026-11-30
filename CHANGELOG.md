@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.2
+- Center examples
+
 ## 1.0.1
 - Clarify image licence
 

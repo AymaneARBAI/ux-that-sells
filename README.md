@@ -7,12 +7,12 @@
 
 ## Examples
 
-<p>
+<p align="center">
   <a href="skills/ux-that-sells/references/selling.md"><img src="assets/sizes.png" alt="Show every size" width="32%"></a>
   <a href="skills/ux-that-sells/references/checkout.md"><img src="assets/payment.png" alt="No more double payments" width="32%"></a>
   <a href="skills/ux-that-sells/references/forms.md"><img src="assets/labels.png" alt="Labels that never disappear" width="32%"></a>
 </p>
-<p>
+<p align="center">
   <a href="skills/ux-that-sells/references/selling.md"><img src="assets/delivery-date.png" alt="Promise a real date" width="32%"></a>
   <a href="skills/ux-that-sells/references/feedback.md"><img src="assets/confirmation.png" alt="Say what the button does" width="32%"></a>
   <a href="skills/ux-that-sells/references/navigation.md"><img src="assets/menu.png" alt="Menus that follow your hand" width="32%"></a>
