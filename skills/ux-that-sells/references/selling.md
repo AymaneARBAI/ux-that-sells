@@ -71,7 +71,47 @@
 - Say the concrete benefit and limit ("One message when it ships, nothing else").
 - Show your own small card first; open the system prompt only after a yes.
 - Make "Not now" equally easy, and keep a setting to change it later.
+- Keep another way to finish after a refusal (type the code, pick the city), with a link to the right settings screen.
 **Avoid:** Prompts on load, stacked prompts, re-asking every visit, vague "Stay updated", blocking the task.
 **Build:** Trigger `Notification.requestPermission()` only inside the click handler of your soft prompt. Store a dismissal date and do not ask again soon.
 **Check:** At the time of asking, can the person name what they gain? Is the task still possible after a refusal?
 **Evidence:** practice
+
+## SELL-07 — Start progress above zero, honestly
+**When:** Loyalty cards, onboarding checklists, profile completion, multi-step programs.
+**Problem:** An empty track shows only the distance left, so many people never take the first step.
+**Do:**
+- Credit something real at the start: a welcome stamp, the step they just finished.
+- Keep the remaining effort clear and unchanged by the credit.
+- Give the reason for the credit in a few words.
+- Show the next reward and how far away it is.
+**Avoid:** Padding the target while calling it a gift, fake percentages, progress that moves backward, streaks that punish.
+**Build:** A real list or `<progress>` with a text value ("2 of 8, 6 to go"); never rely on filled shapes alone. Store credits with their reason so support can explain them.
+**Check:** Compare the effort required with and without the credit: is it the same, and is that stated?
+**Evidence:** research · Nunes & Drèze (2006), "The Endowed Progress Effect", *Journal of Consumer Research* 32(4), 504-512. The design had equal effort in both groups; test the size of the effect on your own audience.
+
+## SELL-08 — Write the price with as little as possible
+**When:** Price tags, menus, plans, quotes.
+**Problem:** Empty decimals and filler words make an amount longer to read and to say, and it can feel larger.
+**Do:**
+- Drop decimals when they are zero, across the whole list.
+- Keep one currency mark, close to the amount.
+- Move conditions (per month, before tax) to a smaller line that stays adjacent.
+- Follow local grouping rules: long amounts must stay readable.
+**Avoid:** Hiding required tax, unit or period information; dropping real cents; removing the currency where several are possible.
+**Build:** `Intl.NumberFormat` with `trailingZeroDisplay: "stripIfInteger"`; a no-break space before the symbol where the locale uses one; make sure a screen reader hears amount, currency and period.
+**Check:** Read each price aloud: can any word or digit go without changing what is owed?
+**Evidence:** research · Coulter, Choi & Monroe (2012), "Comma N' cents in pricing", *Journal of Consumer Psychology* 22(3). Lab studies on commas and cents; test on your own store.
+
+## SELL-09 — Show the product before asking for an account
+**When:** Apps, marketplaces, tools and content that have something to show without personal data.
+**Problem:** A sign-in wall at launch asks for trust before giving any reason for it.
+**Do:**
+- Open on real content: browse, search, try, build a basket.
+- Ask at the first action that truly needs identity, and say why there.
+- Offer a guest path when the law and the task allow it (PAY-01).
+- Keep everything done so far after sign-in.
+**Avoid:** Walls on the first screen, a "skip" link nobody can find, losing the draft or basket at sign-up. When nothing exists without an account (banking), sign-in first is right, with a short explanation.
+**Build:** Anonymous session id merged on sign-in; return to the exact pending action; `autocomplete` on every credential field; passkeys where available.
+**Check:** Install fresh: how many useful things can someone do before the first form?
+**Evidence:** practice · Apple's [Managing accounts](https://developer.apple.com/design/human-interface-guidelines/managing-accounts) guidance also advises delaying sign-in.

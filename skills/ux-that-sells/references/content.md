@@ -47,3 +47,16 @@
 **Build:** WebVTT track from word-level timestamps; verify drift at the start, middle and end; let users turn it off and restyle.
 **Check:** Watch at normal speed with sound: does any word appear noticeably before or after it is spoken?
 **Evidence:** practice · captions are also an accessibility requirement (WCAG 1.2.2).
+
+## CONT-05 — Make the empty state a first step
+**When:** New accounts, no results, cleared lists, finished tasks.
+**Problem:** "Nothing here" is a dead end at the moment people need direction.
+**Do:**
+- Say what will appear here, in one sentence.
+- Offer one action that fills it, named with a verb.
+- Distinguish new, no result, all done and error: each needs its own text.
+- Keep text readable; an image supports, never replaces it.
+**Avoid:** Pale gray icon and no action, "OK" as the only button, jokes on errors, showing empty while still loading.
+**Build:** A heading, text and a real button; announce result changes with `role="status"`; show loading separately; keep filters visible with a clear-filters action.
+**Check:** Can a newcomer name what belongs here and how to add the first one?
+**Evidence:** practice

@@ -35,3 +35,103 @@
 **Build:** Foot curves with pseudo-elements and `radial-gradient(circle at 0 0, transparent var(--r), var(--panel) 0)`, or an SVG path; `corner-shape` where supported.
 **Check:** Zoom to 400%: is the outline one continuous line at every state?
 **Evidence:** practice
+
+## VIS-04 — In dark mode, closer means lighter
+**When:** Dark themes with cards, menus and sheets.
+**Problem:** A shadow can hardly darken an almost black surface, so layers merge.
+**Do:**
+- Step surfaces up in lightness: page, card, sheet.
+- Dim what is behind the front layer.
+- Add a faint border where two surfaces still merge.
+**Avoid:** Inverting the light theme, light text on glaring white blocks, neon glow as depth, many almost identical grays.
+**Build:** Surface tokens by elevation, `color-scheme: dark`; check 4.5:1 text on every surface, not just the page; respect increased contrast.
+**Check:** Squint at a screen with a menu open: can you name the front layer?
+**Evidence:** practice
+
+## VIS-05 — Separate with space before lines
+**When:** Dashboards, lists, account and detail pages.
+**Problem:** A frame inside a card inside a gray page adds edges without adding meaning.
+**Do:**
+- Remove one separator at a time; keep it only if grouping becomes unclear.
+- Use distance first, then a line between rows, then a surface for the one main block.
+- Align rows on a shared text edge.
+- Do not repeat a cue that is already visible.
+**Avoid:** Nested boxes, a border and a shadow on the same card, removing focus rings or field outlines, space so large that groups break.
+**Build:** Spacing scale with in-group clearly smaller than between-group; semantic headings and lists keep structure without visible rules.
+**Check:** Count the edges on the screen: can each be justified in five words?
+**Evidence:** practice
+
+## VIS-06 — Give changing digits one width
+**When:** Totals, timers, counters, tables, live prices.
+**Problem:** In many fonts digits have different widths, so a changing number shakes and columns miss each other.
+**Do:**
+- Use tabular figures where numbers change or stack.
+- Right-align amounts with the same number of decimals.
+- Reserve room for the longest value.
+**Avoid:** Monospaced text for whole paragraphs, centered amounts in columns, animating every update.
+**Build:** `font-variant-numeric: tabular-nums`; check the font supports it; announce a settled total, not each tick.
+**Check:** Count from 108 to 111: does anything beside the digits move?
+**Evidence:** practice
+
+## VIS-07 — A shadow is a height, not a decoration
+**When:** Cards, menus, floating buttons, dialogs.
+**Problem:** Darkening every shadow looks dirty, and a glow under a button lying on the page says nothing.
+**Do:**
+- Flat on the page or inside a card: no shadow.
+- Floating over content: lower and softer as it rises, not darker.
+- Combine a tight contact shadow with a wide soft one, tinted to the background.
+- Define two or three levels and reuse them.
+**Avoid:** Pure black shadows, colored glow on every button, one shadow for all heights, depth as the only separation.
+**Build:** Elevation tokens with two layers each; a transparent border for forced-colors mode; animate opacity of a pseudo-element, not blur. Dark themes: VIS-04.
+**Check:** Order the elements by height from the shadows alone: does it match how they behave?
+**Evidence:** practice
+
+## VIS-08 — Group first, then use three text sizes
+**When:** Product information, order cards, summaries.
+**Problem:** Packed lines in five sizes give no starting point.
+**Do:**
+- Put each label closer to its value than to its neighbor.
+- Leave clearly more space between groups.
+- Limit the block to three sizes: main fact, information, detail.
+- Cut words before shrinking text.
+**Avoid:** Pale gray for useful facts, many weights as decoration, centering long text, small targets.
+**Build:** Spacing tokens (for instance 4-8 inside, 24-32 between); body text near 16-17 px; contrast of at least 4.5:1; primary target of 44 px.
+**Check:** Cover all but the block for two seconds: what was read first, and was it the right thing?
+**Evidence:** standard · contrast threshold from WCAG 1.4.3; the rest is practice.
+
+## VIS-09 — Bars compare, lines follow time
+**When:** Dashboards, reports, store statistics.
+**Problem:** A line between unrelated categories draws a trend that does not exist.
+**Do:**
+- Separate things or few totals: bars from zero, sorted by value when order is free.
+- Many moments in order: a line, with gaps shown as gaps.
+- Write the takeaway and units next to the chart.
+**Avoid:** Truncated bars, smoothing that invents peaks, red for a normal difference, pie slices of similar size.
+**Build:** Accessible table or text summary, direct labels, patterns or labels besides color, keyboard access to points. Colors for gain and loss vary by market: make them a locale setting and add a sign or arrow.
+**Check:** Show it to someone for five seconds: do they state a trend or a comparison, and is that the true one?
+**Evidence:** practice
+
+## VIS-10 — Let words grow without breaking the layout
+**When:** Buttons, menus, cards and lists in several languages or text sizes.
+**Problem:** A row tuned to short words cuts them in another language, and two truncated buttons look alike.
+**Do:**
+- Let buttons wrap or stack when the text does not fit.
+- Let names take two lines instead of truncating the part that differs.
+- Test the longest language, large text and a narrow screen together.
+**Avoid:** Fixed heights on text, ellipsis on actions, text in images, shrinking the font to fit.
+**Build:** Flex wrap or a container query, `min-height` rather than `height`, logical properties, `lang` and `dir`, pseudo-localization in tests.
+**Check:** Double every label and set text to 200%: is each action still fully readable?
+**Evidence:** standard · WCAG 1.4.4 (resize text) and 1.4.12 (text spacing); W3C also documents [text expansion in translation](https://www.w3.org/International/articles/article-text-size).
+
+## VIS-11 — Make the photo serve the words
+**When:** Heroes, banners, cards with text over images.
+**Problem:** White text on a bright or busy area disappears, and the next photo will be worse.
+**Do:**
+- Darken or calm only the area under the text with a soft gradient.
+- Use a heavier, larger title before adding more overlay.
+- Place text on a quiet zone, with a focal point set per image.
+- When no crop works, put the text outside the photo.
+**Avoid:** Relying on one good photo, text baked into images, a thin font with a heavy shadow, a full black layer that kills the picture.
+**Build:** Gradient scrim behind live text, `object-position`, a solid fallback color, contrast measured at the brightest pixel under the text, both mobile and desktop crops.
+**Check:** Swap in the brightest photo you have: is every word still at 4.5:1 (3:1 for large text)?
+**Evidence:** standard · WCAG 1.4.3 contrast.

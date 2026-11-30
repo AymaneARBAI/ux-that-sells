@@ -88,3 +88,16 @@ starting points to tune by eye; every pattern needs a reduced-motion version.
 **Build:** The full sentence is in the DOM in reading order and words are revealed by opacity only, so assistive tech reads it normally.
 **Check:** Show it once and ask what they remember: is it the chosen word?
 **Evidence:** practice
+
+## MOT-08 — Finish the swipe people began
+**When:** Cards, sheets, carousels, swipe actions.
+**Problem:** A card that springs back after a clear gesture feels like refusal.
+**Do:**
+- Follow the finger one to one, with no delay.
+- Decide on distance or speed: a short fast flick counts.
+- Continue from the release speed; return smoothly when the intent was too small.
+- Offer a visible button for the same action, and undo if it removes something.
+**Avoid:** Distance-only thresholds, animations that block the next gesture, capturing vertical scroll, hidden swipe as the only way.
+**Build:** Pointer events with capture, `touch-action: pan-y`, velocity from the last 100 ms, transform only. Reduced motion: fade. Keyboard: the button.
+**Check:** Try slow long, short fast and hesitant gestures: does each end as intended?
+**Evidence:** practice

@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.1.0
+- 25 new rules: loyalty progress, short prices, sign-in timing, switches, dates, sliders, error timing, disabled buttons, sheets, pagination, settings, thumb reach, notifications, swipes, empty states, dark mode, shadows, spacing, digits, charts, growing text, text on photos
+
 ## 1.0.2
 - Center examples
 

@@ -40,7 +40,7 @@
 **When:** Dialogs before consequences: delete, cancel, send, publish.
 **Problem:** "Are you sure? Cancel / OK" makes people guess which button destroys what.
 **Do:**
-- Title names the object and act ("Delete this invoice?"); body gives the consequence.
+- Title names the object and act ("Delete this invoice?"); body gives the one consequence that matters, in a sentence.
 - Buttons repeat the verb ("Keep invoice" / "Delete invoice").
 - The safe or expected action is the clear primary; the destructive one looks different and sits apart.
 - Prefer undo (FB-05) when the act can be reversed.
@@ -108,4 +108,17 @@
 **Avoid:** Long flights, blocking input, celebrating before the save succeeds.
 **Build:** FLIP or the View Transitions API; animate transform only; about 300-500 ms. Reduced motion: highlight the destination.
 **Check:** Ask "where is it now?" right after the action: is the answer immediate?
+**Evidence:** practice
+
+## FB-10 — Keep a setting the moment it changes
+**When:** Preference switches and selects without a submit.
+**Problem:** Someone returns and finds the old value: trust in every other setting drops.
+**Do:**
+- Apply and save at once; confirm quietly, then let the note fade.
+- If saving fails, restore the true value and offer retry.
+- Show the same state on every screen and device.
+- Queue offline changes and label them as waiting.
+**Avoid:** A hidden save button, success before the server agrees without rollback, a modal for each switch, two places that disagree.
+**Build:** Optimistic update with rollback; one source of truth; version or timestamp to resolve conflicts; polite `role="status"`.
+**Check:** Change, leave at once, reopen on another device: is it the same?
 **Evidence:** practice

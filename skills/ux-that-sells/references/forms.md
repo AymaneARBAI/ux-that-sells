@@ -95,3 +95,78 @@
 **Build:** A pseudo-element: `.icon{position:relative}.icon::after{content:"";position:absolute;inset:-10px}`. Check that enlarged areas do not overlap.
 **Check:** Tap slightly off-center twenty times: how many reach the intended target?
 **Evidence:** practice · mobile keyboards are a well-known example of predictive hit areas.
+
+## FORM-09 — Switches act now, checkboxes wait
+**When:** Settings, consent, options in a form.
+**Problem:** A switch promises an immediate effect. In a form that is only sent later, nobody knows whether it counted.
+**Do:**
+- Switch: one setting, effective at once, no save button.
+- Checkbox: a yes that takes effect when the form is submitted; also multiple choice.
+- Label describes the on state and does not change with it.
+**Avoid:** Switches for legal consent, pre-checked consent, a switch followed by "Apply", labels that flip meaning.
+**Build:** `<button role="switch" aria-checked>` or `<input type="checkbox" switch>` with fallback; `<input type="checkbox">` in forms. On a failed save, move the switch back and say why.
+**Check:** After one tap, without touching anything else: is the effect already real?
+**Evidence:** practice
+
+## FORM-10 — Type known dates, pick undecided ones
+**When:** Birth dates, expiry dates, bookings, appointments.
+**Problem:** A calendar opened on the current month makes a person scroll back through decades for a date they know by heart.
+**Do:**
+- Known or written on a document: text entry with a visible format and automatic separators.
+- Still deciding: calendar with weekdays, unavailable days and price or capacity.
+- Accept both in ambiguous cases, and echo the date in words.
+**Avoid:** Calendar-only birth dates, month and day in an unstated order, year as a long wheel, clearing the field on error.
+**Build:** Birth date: one or three inputs, `inputmode="numeric"`, `autocomplete="bday"` (or `bday-day` etc.). Bookings: grid with arrow keys, `aria-selected`, an equivalent text field. Accept pasted dates and repeat them in full.
+**Check:** Enter a date from sixty years ago on a phone: count the gestures.
+**Evidence:** practice
+
+## FORM-11 — Show few options, search many
+**When:** Delivery modes, formats, titles, countries, categories.
+**Problem:** Two or three choices hidden in a menu cost extra taps and cannot be compared.
+**Do:**
+- Up to about five: show all as radios or cards with the detail that decides (price, date).
+- Many: a field with search, common values first, tolerant to spelling.
+- Preselect only when one answer is clearly common and harmless.
+**Avoid:** A dropdown for three items, a two-hundred-row wheel, hiding the cost until selection, a default that costs more.
+**Build:** `<fieldset>` with native radios and large labels. For many: combobox pattern with arrow keys, announced result count, `autocomplete="country-name"`.
+**Check:** Can people see all options and their consequences without opening anything?
+**Evidence:** practice
+
+## FORM-12 — Pair a slider with a field
+**When:** Budgets, loans, quantities, filters with exact values.
+**Problem:** A slider is good for exploring but skips the precise number someone came with.
+**Do:**
+- Show the result live while dragging.
+- Let people type the value; the thumb follows.
+- Accept values between the steps when the business allows it.
+- Show minimum and maximum, and explain a correction.
+**Avoid:** Slider-only money entry, silent rounding, tiny thumbs, a value hidden under the finger.
+**Build:** `<input type="range">` and a text input bound to one state; `inputmode="decimal"`; correct only on blur; `aria-valuetext` with the unit; arrow and Page keys.
+**Check:** Ask for an odd amount: is it reachable in one attempt, by touch and by keyboard?
+**Evidence:** practice
+
+## FORM-13 — Judge a field after it, not during it
+**When:** Email, phone, card, postcode and other formatted inputs.
+**Problem:** An error on the first character scolds someone who has not finished.
+**Do:**
+- Stay quiet while the first attempt is being typed.
+- Check on leaving the field; name what is missing and how to fix it.
+- Once an error is shown, recheck on every keystroke and clear it at once.
+- On submit, focus the first wrong field and keep every value.
+**Avoid:** Errors on empty focus, "Invalid" with no reason, color as the only sign, all-capital or oversized warnings, blocking the next field.
+**Build:** Validate on `blur` then `input`; `aria-invalid` with `aria-describedby`; `:user-invalid`; a polite live region. Known-length inputs (card number) can be checked when complete.
+**Check:** Type a correct value slowly: does red ever appear?
+**Evidence:** practice · agrees with Baymard's [inline validation](https://baymard.com/blog/inline-form-validation) guidance.
+
+## FORM-14 — A blocked button must say what is missing
+**When:** Any submit that can be unavailable.
+**Problem:** A gray button gives no reason, so people reread the form or leave.
+**Do:**
+- Prefer an enabled button that explains the missing item when pressed.
+- If it stays inactive, write the reason beside it.
+- Draw attention to the missing input once, gently.
+- Change the button visibly the moment the form is ready.
+**Avoid:** Silent disabled buttons, low-contrast text as the only clue, repeated shaking, listing errors before any attempt.
+**Build:** Keep it focusable with `aria-disabled="true"` and a described reason rather than `disabled`; on press, focus the missing field. Reduced motion: outline instead of pulse.
+**Check:** Leave one field empty and press: does the page name it within a second?
+**Evidence:** practice

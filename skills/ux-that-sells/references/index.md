@@ -1,6 +1,6 @@
 # Pattern index
 
-Generated from the pattern files. 52 patterns.
+Generated from the pattern files. 77 patterns.
 
 ## checkout.md
 
@@ -21,6 +21,7 @@ Generated from the pattern files. 52 patterns.
 | CONT-02 | One tap pauses, and shows that it paused | Video and audio players. | practice |
 | CONT-03 | Resume media where it was left | Feeds, courses, product videos, podcasts. | practice |
 | CONT-04 | Put words on screen when they are heard | Captions, narrated demos, karaoke text, guided tours. | practice |
+| CONT-05 | Make the empty state a first step | New accounts, no results, cleared lists, finished tasks. | practice |
 
 ## feedback.md
 
@@ -35,6 +36,7 @@ Generated from the pattern files. 52 patterns.
 | FB-07 | Make small rewards feel alive, once | Like, save, add to favorites, complete a task. | practice |
 | FB-08 | Make refresh visible from pull to result | Pull-to-refresh, live lists, sync. | practice |
 | FB-09 | Show where things went | Add to cart, save to gallery, move, archive, download. | practice |
+| FB-10 | Keep a setting the moment it changes | Preference switches and selects without a submit. | practice |
 
 ## forms.md
 
@@ -48,6 +50,12 @@ Generated from the pattern files. 52 patterns.
 | FORM-06 | Show how long a code lives, and offer the next one | One-time codes, payment holds, reserved seats, sessions. | practice |
 | FORM-07 | Preview exactly what will be saved | Avatar and product photo crops, documents, exports, emails. | practice |
 | FORM-08 | Be forgiving beyond the visible edge | Small, frequent or fast targets: keyboards, icon rows, sliders, close buttons. | practice |
+| FORM-09 | Switches act now, checkboxes wait | Settings, consent, options in a form. | practice |
+| FORM-10 | Type known dates, pick undecided ones | Birth dates, expiry dates, bookings, appointments. | practice |
+| FORM-11 | Show few options, search many | Delivery modes, formats, titles, countries, categories. | practice |
+| FORM-12 | Pair a slider with a field | Budgets, loans, quantities, filters with exact values. | practice |
+| FORM-13 | Judge a field after it, not during it | Email, phone, card, postcode and other formatted inputs. | practice |
+| FORM-14 | A blocked button must say what is missing | Any submit that can be unavailable. | practice |
 
 ## motion.md
 
@@ -60,6 +68,7 @@ Generated from the pattern files. 52 patterns.
 | MOT-05 | Carry one shared object between screens | List to detail, card to page, button to panel. | practice |
 | MOT-06 | Add depth by speed, gently | Story or brand pages with layered visuals. | practice |
 | MOT-07 | Let the word to remember arrive first | Short animated headlines and taglines (about 3-5 words). | practice |
+| MOT-08 | Finish the swipe people began | Cards, sheets, carousels, swipe actions. | practice |
 
 ## navigation.md
 
@@ -74,6 +83,11 @@ Generated from the pattern files. 52 patterns.
 | NAV-07 | Keep a toggle under the pointer | Sidebar collapse, expand/collapse, show more/less, play/pause. | practice |
 | NAV-08 | Tabs that overflow must say so | Document tabs, category pills, horizontal filters. | practice |
 | NAV-09 | Never trap a thumb in a map | Embedded maps, canvases, 3D viewers, carousels inside a scrolling page. | practice |
+| NAV-10 | Sheets for choices, pages for work | Mobile panels, modals, editors, filters. | practice |
+| NAV-11 | Pages to find again, scroll to wander | Catalogs, search results, mail, galleries, feeds. | practice |
+| NAV-12 | Group settings and show their value | Settings, account and admin lists. | practice |
+| NAV-13 | Put the frequent action where the thumb rests | Mobile screens with one repeated action. | research |
+| NAV-14 | A notification opens what it announced | Push, email, SMS and in-app alerts. | practice |
 
 ## selling.md
 
@@ -85,6 +99,9 @@ Generated from the pattern files. 52 patterns.
 | SELL-04 | Make the page answer four questions, in order | Landing pages, home pages, service pages. | practice |
 | SELL-05 | Launch over several days, one idea per day | Announcing a product, feature or opening. | practice |
 | SELL-06 | Ask for permission after giving value | Notifications, location, camera, newsletter, app review. | practice |
+| SELL-07 | Start progress above zero, honestly | Loyalty cards, onboarding checklists, profile completion, multi-step programs. | research |
+| SELL-08 | Write the price with as little as possible | Price tags, menus, plans, quotes. | research |
+| SELL-09 | Show the product before asking for an account | Apps, marketplaces, tools and content that have something to show without personal data. | practice |
 
 ## visual.md
 
@@ -93,3 +110,11 @@ Generated from the pattern files. 52 patterns.
 | VIS-01 | One accent color, one job | Any screen with an intended action. | practice |
 | VIS-02 | Three numbers beat a wall of them | Annual reviews, results, about pages, dashboards' first view, pitch pages. | practice |
 | VIS-03 | Make joined shapes share their curve | Tabs attached to a panel, nested cards, notches, connected menus. | practice |
+| VIS-04 | In dark mode, closer means lighter | Dark themes with cards, menus and sheets. | practice |
+| VIS-05 | Separate with space before lines | Dashboards, lists, account and detail pages. | practice |
+| VIS-06 | Give changing digits one width | Totals, timers, counters, tables, live prices. | practice |
+| VIS-07 | A shadow is a height, not a decoration | Cards, menus, floating buttons, dialogs. | practice |
+| VIS-08 | Group first, then use three text sizes | Product information, order cards, summaries. | standard |
+| VIS-09 | Bars compare, lines follow time | Dashboards, reports, store statistics. | practice |
+| VIS-10 | Let words grow without breaking the layout | Buttons, menus, cards and lists in several languages or text sizes. | standard |
+| VIS-11 | Make the photo serve the words | Heroes, banners, cards with text over images. | standard |

@@ -89,6 +89,7 @@
 **Do:**
 - Add scroll arrows or a fade only on sides with more content.
 - Scroll the active or newly created tab into view.
+- In chip or card rows, size items so that one is visibly cut at the edge at every width: a neat ending looks like the end.
 - Keep "New tab" reachable at a stable position.
 **Avoid:** Shrinking tabs until titles are unreadable; hiding the close control of the active tab.
 **Build:** `overflow-x:auto; scroll-snap-type`; `scrollIntoView({inline:"nearest"})`; observe the ends with IntersectionObserver.
@@ -105,4 +106,67 @@
 **Avoid:** Full-height embeds; permanent instructions; zoom on plain wheel.
 **Build:** Most map SDKs have cooperative gesture handling; otherwise `touch-action: pan-y` on the wrapper. Provide the address as text and buttons for zoom.
 **Check:** Scroll from top to bottom with the thumb starting on the map: does the page move?
+**Evidence:** practice
+
+## NAV-10 — Sheets for choices, pages for work
+**When:** Mobile panels, modals, editors, filters.
+**Problem:** Typing in a sheet is fragile: one swipe or outside tap can erase it.
+**Do:**
+- Sheet: short pick that benefits from seeing the list behind (sort, share, confirm).
+- Full page: writing, several fields, anything interrupted often.
+- Save drafts automatically; if unsaved content would be lost, ask before closing.
+**Avoid:** Long forms in a sheet, nested sheets, swipe-to-dismiss on dirty content, a keyboard that covers the only button.
+**Build:** Dirty state disables light dismiss; draft in local storage with an expiry and a visible "Draft kept"; sheet as `<dialog>` with focus return; page with a real URL.
+**Check:** Write ten words, swipe down, reopen: are they still there?
+**Evidence:** practice
+
+## NAV-11 — Pages to find again, scroll to wander
+**When:** Catalogs, search results, mail, galleries, feeds.
+**Problem:** In an endless list there is no landmark to return to, and select all has no clear scope.
+**Do:**
+- Use pages or "Load more" when people compare, return or act in bulk.
+- Show total, position and current page; give each page its URL.
+- Bulk actions state their exact scope and count.
+- Keep endless scroll for feeds where nobody looks for an earlier item.
+**Avoid:** Endless scroll that blocks the footer, losing position on Back, selecting only loaded rows without saying so.
+**Build:** `?page=3` in the URL, real links, `aria-current="page"`; restore position (NAV-01); for load more, append and move focus to the first new item.
+**Check:** Spot an item, browse on, then find it again: how long does it take?
+**Evidence:** practice · consistent with NN/g on [infinite scrolling](https://www.nngroup.com/articles/infinite-scrolling-tips/).
+
+## NAV-12 — Group settings and show their value
+**When:** Settings, account and admin lists.
+**Problem:** One long list must be reread each time, and the current choice is hidden behind each row.
+**Do:**
+- Group by the question people have, with short headings.
+- Show the present value in the row.
+- Mark rows that open another screen; leave plain actions unmarked.
+- Put irreversible actions last, apart, with a confirmation (FB-04).
+**Avoid:** Alphabetical order for unrelated items, one group per row, red for harmless actions, danger beside a frequent row.
+**Build:** Headings with lists; row as a single link or button whose name includes the value; search above about fifteen rows.
+**Check:** Can someone tell the current value of three settings without opening any?
+**Evidence:** practice
+
+## NAV-13 — Put the frequent action where the thumb rests
+**When:** Mobile screens with one repeated action.
+**Problem:** A top-corner button forces a grip change on every use.
+**Do:**
+- Place the main repeated action low, centered or full width, for either hand.
+- Leave rare actions at the top.
+- Respect the safe area and keep the last row scrollable above the button.
+**Avoid:** Destructive actions in the easiest zone, covering content, a bottom button that hides behind the keyboard.
+**Build:** `position: sticky; bottom: env(safe-area-inset-bottom)`, matching padding on the list, targets of at least 44 px, DOM order still logical for keyboards.
+**Check:** Use the screen with one thumb, left then right: is the main task possible without shifting grip?
+**Evidence:** research · Hoober (2013), [observational study](https://www.uxmatters.com/mt/archives/2013/02/how-do-users-really-hold-mobile-devices.php): many, not all, use one hand and grips change constantly; phones have grown since.
+
+## NAV-14 — A notification opens what it announced
+**When:** Push, email, SMS and in-app alerts.
+**Problem:** Landing on the home screen turns an answer into a search.
+**Do:**
+- Open the exact item, in the state the message describes.
+- Highlight what changed once, briefly.
+- Let Back return to what was open before.
+- If the item is gone or needs sign-in, say so, then continue to it.
+**Avoid:** Generic home links, alerts for things that cannot be opened, highlight by color alone, trapping Back.
+**Build:** Universal or app links with a fallback URL; build a sensible back stack; keep the destination through sign-in; move focus to the item heading.
+**Check:** Tap every alert type cold, warm and signed out: does each reach its subject in one step?
 **Evidence:** practice
