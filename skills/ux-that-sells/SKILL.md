@@ -3,7 +3,7 @@ name: ux-that-sells
 description: Field-tested UI/UX patterns for building websites, online stores and apps that feel effortless and convert better. Use this skill whenever you build, redesign, review, audit or fix any user interface - landing page, product page, pricing, cart, checkout, payment, form, login, password, menu, tab bar, modal, toast, list, chat, gallery, video player, dashboard, animation or micro-interaction - and whenever the user says a page "feels slow", "feels cheap", "doesn't convert", "loses customers", "people abandon the cart/form", or asks how to sell more, even if they never say "UX". Also use it to choose animation durations, button states, error messages, confirmation dialogs and mobile touch behavior.
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
 ---
 
 # UX that sells
