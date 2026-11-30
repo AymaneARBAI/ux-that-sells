@@ -115,3 +115,52 @@
 **Build:** Anonymous session id merged on sign-in; return to the exact pending action; `autocomplete` on every credential field; passkeys where available.
 **Check:** Install fresh: how many useful things can someone do before the first form?
 **Evidence:** practice · Apple's [Managing accounts](https://developer.apple.com/design/human-interface-guidelines/managing-accounts) guidance also advises delaying sign-in.
+
+## SELL-10 — Let the cart open over the shelf, and stay
+**When:** Add to cart where baskets often hold several items.
+**Problem:** Sending people to another page after each addition costs them their place; a confirmation that fades leaves them unsure and they add twice.
+**Do:**
+- Confirm in a side panel or banner that stays until dismissed, with the page still behind it.
+- Show photo, chosen variant, quantity and price, then two exits: keep shopping and check out.
+- Update the cart badge, and make a second addition explicit ("Add another").
+- Return focus and scroll to the exact starting point on close.
+**Avoid:** Auto-closing panels, upsells that bury the confirmation, opening the panel again for every click of a quantity stepper. A single-item shop may go straight to checkout.
+**Build:** `<dialog>` with `showModal()` if it blocks the page, otherwise a labelled region; Escape and Back close it; announce "Added" with `role="status"` only once the server agrees; reduced motion: fade.
+**Check:** Add three different items: how many times did you have to find your place again?
+**Evidence:** research · NN/g on [cart feedback](https://www.nngroup.com/articles/cart-feedback/) (2018) recommends persistent confirmation; it does not rank side panels above cart pages, so test yours.
+
+## SELL-11 — Show the size next to something familiar
+**When:** Furniture, decor, bags, tools, jewelry, packaged goods: anything whose size matters.
+**Problem:** A cut-out on an empty background has no scale, so people guess from the photo.
+**Do:**
+- Include one photo with a hand, a person or a common object, at true proportions.
+- Write the main dimension on or beside that photo, in local units.
+- Keep it early in the gallery, and repeat dimensions as text.
+**Avoid:** Composites with false proportions, props smaller than normal, dimensions only inside an image.
+**Build:** Alt text that states the comparison and the measure; structured `height`, `width`, `depth`; for rooms, offer an in-context or AR view as an extra.
+**Check:** Hide the text: can three people estimate the size within a reasonable margin?
+**Evidence:** research · Baymard on [in-scale images](https://baymard.com/research-articles/in-scale-product-images): 42% of test users tried to judge size from the images.
+
+## SELL-12 — Translate each specification into a moment
+**When:** Technical products, services with options, plans.
+**Problem:** Ratings, codes and units mean little until people relate them to their own day.
+**Do:**
+- Lead with the use, keep the figure beside it ("Survives rain · IPX4").
+- State the condition behind the figure (volume, temperature, load).
+- Keep the full sheet one tap away for those who compare.
+**Avoid:** Replacing the figure with a vague promise, uses the product is not rated for, unexplained acronyms.
+**Build:** A short benefit list, then a `<table>` with row headers; same units across comparable products.
+**Check:** Can a newcomer say what each line changes for them, and an expert still find the number?
+**Evidence:** practice
+
+## SELL-13 — Let reviews look as mixed as they are
+**When:** Any page with ratings or testimonials.
+**Problem:** A flawless score raises doubt, and removing criticism hides what the next customer needs to know.
+**Do:**
+- Show average, count, distribution and recent reviews together.
+- Make critical reviews reachable, and answer them with a fix.
+- Say how reviews are collected and whether purchases are verified.
+**Avoid:** Writing, buying, filtering or hiding reviews; a score without a count; stars on new products with no reviews.
+**Build:** Accessible rating text ("4.4 out of 5, 212 reviews"); filter by score; structured data only for reviews shown on the page.
+**Check:** Can someone find the main complaint in two taps, and your answer to it?
+**Evidence:** research · Spiegel Research Center, [How Online Reviews Influence Sales](https://spiegel.medill.northwestern.edu/How-Online-Reviews-Influence-Sales): purchase likelihood was highest around 4.2-4.5 stars, varying by product. An observation, not a target to engineer.

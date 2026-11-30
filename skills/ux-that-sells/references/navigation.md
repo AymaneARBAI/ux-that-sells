@@ -126,6 +126,7 @@
 **Do:**
 - Use pages or "Load more" when people compare, return or act in bulk.
 - Show total, position and current page; give each page its URL.
+- With "Load more", show how many are visible out of the total, and keep the footer reachable.
 - Bulk actions state their exact scope and count.
 - Keep endless scroll for feeds where nobody looks for an earlier item.
 **Avoid:** Endless scroll that blocks the footer, losing position on Back, selecting only loaded rows without saying so.
@@ -170,3 +171,15 @@
 **Build:** Universal or app links with a fallback URL; build a sensible back stack; keep the destination through sign-in; move focus to the item heading.
 **Check:** Tap every alert type cold, warm and signed out: does each reach its subject in one step?
 **Evidence:** practice
+
+## NAV-15 — Keep daily destinations in sight
+**When:** Apps and mobile sites whose main sections sit behind a menu icon.
+**Problem:** Sections out of sight are used less, and people forget they exist.
+**Do:**
+- Put the three to five most used destinations in a visible bar, each with a word.
+- Leave settings, help and legal pages in the menu, and label it "Menu".
+- Choose by observed tasks, not by team structure.
+**Avoid:** Icons without labels, more than five tabs, the same item in both places under different names, a hidden main menu on wide screens.
+**Build:** `<nav aria-label>` with real links; safe-area padding; keep it stable (NAV-02); check that the bar never covers the last row or the keyboard.
+**Check:** Ask five people to reach the top task: does anyone open the menu first?
+**Evidence:** research · NN/g, [Hamburger menus](https://www.nngroup.com/articles/hamburger-menus/) (2016, 179 participants, 6 sites): on mobile, hidden navigation was used in 57% of cases, navigation mixing visible and hidden links in 86%.

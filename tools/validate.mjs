@@ -32,7 +32,7 @@ for (const f of readdirSync(R)) if (f !== "index.md" && !skill.includes(`referen
 const known = new Set(patterns.map(p => p.id));
 const all = [["SKILL.md", skill], ["README.md", read(join(root, "README.md"))], ["CHANGELOG.md", read(join(root, "CHANGELOG.md"))], ...readdirSync(R).filter(f => f !== "index.md").map(f => [f, read(join(R, f))])];
 for (const [f, t] of all) {
-  for (const [id] of t.matchAll(/\b(?:SELL|PAY|FORM|FB|NAV|CONT|MOT|VIS)-\d{2}\b/g)) if (!known.has(id)) err(f, `refers to unknown ${id}`);
+  for (const [id] of t.matchAll(/\b(?:SELL|PAY|FORM|FB|NAV|CONT|MOT|VIS|LOOK)-\d{2}\b/g)) if (!known.has(id)) err(f, `refers to unknown ${id}`);
   for (const [re, what] of [[/[\w.+-]+@[\w-]+\.\w+/, "an e-mail"], [/\/Users\/|\/home\//, "a local path"], [/instagram\.com|tiktok\.com/, "a social link"], [/(?:^|\s)@[a-z][\w.]{3,}/m, "a social handle"], [/\b(?:sk|xi)[-_][A-Za-z0-9]{16,}/, "a key"], [/\bguarantee[ds]? (?:a |to )?(?:lift|increase|sales)/i, "a guaranteed result"]])
     if (re.test(t.replace(/@[\w-]+\/[\w-]+/g, "").replace(/\S+@\S*marketplace\S*/g, ""))) err(f, `contains ${what}`);
 }

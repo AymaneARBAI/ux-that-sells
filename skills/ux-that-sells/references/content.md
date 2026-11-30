@@ -60,3 +60,16 @@
 **Build:** A heading, text and a real button; announce result changes with `role="status"`; show loading separately; keep filters visible with a clear-filters action.
 **Check:** Can a newcomer name what belongs here and how to add the first one?
 **Evidence:** practice
+
+## CONT-06 — Say one thing at the top, and let people move the rest
+**When:** Home page heroes, banners, promotional carousels.
+**Problem:** Panels that change on their own leave before they are read, move the target under the finger, and look like advertising.
+**Do:**
+- Keep one image, one sentence and one action in the hero.
+- Place other messages lower as static sections.
+- Use carousels for photos of one thing, moved only by the person.
+- Show that more exists: a cut-off neighbor, position, arrows.
+**Avoid:** Autoplay, several competing offers, dots as the only control, essential content only in panel two or later.
+**Build:** CSS scroll snap, buttons with names, focus order in reading order; anything that moves by itself for over 5 s needs a pause control (WCAG 2.2.2).
+**Check:** Glance for five seconds: can someone repeat the offer and find its button?
+**Evidence:** research · NN/g on [auto-forwarding](https://www.nngroup.com/articles/auto-forwarding/) (2013). On one [university home page](https://erikrunyon.com/2013/01/carousel-interaction-stats/) (2013) about 1% of visitors clicked a feature, 84% of those clicks on the first position; old and specific to that site.

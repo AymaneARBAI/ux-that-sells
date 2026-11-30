@@ -1,6 +1,6 @@
 # Pattern index
 
-Generated from the pattern files. 77 patterns.
+Generated from the pattern files. 89 patterns.
 
 ## checkout.md
 
@@ -22,6 +22,7 @@ Generated from the pattern files. 77 patterns.
 | CONT-03 | Resume media where it was left | Feeds, courses, product videos, podcasts. | practice |
 | CONT-04 | Put words on screen when they are heard | Captions, narrated demos, karaoke text, guided tours. | practice |
 | CONT-05 | Make the empty state a first step | New accounts, no results, cleared lists, finished tasks. | practice |
+| CONT-06 | Say one thing at the top, and let people move the rest | Home page heroes, banners, promotional carousels. | research |
 
 ## feedback.md
 
@@ -57,6 +58,17 @@ Generated from the pattern files. 77 patterns.
 | FORM-13 | Judge a field after it, not during it | Email, phone, card, postcode and other formatted inputs. | practice |
 | FORM-14 | A blocked button must say what is missing | Any submit that can be unavailable. | practice |
 
+## generic.md
+
+| ID | Rule | Use it for | Evidence |
+|---|---|---|---|
+| LOOK-01 | Every ornament needs a job | Adding icons, dots, glows, textures or status lights. | practice |
+| LOOK-02 | Choose type and background from the brand | Starting a visual direction, or styling a hero. | practice |
+| LOOK-03 | Give each section the shape of its content | Laying out features, benefits, steps, notices. | practice |
+| LOOK-04 | Write what only this business could say | Headlines, subtitles, feature text, buttons. | practice |
+| LOOK-05 | Publish no figure you cannot trace | Statistics bands, ratings, customer counts, uptime, demo content. | practice |
+| LOOK-06 | Content is there before the scroll | Adding entrance effects to sections. | practice |
+
 ## motion.md
 
 | ID | Rule | Use it for | Evidence |
@@ -88,6 +100,7 @@ Generated from the pattern files. 77 patterns.
 | NAV-12 | Group settings and show their value | Settings, account and admin lists. | practice |
 | NAV-13 | Put the frequent action where the thumb rests | Mobile screens with one repeated action. | research |
 | NAV-14 | A notification opens what it announced | Push, email, SMS and in-app alerts. | practice |
+| NAV-15 | Keep daily destinations in sight | Apps and mobile sites whose main sections sit behind a menu icon. | research |
 
 ## selling.md
 
@@ -102,6 +115,10 @@ Generated from the pattern files. 77 patterns.
 | SELL-07 | Start progress above zero, honestly | Loyalty cards, onboarding checklists, profile completion, multi-step programs. | research |
 | SELL-08 | Write the price with as little as possible | Price tags, menus, plans, quotes. | research |
 | SELL-09 | Show the product before asking for an account | Apps, marketplaces, tools and content that have something to show without personal data. | practice |
+| SELL-10 | Let the cart open over the shelf, and stay | Add to cart where baskets often hold several items. | research |
+| SELL-11 | Show the size next to something familiar | Furniture, decor, bags, tools, jewelry, packaged goods: anything whose size matters. | research |
+| SELL-12 | Translate each specification into a moment | Technical products, services with options, plans. | practice |
+| SELL-13 | Let reviews look as mixed as they are | Any page with ratings or testimonials. | research |
 
 ## visual.md
 
