@@ -1,0 +1,8 @@
+{
+  "name": "reflet-origin",
+  "owner": { "name": "Reflet Origin", "url": "https://refletorigin.com" },
+  "metadata": { "description": "Skills by Reflet Origin", "version": "1.0.0" },
+  "plugins": [
+    { "name": "ux-that-sells", "source": "./", "description": "Field-tested UI/UX patterns for sites, stores and apps that feel effortless and convert better." }
+  ]
+}

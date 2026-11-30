@@ -1,0 +1,49 @@
+# Content: chat, feeds, video, captions
+
+## CONT-01 — Never yank the reader to the newest message
+**When:** Chat, comments, logs, live feeds, AI streaming answers.
+**Problem:** A new item arrives and the view jumps, losing what was being read.
+**Do:**
+- If the reader is at the end, follow. If they scrolled up, stay put.
+- Show a small pill with the count ("3 new messages"); jump only when pressed.
+- Mark the first unread item.
+**Avoid:** Autoscroll on every update; shifting content when images load above.
+**Build:** Follow only when the distance to the bottom is under about 80 px; rely on `overflow-anchor`; reserve media dimensions; announce new items politely.
+**Check:** Scroll up and receive five items: did the line being read move at all?
+**Evidence:** practice
+
+## CONT-02 — One tap pauses, and shows that it paused
+**When:** Video and audio players.
+**Problem:** Tapping does nothing visible; people tap again, undo their own action, and leave.
+**Do:**
+- Toggle on the first tap, instantly.
+- Show a clear pause/play symbol and keep the current time visible while paused.
+- Resume from the same instant.
+**Avoid:** First tap only revealing controls without a visible pause button; double-tap conflicts that delay every tap.
+**Build:** Real buttons with `aria-label` reflecting the next action; Space/K keys; handle the rejected `play()` promise.
+**Check:** In a muted still frame, can you tell playing from paused?
+**Evidence:** practice
+
+## CONT-03 — Resume media where it was left
+**When:** Feeds, courses, product videos, podcasts.
+**Problem:** Scrolling away and back restarts from zero.
+**Do:**
+- Store the position; pause when mostly off screen; resume on return.
+- Come back quietly: keep the mute state, fade sound in.
+- Offer "Start over" for long media, and sync across devices when signed in.
+**Avoid:** Playing off screen; autoplay with sound; resuming in the last seconds.
+**Build:** IntersectionObserver at about 50% visibility; persist `currentTime` every few seconds; do not unload the source. Respect data-saver and reduced motion.
+**Check:** Leave at 0:40, scroll ten items, return: does it continue at 0:40?
+**Evidence:** practice
+
+## CONT-04 — Put words on screen when they are heard
+**When:** Captions, narrated demos, karaoke text, guided tours.
+**Problem:** Late captions feel dubbed; early blocks make people read ahead and stop listening.
+**Do:**
+- Time words or short phrases to the voice, from real timestamps.
+- Show one or two lines, broken at natural pauses.
+- Highlight the current word lightly, if at all.
+**Avoid:** Estimating timing from text length; whole paragraphs at once; burned-in captions as the only version on the web.
+**Build:** WebVTT track from word-level timestamps; verify drift at the start, middle and end; let users turn it off and restyle.
+**Check:** Watch at normal speed with sound: does any word appear noticeably before or after it is spoken?
+**Evidence:** practice · captions are also an accessibility requirement (WCAG 1.2.2).

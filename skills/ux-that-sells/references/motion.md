@@ -1,0 +1,90 @@
+# Motion
+
+Motion is worth adding when it answers *what changed, where did it come from,
+where do I look*. If it answers none of these, leave it out. All values below are
+starting points to tune by eye; every pattern needs a reduced-motion version.
+
+## MOT-01 — Match duration to the size of the change
+**When:** Setting any duration.
+**Problem:** Too slow and people wait for the interface to finish; too fast and they miss where things came from.
+**Do:**
+- Press feedback: about 80-160 ms.
+- Small reveals, menus, sheets: about 200-300 ms (larger decorative reveals up to about 700 ms).
+- Full storytelling scenes: about 1-1.2 s, rare, and never in front of a task.
+- Exits faster than entrances; frequent actions faster than rare ones.
+- Ease out on arrival, ease in on exit; make it interruptible.
+**Avoid:** One global duration; animation that blocks input; linear easing for movement.
+**Build:** Tokens: `--t-press:120ms; --t-ui:240ms; --t-reveal:600ms; --ease-out:cubic-bezier(.2,.8,.2,1)`. Animate `transform` and `opacity`.
+**Check:** Do it twenty times in a row: is it still pleasant? Can you act before it ends?
+**Evidence:** practice
+
+## MOT-02 — One element leads, the rest follow
+**When:** Page or section entrances, hero scenes.
+**Problem:** When everything moves at once, the eye has nowhere to go.
+**Do:**
+- Choose one leader (usually the headline or the product).
+- Bring the rest in order of importance, then stop everything.
+- End on the action.
+**Avoid:** Looping decoration next to text; replaying entrances on each scroll; hiding content until scripts run.
+**Build:** A short timeline (leader, +120 ms support, +120 ms action; total under about 1 s). Server-render the final state.
+**Check:** Where did the eye go in the first second? Is the page completely still afterwards?
+**Evidence:** practice
+
+## MOT-03 — Stagger lists with tiny, shrinking gaps
+**When:** Lists, grids, menus and search results appearing.
+**Problem:** A block appearing all at once gives no starting point; a slow stagger makes people wait.
+**Do:**
+- Bring rows in from the top, one after another.
+- Begin around 60 ms and shrink (50, 40, 30, 20), then show the rest together.
+- Cap the whole sequence around 400 ms.
+**Avoid:** Constant delay across 30 rows; staggering on each filter change; delaying data that is ready.
+**Build:** `delay = [0,60,110,150,180,200][i] ?? 200`; only on first appearance.
+**Check:** Is the first row readable immediately? Is the last one in before anyone reaches for it?
+**Evidence:** practice
+
+## MOT-04 — Close the gap, don't teleport
+**When:** Adding, removing, sorting or filtering rows.
+**Problem:** A row disappears and everything snaps, so people lose their place.
+**Do:**
+- Fade the row first, *then* slide the others into the space.
+- For insertion, open the space first and then fade in.
+- Keep the surrounding rows legible throughout.
+**Avoid:** Animating height row by row on long lists (jank); animating all rows at once on re-sort with hundreds of items.
+**Build:** FLIP, `document.startViewTransition`, or your framework's list transitions: about 120 ms fade, then 200 ms move. Move focus to the next row.
+**Check:** Follow one neighbor with your eyes during deletion: did you lose it?
+**Evidence:** practice
+
+## MOT-05 — Carry one shared object between screens
+**When:** List to detail, card to page, button to panel.
+**Problem:** A cross-fade overlays two unreadable pages, and the break makes people reorient.
+**Do:**
+- Choose one object that exists in both (photo, button, title) and move it to its new place.
+- Fade the remainder out quickly and in afterwards, without overlap.
+- Reverse it on return.
+**Avoid:** Several travelers; long flights; distorted text while scaling.
+**Build:** `view-transition-name` on the shared element in both states, with a plain navigation fallback; native shared-element transitions in apps. About 300-450 ms.
+**Check:** Freeze it at the midpoint: is there one clear object, with no text ghosting?
+**Evidence:** practice
+
+## MOT-06 — Add depth by speed, gently
+**When:** Story or brand pages with layered visuals.
+**Problem:** When every layer scrolls at the same rate, the page reads as flat.
+**Do:**
+- Move distant layers slower and near objects slightly faster; text follows the page.
+- Keep differences small (about 0.85-1.1 of scroll speed).
+**Avoid:** Parallax on task pages (checkout, forms), on body text, or by scroll hijacking.
+**Build:** CSS scroll-driven animations (`animation-timeline: scroll()`), or transform inside `requestAnimationFrame`; disabled under `prefers-reduced-motion`.
+**Check:** Scroll quickly up and down for ten seconds: any dizziness or dropped frames?
+**Evidence:** practice · motion triggered by interaction should be possible to turn off (WCAG 2.3.3, AAA).
+
+## MOT-07 — Let the word to remember arrive first
+**When:** Short animated headlines and taglines (about 3-5 words).
+**Problem:** All words weigh the same, so none is retained.
+**Do:**
+- Decide on the single word worth keeping; reveal it first, in its final place.
+- Fill in the others around it at lower emphasis.
+- Finish with a normal, readable sentence.
+**Avoid:** Scrambling long sentences; layout jumping as words appear; making the meaning depend on the animation.
+**Build:** The full sentence is in the DOM in reading order and words are revealed by opacity only, so assistive tech reads it normally.
+**Check:** Show it once and ask what they remember: is it the chosen word?
+**Evidence:** practice

@@ -1,0 +1,108 @@
+# Navigation
+
+## NAV-01 — Back means back
+**When:** Lists leading to details, filters, multi-step flows, sheets.
+**Problem:** Going back resets scroll and filters, so people start over and stop comparing.
+**Do:**
+- Restore scroll, filters, sort, loaded pages and the selected item.
+- One press = one step; close the top layer (sheet, modal) first.
+- Reverse the entry transition, and briefly mark the item they came from.
+**Avoid:** Back leading home, duplicate history entries, filters kept only in memory.
+**Build:** State in the URL query; `history.scrollRestoration`; cache list data and page cursors; push a history entry for full-screen overlays. Check bfcache eligibility.
+**Check:** Filter, scroll to item 40, open, go back: same filters, same item at the same height?
+**Evidence:** practice
+
+## NAV-02 — Keep the tab bar still
+**When:** Mobile apps and app-like sites with 3-5 sections.
+**Problem:** If tabs move or reorder between screens, learned thumb movements miss.
+**Do:**
+- Same items, order and place on every main screen.
+- Mark the current tab by shape and label, not color alone.
+- Tapping the current tab scrolls to top, then returns to that section's root; each tab keeps its own history.
+**Avoid:** Reordering by usage, hiding labels, mixing actions and destinations without distinction.
+**Build:** Persistent layout shell; `aria-current="page"`; safe-area insets.
+**Check:** Close your eyes halfway and switch tabs across five screens: any miss?
+**Evidence:** practice
+
+## NAV-03 — Forgive the diagonal toward a submenu
+**When:** Hover-opened submenus, mega menus, nested context menus.
+**Problem:** The straight path to a submenu crosses the sibling below, and the menu switches.
+**Do:**
+- Treat the triangle between the pointer and the submenu's near edge as safe while the pointer moves toward it.
+- Outside it, or on stopping, react at once.
+- Offer full keyboard and touch access.
+**Avoid:** One long delay applied to all items: it makes the whole menu sluggish.
+**Build:** Point-in-triangle test on `pointermove` using the previous pointer position and the panel's two near corners, with a short (about 100-300 ms) fallback timer. Many menu libraries include a "safe polygon".
+**Check:** Move fast and diagonally to the last submenu item ten times: does it switch by mistake?
+**Evidence:** practice · a long-used pattern in large store menus.
+
+## NAV-04 — Open menus on click, close them on purpose
+**When:** Site navigation, account menus, filter popovers.
+**Problem:** A menu that closes at a small slip makes people try repeatedly, and hides the pages behind it.
+**Do:**
+- Open on click or tap; hover may assist but is never required.
+- Leave no dead gap between trigger and panel.
+- Close by outside click, Esc, choosing an item, or the trigger again.
+**Avoid:** Closing on `mouseleave`; opening on accidental hover near the top of the page.
+**Build:** `<button aria-expanded aria-controls>`; the Popover API gives light dismiss; return focus on Esc. Links stay links, with no `role="menu"` for site navigation.
+**Check:** Reach every item with a trackpad, finger and keyboard without it closing unasked.
+**Evidence:** practice
+
+## NAV-05 — Hide the header while reading, return it on scroll up
+**When:** Mobile stores and articles with a fixed header.
+**Problem:** A permanent bar covers content exactly when people look; removing it entirely costs access to search and cart.
+**Do:**
+- Hide on downward scroll past a small threshold; return on upward scroll.
+- Slide quickly (about 200-300 ms, well under half a second).
+- Keep visible at the top, on focus, and while a menu is open.
+**Avoid:** Flicker on tiny scrolls, hiding the cart during checkout, layout shift.
+**Build:** Compare scroll deltas with about 8 px tolerance; animate `transform: translateY(-100%)`; `scroll-padding-top` for anchors.
+**Check:** Is more content visible while reading, and is the menu one small upward scroll away?
+**Evidence:** case-study · [Mida: Joseph Joseph header test](https://www.mida.so/case-studies-joseph-joseph-scroll-up-header) (19 days; vendor-reported +15.6% revenue per user for hide-and-return; a fully scrolled-away header did worse than fixed). Not replicated: test on your own audience.
+
+## NAV-06 — Let panels come from an edge and leave the same way
+**When:** Filters, carts, menus, detail sheets.
+**Problem:** A panel popping up mid-screen has no origin, so people don't know how to dismiss or recall it.
+**Do:**
+- Enter from the edge closest to its trigger and exit by that same edge.
+- Keep the page visible beneath, dimmed.
+- After closing, show the result (active-filter count) on the trigger.
+**Avoid:** Different in and out directions; nested drawers; losing choices on close.
+**Build:** `<dialog>` with focus trap and scroll lock; about 250-300 ms in, slightly faster out; swipe and Esc to close. RTL: use logical directions.
+**Check:** After one use, can someone predict where the panel lives?
+**Evidence:** practice
+
+## NAV-07 — Keep a toggle under the pointer
+**When:** Sidebar collapse, expand/collapse, show more/less, play/pause.
+**Problem:** The button moves after being pressed, so reversing means hunting for it.
+**Do:**
+- Anchor the toggle so that the second press needs zero travel.
+- Let content move around it; change only its icon and state.
+**Avoid:** Placing the toggle at the moving edge; replacing it with another control at the same spot (accidental presses).
+**Build:** Put the toggle in the fixed bar rather than inside the collapsing panel; `aria-expanded`; preserve focus.
+**Check:** Press ten times without moving the pointer: does it toggle ten times?
+**Evidence:** practice
+
+## NAV-08 — Tabs that overflow must say so
+**When:** Document tabs, category pills, horizontal filters.
+**Problem:** Hidden tabs are forgotten, and a new tab can open outside the visible area.
+**Do:**
+- Add scroll arrows or a fade only on sides with more content.
+- Scroll the active or newly created tab into view.
+- Keep "New tab" reachable at a stable position.
+**Avoid:** Shrinking tabs until titles are unreadable; hiding the close control of the active tab.
+**Build:** `overflow-x:auto; scroll-snap-type`; `scrollIntoView({inline:"nearest"})`; observe the ends with IntersectionObserver.
+**Check:** Create fifteen tabs: are the active one and the new-tab control always visible?
+**Evidence:** practice
+
+## NAV-09 — Never trap a thumb in a map
+**When:** Embedded maps, canvases, 3D viewers, carousels inside a scrolling page.
+**Problem:** Scrolling the page moves the map, or the map captures the thumb and the page is stuck.
+**Do:**
+- One finger scrolls the page; two fingers move the map (desktop: modifier + wheel to zoom).
+- Explain once, at the moment someone tries with one finger.
+- Leave side margins and offer an "Open full map" button.
+**Avoid:** Full-height embeds; permanent instructions; zoom on plain wheel.
+**Build:** Most map SDKs have cooperative gesture handling; otherwise `touch-action: pan-y` on the wrapper. Provide the address as text and buttons for zoom.
+**Check:** Scroll from top to bottom with the thumb starting on the map: does the page move?
+**Evidence:** practice
