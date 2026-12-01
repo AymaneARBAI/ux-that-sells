@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Reflet Origin, the film</title>
+<meta property="og:title" content="Reflet Origin, the film">
+<meta property="og:image" content="https://aymanearbai.github.io/ux-that-sells/poster.jpg">
+<style>
+:root{color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100svh;display:grid;place-items:center;background:#f3f1ec;padding:clamp(12px,3vw,48px)}
+.cadre{position:relative;width:min(100%,calc((100svh - 2*clamp(12px,3vw,48px))*16/9));aspect-ratio:16/9;border-radius:clamp(10px,1.4vw,22px);overflow:hidden;background:#f3f1ec;box-shadow:0 30px 80px rgba(50,38,20,.16)}
+video{width:100%;height:100%;display:block}
+button{position:absolute;inset:0;border:0;background:none;cursor:pointer;padding:0}
+button span{position:absolute;left:50%;bottom:7%;width:clamp(56px,8%,112px);aspect-ratio:1;translate:-50% 0;border-radius:50%;background:#1f4bff;box-shadow:0 12px 34px rgba(10,20,80,.3);display:grid;place-items:center;transition:scale .25s cubic-bezier(.2,1.4,.4,1)}
+button:hover span{scale:1.08}
+button:focus-visible{outline:4px solid #1f4bff;outline-offset:-8px;border-radius:inherit}
+svg{width:42%;margin-left:6%}
+@media (prefers-reduced-motion:reduce){button span{transition:none}}
+</style>
+</head>
+<body>
+<main class="cadre">
+<video id="v" src="film.mp4" poster="poster.jpg" preload="metadata" playsinline controls></video>
+<button id="b" aria-label="Play the film with sound" hidden><span><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M6 3.8v16.4a1 1 0 0 0 1.5.86l13.4-8.2a1 1 0 0 0 0-1.72L7.5 2.94A1 1 0 0 0 6 3.8z"/></svg></span></button>
+</main>
+<script>
+const v=document.getElementById("v"),b=document.getElementById("b");
+v.controls=false;b.hidden=false;
+const pret=()=>{b.hidden=true;v.controls=true};
+b.addEventListener("click",()=>{v.play().catch(()=>{});pret();v.focus()});
+v.addEventListener("play",pret);
+</script>
+</body>
+</html>
