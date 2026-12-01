@@ -183,3 +183,16 @@
 **Build:** `<nav aria-label>` with real links; safe-area padding; keep it stable (NAV-02); check that the bar never covers the last row or the keyboard.
 **Check:** Ask five people to reach the top task: does anyone open the menu first?
 **Evidence:** research · NN/g, [Hamburger menus](https://www.nngroup.com/articles/hamburger-menus/) (2016, 179 participants, 6 sites): on mobile, hidden navigation was used in 57% of cases, navigation mixing visible and hidden links in 86%.
+
+## NAV-16 — One obvious way to search
+**When:** Catalogs, listings, property, travel and job sites.
+**Problem:** Several entry points to the same results look like different tools, so visitors stop to compare them.
+**Do:**
+- Keep a single search field, large and near the top.
+- Follow it with the two filters that decide most choices, then show results at once.
+- Put the remaining filters behind one labeled control, with the number active.
+- Keep the query, filters and scroll position when people come back (NAV-01).
+**Avoid:** A floating search button duplicating the bar, results hidden until every filter is set, a dead end on zero results.
+**Build:** `<search>` with a labeled `type="search"` input; filters in the URL; announce the result count with `role="status"`; debounce live results; for zero results, offer to loosen the last filter.
+**Check:** Ask someone to find an item: do they hesitate about where to start?
+**Evidence:** practice

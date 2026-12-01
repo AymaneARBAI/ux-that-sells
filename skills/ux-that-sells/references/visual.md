@@ -135,3 +135,15 @@
 **Build:** Gradient scrim behind live text, `object-position`, a solid fallback color, contrast measured at the brightest pixel under the text, both mobile and desktop crops.
 **Check:** Swap in the brightest photo you have: is every word still at 4.5:1 (3:1 for large text)?
 **Evidence:** standard · WCAG 1.4.3 contrast.
+
+## VIS-12 — Ease into corners where the browser allows it
+**When:** Large cards, buttons, app icons and device frames with a generous radius.
+**Problem:** A circular corner switches abruptly from no curvature to full curvature, which can look mechanical at large sizes.
+**Do:**
+- Set an ordinary radius first, then add a continuous curve as an enhancement.
+- Compare both at real size; the shape often needs a larger radius to feel equal.
+- Apply one corner style across the interface (VIS-03).
+**Avoid:** Masks that cut off shadows or focus rings, scripts that redraw shapes on resize just for this, spending time here before contrast and spacing are right.
+**Build:** `border-radius: 26px; corner-shape: squircle;` — engines without support ignore the second line. Adjust the radius inside `@supports (corner-shape: squircle)`. Check outline, shadow and clipped children.
+**Check:** Disable the property: is the layout identical and still finished?
+**Evidence:** practice · [corner-shape values on MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/corner-shape-value); support is still limited, so verify it before relying on it.

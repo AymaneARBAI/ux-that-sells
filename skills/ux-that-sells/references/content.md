@@ -73,3 +73,29 @@
 **Build:** CSS scroll snap, buttons with names, focus order in reading order; anything that moves by itself for over 5 s needs a pause control (WCAG 2.2.2).
 **Check:** Glance for five seconds: can someone repeat the offer and find its button?
 **Evidence:** research · NN/g on [auto-forwarding](https://www.nngroup.com/articles/auto-forwarding/) (2013). On one [university home page](https://erikrunyon.com/2013/01/carousel-interaction-stats/) (2013) about 1% of visitors clicked a feature, 84% of those clicks on the first position; old and specific to that site.
+
+## CONT-07 — Let the photo carry the listing
+**When:** Rooms, rentals, restaurants, shops, workshops, before/after work.
+**Problem:** Dark, blurred or crooked photos make a good place look like a risk, and no text repairs that first glance.
+**Do:**
+- Shoot from a corner so two walls show, camera level at chest height, in daylight.
+- Straighten verticals, clear surfaces, keep true colors and proportions.
+- Lead with the image that shows the most; give it most of the card.
+- Keep a consistent ratio so cards align.
+**Avoid:** Ultra-wide lenses that misstate size, heavy filters, stock photos of another place, text baked into the image.
+**Build:** `srcset` and `sizes`, AVIF/WebP, fixed `aspect-ratio`, `fetchpriority="high"` on the lead image only; useful `alt`; a neutral placeholder if loading fails.
+**Check:** Show the card for a second: can people say what is offered and whether it looks cared for?
+**Evidence:** research · Visual appeal of web pages was judged consistently after 50 ms in Lindgaard et al. (2006), *Behaviour & Information Technology* 25(2). The study covered home pages, not listings.
+
+## CONT-08 — Show the side of the product this person came for
+**When:** Catalogs and media with several good images per item, and a known interest.
+**Problem:** A single cover must please everyone, so it often says little to each visitor.
+**Do:**
+- Prepare a few truthful images, each showing a real aspect of the item.
+- Choose by context the visitor gave: category browsed, search words, saved items.
+- Keep the chosen image stable between list, detail and cart.
+- Compare against a fixed default, and measure satisfaction after the click, not clicks alone.
+**Avoid:** Implying content that is barely present, inferring sensitive traits, swapping images on every visit, personalizing without the consent local law requires.
+**Build:** Pick the variant server-side to prevent flicker; a default when there is no signal or consent; same dimensions and an `alt` per variant.
+**Check:** Does the image still describe the item fairly to someone with other tastes?
+**Evidence:** research · Netflix reported that artwork was the biggest influence on what members chose to watch and held over 82% of their focus while browsing ([The power of a picture](https://about.netflix.com/en/news/the-power-of-a-picture)). Company data about one service.

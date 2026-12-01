@@ -110,11 +110,12 @@
 - Open on real content: browse, search, try, build a basket.
 - Ask at the first action that truly needs identity, and say why there.
 - Offer a guest path when the law and the task allow it (PAY-01).
+- Place the request right after a first success, and word the way out neutrally ("Later").
 - Keep everything done so far after sign-in.
 **Avoid:** Walls on the first screen, a "skip" link nobody can find, losing the draft or basket at sign-up. When nothing exists without an account (banking), sign-in first is right, with a short explanation.
 **Build:** Anonymous session id merged on sign-in; return to the exact pending action; `autocomplete` on every credential field; passkeys where available.
 **Check:** Install fresh: how many useful things can someone do before the first form?
-**Evidence:** practice · Apple's [Managing accounts](https://developer.apple.com/design/human-interface-guidelines/managing-accounts) guidance also advises delaying sign-in.
+**Evidence:** practice · Apple's [Managing accounts](https://developer.apple.com/design/human-interface-guidelines/managing-accounts) guidance also advises delaying sign-in. Duolingo credits moving its sign-up screen back a few steps with about 20% more daily users ([First Round Review](https://review.firstround.com/the-tenets-of-a-b-testing-from-duolingos-master-growth-hacker/)); one product, company account.
 
 ## SELL-10 — Let the cart open over the shelf, and stay
 **When:** Add to cart where baskets often hold several items.
@@ -164,3 +165,42 @@
 **Build:** Accessible rating text ("4.4 out of 5, 212 reviews"); filter by score; structured data only for reviews shown on the page.
 **Check:** Can someone find the main complaint in two taps, and your answer to it?
 **Evidence:** research · Spiegel Research Center, [How Online Reviews Influence Sales](https://spiegel.medill.northwestern.edu/How-Online-Reviews-Influence-Sales): purchase likelihood was highest around 4.2-4.5 stars, varying by product. An observation, not a target to engineer.
+
+## SELL-14 — Make leaving as easy as joining
+**When:** Subscriptions, trials, memberships, newsletters, accounts.
+**Problem:** A loud way in and a hidden way out earns a month of revenue and costs trust, complaints and, in many places, fines.
+**Do:**
+- Give refusal a real button, the same size and shape as acceptance, with neutral words ("No thanks").
+- Offer cancellation through the same channel as sign-up, in a comparable number of steps.
+- Show the end date, what stays available until then, and any refund, then confirm by email.
+- Limit retention to one optional offer that can be skipped in one press.
+**Avoid:** Refusals worded as a loss, gray text links for "no", several "are you sure" screens, phone-only cancellation, pre-checked renewals.
+**Build:** A cancel link in the account menu; `<button>` for both choices with equal contrast (4.5:1) and target size; focus order that does not favor one; idempotent cancel endpoint; a clear error path with a way to reach a person.
+**Check:** Count the presses to join and to leave: are they about equal, including by keyboard?
+**Evidence:** case-study · The FTC's [2025 settlement with Amazon](https://www.ftc.gov/news-events/news/press-releases/2025/09/ftc-secures-historic-25-billion-settlement-against-amazon) requires a conspicuous decline button and simple cancellation. Check local consumer law too.
+
+## SELL-15 — Offer a short set of plans, and recommend one honestly
+**When:** Pricing pages, packages, service levels.
+**Problem:** People judge a price against its neighbors. Too many or near-identical plans turn a decision into homework.
+**Do:**
+- Show about three plans that differ in ways a customer can name.
+- Make the one that suits most people the visual lead: position, contrast, and the only filled button.
+- Tell who each plan is for, and list differences rather than everything.
+- Use "most chosen" only when your own data says so; otherwise write "recommended for…".
+**Avoid:** A plan that exists only to make another look better, invented popularity, hiding the cheapest plan, burying the billing period.
+**Build:** A list of cards with a heading each; badge text inside the heading so it is announced; on mobile keep price order and let the lead stand out by style, not by shuffling the reading order.
+**Check:** Cover the prices: can someone say which plan fits them, and why?
+**Evidence:** research · Asymmetric dominance: Huber, Payne & Puto (1982). Choice overload is not universal: a meta-analysis by Scheibehenne, Greifeneder & Todd (2010) found a mean effect near zero, with wide variation. Test the number of plans on your own page.
+
+## SELL-16 — Let the button say the result, and answer the doubt below it
+**When:** Main calls to action: book, request, start, buy.
+**Problem:** "Submit" describes the form, not the gain, and leaves the last objection unanswered.
+**Do:**
+- Verb plus outcome, in the customer's words ("Book my table").
+- One line underneath for the main worry: cost, commitment, cancellation.
+- Add social proof only if it is real, recent and allowed.
+- Give it the sole accent color on screen (VIS-01) and at least 44 px of height.
+**Avoid:** Pressure countdowns, invented crowds, labels that change meaning between screens, a promise the next page does not keep.
+**Build:** Native `<button>` or `<a>` according to what it does; `aria-describedby` linking the reassurance; visible focus; respect `prefers-reduced-motion` for hover effects.
+**Check:** Read the button alone, out of context: is it clear what happens next?
+**Evidence:** practice

@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.4.0
+- Seven new rules (leaving as easy as joining, honest plans, button wording, one search, listing photos, cover images, continuous corners); three enriched
+
 ## 1.3.0
 - New rule: choose the motion curve by the role of the movement
 

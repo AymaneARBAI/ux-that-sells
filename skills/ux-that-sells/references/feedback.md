@@ -31,11 +31,11 @@
 - Real progress when measurable; named steps when not ("Checking card… Booking…").
 - For several seconds, show the steps as separate segments and check each one off when it truly ends.
 - Put it where the person acted, then confirm in the same place.
-- Use skeletons that match the final layout for content.
+- Use skeletons that match the final layout for content, so nothing moves when it arrives; keep a spinner for short, shapeless waits.
 **Avoid:** Fake bars that stall at 99%, steps that tick on a timer instead of real events, full-screen blockers for a local action, layout shift when content arrives.
 **Build:** `<progress>` or `role="progressbar"`; reserve dimensions; optimistic updates with rollback for low-risk actions.
 **Check:** At any moment, can the person tell that it is working, and whether they may leave?
-**Evidence:** practice
+**Evidence:** practice · Studies on skeletons versus spinners are small and disagree; see [NN/g on skeleton screens](https://www.nngroup.com/articles/skeleton-screens/). Pair with `aria-busy` and stop shimmer under reduced motion.
 
 ## FB-04 — Make confirmations say exactly what happens
 **When:** Dialogs before consequences: delete, cancel, send, publish.

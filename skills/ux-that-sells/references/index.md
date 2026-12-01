@@ -1,6 +1,6 @@
 # Pattern index
 
-Generated from the pattern files. 90 patterns.
+Generated from the pattern files. 97 patterns.
 
 ## checkout.md
 
@@ -23,6 +23,8 @@ Generated from the pattern files. 90 patterns.
 | CONT-04 | Put words on screen when they are heard | Captions, narrated demos, karaoke text, guided tours. | practice |
 | CONT-05 | Make the empty state a first step | New accounts, no results, cleared lists, finished tasks. | practice |
 | CONT-06 | Say one thing at the top, and let people move the rest | Home page heroes, banners, promotional carousels. | research |
+| CONT-07 | Let the photo carry the listing | Rooms, rentals, restaurants, shops, workshops, before/after work. | research |
+| CONT-08 | Show the side of the product this person came for | Catalogs and media with several good images per item, and a known interest. | research |
 
 ## feedback.md
 
@@ -102,6 +104,7 @@ Generated from the pattern files. 90 patterns.
 | NAV-13 | Put the frequent action where the thumb rests | Mobile screens with one repeated action. | research |
 | NAV-14 | A notification opens what it announced | Push, email, SMS and in-app alerts. | practice |
 | NAV-15 | Keep daily destinations in sight | Apps and mobile sites whose main sections sit behind a menu icon. | research |
+| NAV-16 | One obvious way to search | Catalogs, listings, property, travel and job sites. | practice |
 
 ## selling.md
 
@@ -120,6 +123,9 @@ Generated from the pattern files. 90 patterns.
 | SELL-11 | Show the size next to something familiar | Furniture, decor, bags, tools, jewelry, packaged goods: anything whose size matters. | research |
 | SELL-12 | Translate each specification into a moment | Technical products, services with options, plans. | practice |
 | SELL-13 | Let reviews look as mixed as they are | Any page with ratings or testimonials. | research |
+| SELL-14 | Make leaving as easy as joining | Subscriptions, trials, memberships, newsletters, accounts. | case-study |
+| SELL-15 | Offer a short set of plans, and recommend one honestly | Pricing pages, packages, service levels. | research |
+| SELL-16 | Let the button say the result, and answer the doubt below it | Main calls to action: book, request, start, buy. | practice |
 
 ## visual.md
 
@@ -136,3 +142,4 @@ Generated from the pattern files. 90 patterns.
 | VIS-09 | Bars compare, lines follow time | Dashboards, reports, store statistics. | practice |
 | VIS-10 | Let words grow without breaking the layout | Buttons, menus, cards and lists in several languages or text sizes. | standard |
 | VIS-11 | Make the photo serve the words | Heroes, banners, cards with text over images. | standard |
+| VIS-12 | Ease into corners where the browser allows it | Large cards, buttons, app icons and device frames with a generous radius. | practice |

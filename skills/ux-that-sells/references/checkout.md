@@ -5,11 +5,12 @@
 **Problem:** Asking for an account before payment interrupts someone who has already decided.
 **Do:**
 - Make guest checkout the most visible path; keep sign-in as a quiet link.
+- Label the step by what comes next ("Continue"), not by the account ("Register"), and say that an account is optional.
 - Offer account creation *after* the order, with the data already filled in (choose a password, done).
 **Avoid:** Hiding the guest option below sign-in and register; losing the cart on login.
 **Build:** Ask for the email first: it supports guest receipts, cart recovery with consent, and detecting an existing account without forcing it.
 **Check:** From cart to payment, is there any screen that cannot be passed without a password?
-**Evidence:** research · forced accounts appear among the abandonment reasons in [Baymard's cart abandonment research](https://baymard.com/blog/cart-abandonment-rate-statistics).
+**Evidence:** research · forced accounts appear among the abandonment reasons in [Baymard's cart abandonment research](https://baymard.com/blog/cart-abandonment-rate-statistics). Jared Spool reports 45% more completed purchases at one unnamed retailer after such a change ([The $300 Million Button](https://articles.centercentre.com/three_hund_million_button/)); author's own account.
 
 ## PAY-02 — Show the real total early
 **When:** Cart and every checkout step.
