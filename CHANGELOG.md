@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.2.1
+- Add the Reflet Origin film
+
 ## 1.2.0
 - 12 new rules: cart panel, product scale, specifications, honest reviews, visible navigation, still hero, and six on avoiding a generic look
 

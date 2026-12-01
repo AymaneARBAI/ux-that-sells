@@ -31,6 +31,8 @@ Then ask:
 
 Every rule says what to build, how to check it, and how strong its evidence is.
 
+<a href="https://github.com/AymaneARBAI/ux-that-sells/releases/tag/film"><img src="assets/film.jpg" alt="Watch the Reflet Origin film" width="100%"></a>
+
 <a href="https://refletorigin.com"><img src="assets/reflet-origin.png" alt="Websites and apps, made by Reflet Origin" width="100%"></a>
 
 <sub>Text and code: MIT. Reflet Origin name, logo and images: all rights reserved.</sub>
