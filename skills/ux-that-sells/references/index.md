@@ -1,6 +1,6 @@
 # Pattern index
 
-Generated from the pattern files. 89 patterns.
+Generated from the pattern files. 90 patterns.
 
 ## checkout.md
 
@@ -81,6 +81,7 @@ Generated from the pattern files. 89 patterns.
 | MOT-06 | Add depth by speed, gently | Story or brand pages with layered visuals. | practice |
 | MOT-07 | Let the word to remember arrive first | Short animated headlines and taglines (about 3-5 words). | practice |
 | MOT-08 | Finish the swipe people began | Cards, sheets, carousels, swipe actions. | practice |
+| MOT-09 | Choose the curve by the role of the movement | Sheets, menus, toasts, reordered rows, anything that travels across the screen. | practice |
 
 ## navigation.md
 

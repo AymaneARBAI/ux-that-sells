@@ -101,3 +101,16 @@ starting points to tune by eye; every pattern needs a reduced-motion version.
 **Build:** Pointer events with capture, `touch-action: pan-y`, velocity from the last 100 ms, transform only. Reduced motion: fade. Keyboard: the button.
 **Check:** Try slow long, short fast and hesitant gestures: does each end as intended?
 **Evidence:** practice
+
+## MOT-09 — Choose the curve by the role of the movement
+**When:** Sheets, menus, toasts, reordered rows, anything that travels across the screen.
+**Problem:** Constant speed with a dead stop reads as mechanical, and one curve for everything makes exits drag or entrances hesitate.
+**Do:**
+- Entering, or answering a tap: fast start, soft landing (ease out).
+- Leaving for good: gentle start, then faster (ease in), shorter than the entrance.
+- Moving from one visible place to another: soft at both ends (ease in-out).
+- Following a finger: no curve while it is held; on release, continue from its speed.
+**Avoid:** Linear for travel (keep it for progress, spinners and color); ease in on a response to a tap, since it looks like lag; overshoot on errors, money or destructive actions.
+**Build:** Tokens: `--enter:cubic-bezier(.2,.8,.2,1)`, `--leave:cubic-bezier(.4,0,1,1)`, `--move:cubic-bezier(.4,0,.2,1)`, each paired with a duration (MOT-01). Transitions, not keyframes, so a reversed gesture starts from the current position. Reduced motion: short fade or instant change, same final state, focus moved at the same moment.
+**Check:** Play it at 10% speed: does anything stop dead or start late? Reverse it midway: does it jump?
+**Evidence:** practice

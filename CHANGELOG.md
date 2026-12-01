@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.3.0
+- New rule: choose the motion curve by the role of the movement
+
 ## 1.2.3
 - English version of the film
 
