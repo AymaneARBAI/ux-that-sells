@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.2.2
+- Play the film in place
+
 ## 1.2.1
 - Add the Reflet Origin film
 
