@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.2.3
+- English version of the film
+
 ## 1.2.2
 - Play the film in place
 
