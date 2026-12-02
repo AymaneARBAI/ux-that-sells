@@ -147,9 +147,10 @@
 **Problem:** Ratings, codes and units mean little until people relate them to their own day.
 **Do:**
 - Lead with the use, keep the figure beside it ("Survives rain · IPX4").
+- On an offer page, open with what the purchase changes in the buyer's life, as two or three concrete moments, then list what is included.
 - State the condition behind the figure (volume, temperature, load).
 - Keep the full sheet one tap away for those who compare.
-**Avoid:** Replacing the figure with a vague promise, uses the product is not rated for, unexplained acronyms.
+**Avoid:** Replacing the figure with a vague promise, picturing an outcome the offer cannot deliver, uses the product is not rated for, unexplained acronyms.
 **Build:** A short benefit list, then a `<table>` with row headers; same units across comparable products.
 **Check:** Can a newcomer say what each line changes for them, and an expert still find the number?
 **Evidence:** practice
@@ -203,4 +204,17 @@
 **Avoid:** Pressure countdowns, invented crowds, labels that change meaning between screens, a promise the next page does not keep.
 **Build:** Native `<button>` or `<a>` according to what it does; `aria-describedby` linking the reassurance; visible focus; respect `prefers-reduced-motion` for hover effects.
 **Check:** Read the button alone, out of context: is it clear what happens next?
+**Evidence:** practice
+
+## SELL-17 — Open with the visitor, not the company
+**When:** Home pages, service pages, about sections, first lines of ads and emails.
+**Problem:** A page whose sentences all start with "we" talks about the business while the visitor is looking for their own problem, and does not find it.
+**Do:**
+- Start with the visitor's situation or goal, in their words, in the first line.
+- Say what changes for them, then how you do it.
+- Place the company's story, years and credentials right after, as proof of that claim.
+- Keep "we" for commitments: what you will do, and what happens next.
+**Avoid:** A headline about the company's passion or history, addressing everyone at once, flattering copy with no concrete situation, promising outcomes you cannot guarantee.
+**Build:** Read the page's first screen and count sentences whose subject is the company versus the visitor; rewrite until the visitor leads. One primary situation per page, others linked. Proof next to the claim it supports (LOOK-05 for figures, SELL-13 for reviews).
+**Check:** Cover the logo: can a stranger tell within five seconds whether this page is for them, and what they would get?
 **Evidence:** practice

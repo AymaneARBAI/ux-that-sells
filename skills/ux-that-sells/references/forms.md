@@ -170,3 +170,16 @@
 **Build:** Keep it focusable with `aria-disabled="true"` and a described reason rather than `disabled`; on press, focus the missing field. Reduced motion: outline instead of pulse.
 **Check:** Leave one field empty and press: does the page name it within a second?
 **Evidence:** practice
+
+## FORM-15 — Take a one-time code in one field
+**When:** Verification codes sent by SMS, email or an authenticator.
+**Problem:** A row of single-character boxes breaks paste and autofill, so people retype a code they already hold, and one wrong digit often costs the whole entry.
+**Do:**
+- Use one input that accepts the full code typed, pasted or filled by the device.
+- Strip spaces, dashes and surrounding text from what was pasted before checking it.
+- Let the system suggest the code it just received, and submit once the length is reached.
+- On a wrong code, keep what was typed, select it or place the caret in it, and say what to do next.
+**Avoid:** One input per digit with scripted focus jumps, blocking paste, clearing the field after an error, submitting on a partial code.
+**Build:** `<input type="text" inputmode="numeric" autocomplete="one-time-code" maxlength>` with a visible label; boxes, if wanted, are drawn behind a single real input with letter spacing. Web OTP API where available, as an enhancement. Errors in an `aria-live` region and linked with `aria-describedby`. Pair with FORM-06 for the lifetime and resend.
+**Check:** Paste "Your code: 481 906" into it: does it fill? Fix only the third digit with the keyboard: do the others stay?
+**Evidence:** practice

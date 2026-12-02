@@ -1,6 +1,6 @@
 # Pattern index
 
-Generated from the pattern files. 97 patterns.
+Generated from the pattern files. 106 patterns.
 
 ## checkout.md
 
@@ -25,6 +25,9 @@ Generated from the pattern files. 97 patterns.
 | CONT-06 | Say one thing at the top, and let people move the rest | Home page heroes, banners, promotional carousels. | research |
 | CONT-07 | Let the photo carry the listing | Rooms, rentals, restaurants, shops, workshops, before/after work. | research |
 | CONT-08 | Show the side of the product this person came for | Catalogs and media with several good images per item, and a known interest. | research |
+| CONT-09 | Let the picture follow the scrub | Seek bars in video and audio players. | practice |
+| CONT-10 | Let images arrive, not pop | Hero images, galleries, product photos, article covers. | practice |
+| CONT-11 | Teach in place, one tip at a time | First use of an app, new features, unfamiliar gestures. | practice |
 
 ## feedback.md
 
@@ -40,6 +43,7 @@ Generated from the pattern files. 97 patterns.
 | FB-08 | Make refresh visible from pull to result | Pull-to-refresh, live lists, sync. | practice |
 | FB-09 | Show where things went | Add to cart, save to gallery, move, archive, download. | practice |
 | FB-10 | Keep a setting the moment it changes | Preference switches and selects without a submit. | practice |
+| FB-11 | Never make typing wait for results | Search-as-you-type, filters, autocomplete, live validation. | practice |
 
 ## forms.md
 
@@ -59,6 +63,7 @@ Generated from the pattern files. 97 patterns.
 | FORM-12 | Pair a slider with a field | Budgets, loans, quantities, filters with exact values. | practice |
 | FORM-13 | Judge a field after it, not during it | Email, phone, card, postcode and other formatted inputs. | practice |
 | FORM-14 | A blocked button must say what is missing | Any submit that can be unavailable. | practice |
+| FORM-15 | Take a one-time code in one field | Verification codes sent by SMS, email or an authenticator. | practice |
 
 ## generic.md
 
@@ -105,6 +110,8 @@ Generated from the pattern files. 97 patterns.
 | NAV-14 | A notification opens what it announced | Push, email, SMS and in-app alerts. | practice |
 | NAV-15 | Keep daily destinations in sight | Apps and mobile sites whose main sections sit behind a menu icon. | research |
 | NAV-16 | One obvious way to search | Catalogs, listings, property, travel and job sites. | practice |
+| NAV-17 | A badge must match what is behind it | Unread counts and dots on tabs, icons, menus and app icons. | practice |
+| NAV-18 | Name each language in its own language | Language and region switchers. | practice |
 
 ## selling.md
 
@@ -126,6 +133,7 @@ Generated from the pattern files. 97 patterns.
 | SELL-14 | Make leaving as easy as joining | Subscriptions, trials, memberships, newsletters, accounts. | case-study |
 | SELL-15 | Offer a short set of plans, and recommend one honestly | Pricing pages, packages, service levels. | research |
 | SELL-16 | Let the button say the result, and answer the doubt below it | Main calls to action: book, request, start, buy. | practice |
+| SELL-17 | Open with the visitor, not the company | Home pages, service pages, about sections, first lines of ads and emails. | practice |
 
 ## visual.md
 
@@ -143,3 +151,4 @@ Generated from the pattern files. 97 patterns.
 | VIS-10 | Let words grow without breaking the layout | Buttons, menus, cards and lists in several languages or text sizes. | standard |
 | VIS-11 | Make the photo serve the words | Heroes, banners, cards with text over images. | standard |
 | VIS-12 | Ease into corners where the browser allows it | Large cards, buttons, app icons and device frames with a generous radius. | practice |
+| VIS-13 | Give the main product room | Product heroes, premium or considered purchases, landing pages built around one offer. | practice |

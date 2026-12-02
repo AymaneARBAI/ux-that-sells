@@ -196,3 +196,29 @@
 **Build:** `<search>` with a labeled `type="search"` input; filters in the URL; announce the result count with `role="status"`; debounce live results; for zero results, offer to loosen the last filter.
 **Check:** Ask someone to find an item: do they hesitate about where to start?
 **Evidence:** practice
+
+## NAV-17 — A badge must match what is behind it
+**When:** Unread counts and dots on tabs, icons, menus and app icons.
+**Problem:** A badge that stays lit after a visit, or counts things that are not there, sends people in to check for nothing, and they stop trusting every badge after it.
+**Do:**
+- Count exactly the items a person will see marked as new behind that entry.
+- Clear or lower the badge when the items are seen, on every device signed in.
+- Let it shrink or fade briefly instead of vanishing, so the change is noticed.
+- Cap large numbers ("99+") and use a plain dot when the count does not matter.
+**Avoid:** Badges for promotions, a count kept in a separate store from the list, clearing on open what was never shown (items below the fold of a long list), red for anything that is not waiting.
+**Build:** Derive the count from the same query as the list, never from a second counter. Mark as seen when rows enter the viewport or the list opens, then sync. Exit in about 200 ms, instant under reduced motion. Accessible name on the control ("Messages, 3 unread"), not a number read alone; no badge text when zero.
+**Check:** Open the entry: does the number equal the rows marked new? Go back: is the badge gone, here and on a second device?
+**Evidence:** practice
+
+## NAV-18 — Name each language in its own language
+**When:** Language and region switchers.
+**Problem:** A list of languages written in the current language is unreadable to exactly the people who need it: those who landed on the wrong one.
+**Do:**
+- Write every option in its own language and script ("Deutsch", "Français", "日本語").
+- Mark the current one, and keep the switcher in the same visible place on every page.
+- Keep the person on the same page after switching, and remember the choice.
+- Suggest a language from the browser setting, but never lock someone into it.
+**Avoid:** Flags alone (a flag is a country, not a language), names translated into the current language, a switcher only in the footer or behind settings, redirecting by location with no way back.
+**Build:** Links or a menu with `lang` and `hreflang` on each option so screen readers pronounce them correctly; `aria-current="true"` on the active one; a globe icon plus the language name or code as the trigger label. Store the choice, and send `Content-Language` and `<html lang>` accordingly.
+**Check:** Switch the site to a language you cannot read: can you find your way back in one glance, from any page?
+**Evidence:** practice

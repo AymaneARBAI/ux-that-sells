@@ -123,3 +123,16 @@
 **Build:** Optimistic update with rollback; one source of truth; version or timestamp to resolve conflicts; polite `role="status"`.
 **Check:** Change, leave at once, reopen on another device: is it the same?
 **Evidence:** practice
+
+## FB-11 — Never make typing wait for results
+**When:** Search-as-you-type, filters, autocomplete, live validation.
+**Problem:** When each keystroke waits for a request or a heavy render, letters show late, people think they mistyped, type again and end up with a garbled query.
+**Do:**
+- Show each character the instant it is typed; the field never waits for anything.
+- Let results follow after a short pause in typing, and ignore answers to older queries.
+- Keep the previous results visible, dimmed, until the new ones are ready.
+- Put the loading sign on the results, never inside or over the field.
+**Avoid:** Disabling or re-rendering the input while fetching, a request per keystroke with answers applied in arrival order, clearing the list on every letter, moving focus away from the field.
+**Build:** Input state updated synchronously; query debounced by about 150–300 ms, previous request cancelled (`AbortController`) or its answer discarded by sequence number; heavy lists rendered at lower priority or virtualized. `aria-busy` on the results region and a polite live message for the count ("12 results"), not for every keystroke. Enter still submits immediately.
+**Check:** Throttle the network and type fast: does every letter appear at once, and do the final results match the final text?
+**Evidence:** practice

@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.0
+- Nine new patterns: one-time code field, truthful badges, language names, live scrubbing, images that arrive, tips in place, typing never waits, visitor-first copy, room for the main product. SELL-12 extended.
+
 ## 1.4.0
 - Seven new rules (leaving as easy as joining, honest plans, button wording, one search, listing photos, cover images, continuous corners); three enriched
 

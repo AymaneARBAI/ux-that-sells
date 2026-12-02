@@ -99,3 +99,42 @@
 **Build:** Pick the variant server-side to prevent flicker; a default when there is no signal or consent; same dimensions and an `alt` per variant.
 **Check:** Does the image still describe the item fairly to someone with other tastes?
 **Evidence:** research · Netflix reported that artwork was the biggest influence on what members chose to watch and held over 82% of their focus while browsing ([The power of a picture](https://about.netflix.com/en/news/the-power-of-a-picture)). Company data about one service.
+
+## CONT-09 — Let the picture follow the scrub
+**When:** Seek bars in video and audio players.
+**Problem:** If nothing changes while the bar is dragged, people release blind, land in the wrong place and try again.
+**Do:**
+- Update the frame, or a preview thumbnail, while the handle moves.
+- Enlarge the handle and the track while they are held, with a hit area larger than the visible bar.
+- Show the exact time next to the handle during the drag.
+- Seek on release to where the handle was let go, and keep the previous state (playing or paused).
+**Avoid:** Seeking only on release with no preview, a handle that jumps back while buffering, a tooltip hidden under the finger, restarting playback after every seek.
+**Build:** `<input type="range">` or a slider role with `aria-valuetext` giving the time ("2 minutes 14 of 5 minutes"); arrow keys step a few seconds, Page keys step more, Home and End jump. Preview from a thumbnail sprite or low-resolution track; show buffered ranges. Touch target at least 44 px high.
+**Check:** With one thumb, land within two seconds of a chosen moment on the first try. Then do it with the keyboard.
+**Evidence:** practice
+
+## CONT-10 — Let images arrive, not pop
+**When:** Hero images, galleries, product photos, article covers.
+**Problem:** An empty box that suddenly becomes a photo, and pushes the text down as it does, makes the page feel slow and unstable.
+**Do:**
+- Reserve the image's exact space before it loads.
+- Show something at once: a tiny blurred version, or the image's dominant color.
+- Fade or sharpen into the full image in place, with no movement around it.
+- Load the main image first; defer only those below the fold.
+**Avoid:** A spinner inside an image box, lazy-loading the main image, placeholders with a different ratio, a long fade that delays a picture already loaded.
+**Build:** `width` and `height` attributes or `aspect-ratio`; a blurred placeholder of a few hundred bytes inlined as a background, or a solid color; transition of 200–400 ms, none under reduced motion or when the image comes from cache. `fetchpriority="high"` on the main image, `loading="lazy"` below the fold, `srcset` and `sizes`, real `alt` text from the start.
+**Check:** Throttle the network: does anything move when the image lands? Is the first second more than a grey box?
+**Evidence:** practice
+
+## CONT-11 — Teach in place, one tip at a time
+**When:** First use of an app, new features, unfamiliar gestures.
+**Problem:** A slideshow of tips before the product is skipped unread, and forgotten by the time the tip would help.
+**Do:**
+- Let people in first; explain a control next to it, the first time it becomes relevant.
+- Show one tip at a time, and the next only after the previous action was done or dismissed.
+- Give every tip a way to close it, and one way to turn all tips off.
+- Prefer a design that needs no tip: a clear label, a sensible default, a filled example.
+**Avoid:** Mandatory tours, several callouts at once, tips that cover the control they describe, tips that return after being dismissed, teaching a gesture that has no visible alternative.
+**Build:** Non-modal popover anchored to the control, reachable by keyboard and announced politely (`role="status"` or a described-by link), dismissed with Escape; dismissal stored per account. Each tip triggered by a state ("has a booking, never invited anyone"), not by a screen count. A help entry where tips can be read again.
+**Check:** Skip everything: can a newcomer still complete the main task? Does each tip appear only when its action is possible?
+**Evidence:** practice

@@ -147,3 +147,16 @@
 **Build:** `border-radius: 26px; corner-shape: squircle;` — engines without support ignore the second line. Adjust the radius inside `@supports (corner-shape: squircle)`. Check outline, shadow and clipped children.
 **Check:** Disable the property: is the layout identical and still finished?
 **Evidence:** practice · [corner-shape values on MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/corner-shape-value); support is still limited, so verify it before relying on it.
+
+## VIS-13 — Give the main product room
+**When:** Product heroes, premium or considered purchases, landing pages built around one offer.
+**Problem:** A screen packed with items, banners and price tags gives no place to look, and everything on it reads as discounted.
+**Do:**
+- Show one product, or one idea, per screen, with generous empty space around it.
+- Keep the name, a quiet price and a single main action close together.
+- Remove competing banners and badges from that screen; move the rest of the range below.
+- Use space, not size or color, to say what matters.
+**Avoid:** Applying this to comparison grids, search results and reorder lists, where density helps; hiding the price; emptiness that pushes the action below the fold on small screens.
+**Build:** A spacing scale with large steps for the hero (for example 48–96 px around the product), a constrained text width, one accent (VIS-01). Check the smallest supported screen: product, name, price and action in the first view. Real product imagery with `alt`.
+**Check:** Squint at the screen: is there one obvious thing? Is the action still reachable without scrolling on a small phone?
+**Evidence:** practice
