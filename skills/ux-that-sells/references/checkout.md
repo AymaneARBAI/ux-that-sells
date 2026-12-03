@@ -37,7 +37,7 @@
 **Evidence:** research · [Baymard: promotional fields](https://baymard.com/guidelines/615-how-to-display-promotional-fields) and [NN/g: applying discounts](https://www.nngroup.com/articles/applying-discounts/).
 
 ## PAY-04 — Ask only for what the order needs
-**When:** Any order, booking or quote form.
+**When:** Any order, booking, quote or sign-up form.
 **Problem:** Every irrelevant field ("Company") adds doubt: is it required, what do I write, why do they want it?
 **Do:**
 - Justify each field by what breaks without it; remove or defer the rest.
@@ -47,7 +47,7 @@
 **Avoid:** Splitting phone or names into pieces; asking twice for the same thing; optional marketing questions inside the purchase.
 **Build:** `autocomplete="name" / "email" / "tel" / "street-address" / "postal-code" / "cc-number"`; `inputmode="numeric"` for digits.
 **Check:** For each field, name who uses the answer and when. Does browser autofill fill the whole form?
-**Evidence:** research · [Baymard: form fields per checkout](https://baymard.com/blog/checkout-flow-average-form-fields) (2024 average 11.3; most sites need about 8).
+**Evidence:** research · [Baymard: form fields per checkout](https://baymard.com/blog/checkout-flow-average-form-fields) (2024 average 11.3; most sites need about 8). Expedia removed an optional "Company" field that some customers filled with their bank's name, then the bank's address, so card address checks failed; its analytics lead put the gain at about $12 million a year (Joe Megibow, 2010, [reported by FlowingData](https://flowingdata.com/2010/11/05/simple-analysis-makes-expedia-extra-12m)).
 
 ## PAY-05 — Give payment its own visibly protected space
 **When:** Card or bank details on the page.

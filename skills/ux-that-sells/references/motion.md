@@ -43,15 +43,16 @@ starting points to tune by eye; every pattern needs a reduced-motion version.
 **Evidence:** practice
 
 ## MOT-04 — Close the gap, don't teleport
-**When:** Adding, removing, sorting or filtering rows.
+**When:** Adding, removing, sorting or filtering rows; any layout that rearranges itself on rotation, resize or expand.
 **Problem:** A row disappears and everything snaps, so people lose their place.
 **Do:**
 - Fade the row first, *then* slide the others into the space.
 - For insertion, open the space first and then fade in.
 - Keep the surrounding rows legible throughout.
+- When a whole layout reflows, such as after turning a phone, move each block from its old place to its new one, in reading order with a short stagger, instead of cutting to the new arrangement.
 **Avoid:** Animating height row by row on long lists (jank); animating all rows at once on re-sort with hundreds of items.
 **Build:** FLIP, `document.startViewTransition`, or your framework's list transitions: about 120 ms fade, then 200 ms move. Move focus to the next row.
-**Check:** Follow one neighbor with your eyes during deletion: did you lose it?
+**Check:** Follow one neighbor with your eyes during deletion: did you lose it? Rotate the device while reading: can you keep your eye on the headline and find the button without searching?
 **Evidence:** practice
 
 ## MOT-05 — Carry one shared object between screens

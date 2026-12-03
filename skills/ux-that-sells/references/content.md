@@ -138,3 +138,16 @@
 **Build:** Non-modal popover anchored to the control, reachable by keyboard and announced politely (`role="status"` or a described-by link), dismissed with Escape; dismissal stored per account. Each tip triggered by a state ("has a booking, never invited anyone"), not by a screen count. A help entry where tips can be read again.
 **Check:** Skip everything: can a newcomer still complete the main task? Does each tip appear only when its action is possible?
 **Evidence:** practice
+
+## CONT-12 — Stage a product demo, don't just film the screen
+**When:** Product videos, app store previews, onboarding clips, social posts that show an interface.
+**Problem:** A raw capture shows the whole interface at its true size; on a phone it turns into a grey mosaic where nobody can tell what matters or what just happened.
+**Do:**
+- Crop to the one area where the action happens; drop sidebars, toolbars and unrelated panels.
+- Scale that area until its body text reads at phone size.
+- Lead the eye with a single pointer or touch mark, one action at a time, with a short pause after each result.
+- Play real states in order (choice, selection, confirmation) with plausible, invented data.
+**Avoid:** A full desktop shrunk onto a phone, a pointer that wanders, several things changing at once, recordings sped up until nothing is legible, showing features the product does not have.
+**Build:** Rebuild the key component in a clean frame (live HTML or a design file) instead of filming the app; script the pointer path; export in the target ratio (9:16 or 1:1); add captions for silent autoplay; provide a still or reduced-motion version.
+**Check:** Watch it on a phone at arm's length with the sound off: can you name each step and its outcome?
+**Evidence:** practice

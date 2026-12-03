@@ -3,7 +3,7 @@ name: ux-that-sells
 description: Field-tested UI/UX patterns for building websites, online stores and apps that feel effortless and convert better. Use this skill whenever you build, redesign, review, audit or fix any user interface - landing page, product page, pricing, cart, checkout, payment, form, login, password, menu, tab bar, modal, toast, list, chat, gallery, video player, dashboard, animation or micro-interaction - and whenever the user says a page "feels slow", "feels cheap", "doesn't convert", "loses customers", "people abandon the cart/form", "looks generic", "looks AI-made", or asks how to sell more, even if they never say "UX". Also use it to choose animation durations, button states, error messages, confirmation dialogs and mobile touch behavior.
 license: MIT
 metadata:
-  version: "1.5.0"
+  version: "1.6.0"
 ---
 
 # UX that sells
@@ -29,12 +29,12 @@ pattern in one line each; start there when unsure.
 
 | If the work touches… | Read |
 |---|---|
-| Product page, price, sizes, delivery, landing page story, launch, asking permission, loyalty progress, sign-in timing, adding to cart, product scale, specs, reviews | `references/selling.md` |
+| Product page, price, sizes, delivery, landing page story, launch, asking permission, loyalty progress, sign-in timing, adding to cart, product scale, specs, reviews, setting the scene | `references/selling.md` |
 | Cart, checkout, account creation, coupon, card payment | `references/checkout.md` |
-| Inputs, labels, phone, password, one-time code, keyboard, checkboxes, switches, dates, sliders, error timing, photo crop | `references/forms.md` |
-| Button states, loading, toasts, confirm/delete, undo, likes, refresh, saved settings | `references/feedback.md` |
+| Inputs, labels, phone, password, one-time code, keyboard, checkboxes, switches, dates, sliders, error timing, photo crop, session expiry, time zones | `references/forms.md` |
+| Button states, loading, toasts, confirm/delete, undo, likes, refresh, saved settings, camera scanning, offline | `references/feedback.md` |
 | Menus, tabs, back, headers, drawers, sheets, sidebars, pagination, settings, notifications, embedded maps | `references/navigation.md` |
-| Chat, feeds, video, captions, empty states, heroes and carousels | `references/content.md` |
+| Chat, feeds, video, captions, empty states, heroes and carousels, product demo videos | `references/content.md` |
 | Any animation: duration, order, transitions, scroll depth, lists moving, swipes | `references/motion.md` |
 | A new page or redesign that must not look templated or AI-generated | `references/generic.md` |
 | Color emphasis, hierarchy, showing numbers, charts, shadows, dark mode, spacing, text on photos, corner geometry | `references/visual.md` |

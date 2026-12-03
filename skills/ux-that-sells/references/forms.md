@@ -183,3 +183,29 @@
 **Build:** `<input type="text" inputmode="numeric" autocomplete="one-time-code" maxlength>` with a visible label; boxes, if wanted, are drawn behind a single real input with letter spacing. Web OTP API where available, as an enhancement. Errors in an `aria-live` region and linked with `aria-describedby`. Pair with FORM-06 for the lifetime and resend.
 **Check:** Paste "Your code: 481 906" into it: does it fill? Fix only the third digit with the keyboard: do the others stay?
 **Evidence:** practice
+
+## FORM-16 — Never lose typed text to an expired session
+**When:** Long messages, quote requests, reviews, applications: any form behind a sign-in.
+**Problem:** The session times out while someone is writing, the page jumps to a sign-in screen, and the text is gone, so they write it again or give up.
+**Do:**
+- Warn about a minute before expiry, with one button to stay signed in.
+- Save a draft while people type.
+- If the session does end, open sign-in on top of the page, not in its place.
+- After signing in, return to the same field with the text and caret where they were; send only when asked.
+**Avoid:** Silent expiry, a submit redirected to a sign-in page that drops what was sent, warnings that steal focus mid-word, time limits shorter than the task needs.
+**Build:** Track expiry on the client; warning as an `alertdialog` with the time left and a keyboard-reachable extend action; draft in `localStorage` or IndexedDB keyed by form; sign-in in a modal that renews the token; on a 401, keep the request and replay it after re-authentication. WCAG 2.2.1 (Timing Adjustable) and 2.2.5 (Re-authenticating).
+**Check:** Write a long text, let the session expire, sign in again: is every character still there, in the same place?
+**Evidence:** standard · [WCAG 2.2, Re-authenticating](https://www.w3.org/WAI/WCAG22/Understanding/re-authenticating.html)
+
+## FORM-17 — Give every time its time zone
+**When:** Appointments, video calls, events, deliveries and deadlines seen by people in other places.
+**Problem:** "3 pm" is a different moment in each city; when the page does not say whose 3 pm, each person shows up at their own and the meeting is missed.
+**Do:**
+- Write the zone next to every time ("3 pm, Paris time").
+- Also show the time in the visitor's zone, labeled as theirs.
+- Keep both in the confirmation email, the reminders and the calendar invite.
+- Show the day as well: for the visitor it may fall on another date.
+**Avoid:** Bare times, abbreviations few people know (CEST, EDT), converting without saying so, letting a daylight-saving change shift a booking silently.
+**Build:** Store instants in UTC with the event's IANA zone; format with `Intl.DateTimeFormat` and `timeZone`; detect the visitor's zone with `Intl.DateTimeFormat().resolvedOptions().timeZone` and let them change it; calendar files with `TZID` or UTC times; mark up with `<time datetime>`.
+**Check:** Set your device to another continent and open the booking page, the email and the invite: do all three name the same moment, with its zone?
+**Evidence:** practice

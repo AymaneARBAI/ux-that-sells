@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.6.0
+- Six new patterns (staged demos, camera scans, offline state, session expiry, time zones, setting the scene) and richer evidence for progress bars, search debounce, form fields and layout motion
+
 ## 1.5.0
 - Nine new patterns: one-time code field, truthful badges, language names, live scrubbing, images that arrive, tips in place, typing never waits, visitor-first copy, room for the main product. SELL-12 extended.
 

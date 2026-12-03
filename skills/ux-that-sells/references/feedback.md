@@ -19,6 +19,7 @@
 - Rest → hover/focus → pressed → working → done (or error), each distinct.
 - Transform in place: label to progress to a check with a past-tense word ("Sent").
 - Keep width and position steady so nothing jumps.
+- At rest it must already read as pressable: clear contrast with what is behind it, a filled shape or slight depth, and a visible reaction when a pointer or finger comes close.
 **Avoid:** Success shown only by color; effects for mouse users only; staying on "done" when the action can be repeated.
 **Build:** A single `data-state` attribute drives styles; `role="status"` announces the outcome; preserve focus.
 **Check:** Screenshot each state in grayscale: can you tell them apart?
@@ -32,10 +33,11 @@
 - For several seconds, show the steps as separate segments and check each one off when it truly ends.
 - Put it where the person acted, then confirm in the same place.
 - Use skeletons that match the final layout for content, so nothing moves when it arrives; keep a spinner for short, shapeless waits.
+- When the work has slow and fast parts, run the slow ones first and let the bar finish briskly: people judge a wait mostly by how it ends.
 **Avoid:** Fake bars that stall at 99%, steps that tick on a timer instead of real events, full-screen blockers for a local action, layout shift when content arrives.
 **Build:** `<progress>` or `role="progressbar"`; reserve dimensions; optimistic updates with rollback for low-risk actions.
 **Check:** At any moment, can the person tell that it is working, and whether they may leave?
-**Evidence:** practice · Studies on skeletons versus spinners are small and disagree; see [NN/g on skeleton screens](https://www.nngroup.com/articles/skeleton-screens/). Pair with `aria-busy` and stop shimmer under reduced motion.
+**Evidence:** research · [Harrison, Amento, Kuznetsov & Bell, *Rethinking the Progress Bar*](https://www.chrisharrison.net/index.php/Research/ProgressBars) (UIST 2007): bars that sped up toward the end felt faster than steady ones of the same length. Pace the display within the real progress only; never invent it. Studies on skeletons versus spinners are small and disagree; see [NN/g on skeleton screens](https://www.nngroup.com/articles/skeleton-screens/). Pair with `aria-busy` and stop shimmer under reduced motion.
 
 ## FB-04 — Make confirmations say exactly what happens
 **When:** Dialogs before consequences: delete, cancel, send, publish.
@@ -134,5 +136,32 @@
 - Put the loading sign on the results, never inside or over the field.
 **Avoid:** Disabling or re-rendering the input while fetching, a request per keystroke with answers applied in arrival order, clearing the list on every letter, moving focus away from the field.
 **Build:** Input state updated synchronously; query debounced by about 150–300 ms, previous request cancelled (`AbortController`) or its answer discarded by sequence number; heavy lists rendered at lower priority or virtualized. `aria-busy` on the results region and a polite live message for the count ("12 results"), not for every keystroke. Enter still submits immediately.
-**Check:** Throttle the network and type fast: does every letter appear at once, and do the final results match the final text?
+**Check:** Throttle the network and type fast: does every letter appear at once, and do the final results match the final text? Make the answer to a short prefix arrive last on purpose: does it still lose to the full word?
+**Evidence:** practice
+
+## FB-12 — Show each stage of a camera scan
+**When:** QR codes, barcodes, cards, documents or receipts read through the camera.
+**Problem:** The preview looks the same whether the code is seen or not, so people move the phone, wait and retry, which makes reading even harder.
+**Do:**
+- Show where to aim before anything is found.
+- As soon as a code is detected, snap the frame onto it.
+- While decoding, show a brief activity cue on that frame.
+- On success, confirm in place (a check, a light haptic or sound) and open the result at once.
+- If nothing is read after a few seconds, say what to try: closer, more light, or typing the code.
+**Avoid:** A static overlay that never reacts, success shown only by a page change, an endless spinner, no manual alternative, asking for the camera before the person chose to scan (SELL-06).
+**Build:** Drive the frame from the scanner's detection callback (the bounding box from `BarcodeDetector` or the native SDK); announce "Code found" and the result in a live region; under reduced motion replace the sweep with a steady highlight; keep an "Enter the code" link visible.
+**Check:** Aim at a code, then at a blank wall: can you tell the two states apart before any page opens?
+**Evidence:** practice
+
+## FB-13 — Say you are offline, and keep what already loaded
+**When:** Apps and sites used on mobile networks: catalogs, orders, messages, timetables, accounts.
+**Problem:** When the connection drops and the screen goes blank or freezes without a word, people cannot tell whether their phone or the service is broken, and they close it.
+**Do:**
+- Say it in one calm line where it will be seen: offline, and what happens next.
+- Keep everything already loaded on screen and readable.
+- Mark actions that need the network as waiting, or queue them, instead of failing silently.
+- When the connection is back, refresh on its own, say so briefly, then clear the notice.
+**Avoid:** Blank screens, endless spinners, raw error codes, modals that block reading, alarming red banners for an ordinary situation, asking people to reload by hand.
+**Build:** Listen to `online`/`offline` events and also treat failed requests as a signal; keep the last good data (HTTP cache, service worker or local store) with its timestamp; notice in a `role="status"` region; retry with backoff; queued writes with a visible pending state.
+**Check:** Turn on airplane mode on a loaded page, then off: does the content stay, is the state explained, and does it update without a tap?
 **Evidence:** practice

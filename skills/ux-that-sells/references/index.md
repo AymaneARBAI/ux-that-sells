@@ -1,6 +1,6 @@
 # Pattern index
 
-Generated from the pattern files. 106 patterns.
+Generated from the pattern files. 112 patterns.
 
 ## checkout.md
 
@@ -9,7 +9,7 @@ Generated from the pattern files. 106 patterns.
 | PAY-01 | Let people buy as guests | Any checkout. | research |
 | PAY-02 | Show the real total early | Cart and every checkout step. | research |
 | PAY-03 | Tuck the promo code behind a link | Carts and checkouts that accept codes. | research |
-| PAY-04 | Ask only for what the order needs | Any order, booking or quote form. | research |
+| PAY-04 | Ask only for what the order needs | Any order, booking, quote or sign-up form. | research |
 | PAY-05 | Give payment its own visibly protected space | Card or bank details on the page. | research |
 | PAY-06 | Make the pay button impossible to misread or double-fire | Pay, order, book, send: any action with consequences. | practice |
 
@@ -28,6 +28,7 @@ Generated from the pattern files. 106 patterns.
 | CONT-09 | Let the picture follow the scrub | Seek bars in video and audio players. | practice |
 | CONT-10 | Let images arrive, not pop | Hero images, galleries, product photos, article covers. | practice |
 | CONT-11 | Teach in place, one tip at a time | First use of an app, new features, unfamiliar gestures. | practice |
+| CONT-12 | Stage a product demo, don't just film the screen | Product videos, app store previews, onboarding clips, social posts that show an interface. | practice |
 
 ## feedback.md
 
@@ -35,7 +36,7 @@ Generated from the pattern files. 106 patterns.
 |---|---|---|---|
 | FB-01 | Answer within a tenth of a second | Every press, tap, drag or submit. | research |
 | FB-02 | Give a button its full life | Primary actions. | practice |
-| FB-03 | Give the wait a shape | Anything over about a second: payment, upload, search, generation. | practice |
+| FB-03 | Give the wait a shape | Anything over about a second: payment, upload, search, generation. | research |
 | FB-04 | Make confirmations say exactly what happens | Dialogs before consequences: delete, cancel, send, publish. | practice |
 | FB-05 | Let deletion leave gently, and offer undo | Removing items, archiving, clearing. | practice |
 | FB-06 | Keep a message as long as it takes to read, plus a beat | Toasts and transient confirmations. | practice |
@@ -44,6 +45,8 @@ Generated from the pattern files. 106 patterns.
 | FB-09 | Show where things went | Add to cart, save to gallery, move, archive, download. | practice |
 | FB-10 | Keep a setting the moment it changes | Preference switches and selects without a submit. | practice |
 | FB-11 | Never make typing wait for results | Search-as-you-type, filters, autocomplete, live validation. | practice |
+| FB-12 | Show each stage of a camera scan | QR codes, barcodes, cards, documents or receipts read through the camera. | practice |
+| FB-13 | Say you are offline, and keep what already loaded | Apps and sites used on mobile networks: catalogs, orders, messages, timetables, accounts. | practice |
 
 ## forms.md
 
@@ -64,6 +67,8 @@ Generated from the pattern files. 106 patterns.
 | FORM-13 | Judge a field after it, not during it | Email, phone, card, postcode and other formatted inputs. | practice |
 | FORM-14 | A blocked button must say what is missing | Any submit that can be unavailable. | practice |
 | FORM-15 | Take a one-time code in one field | Verification codes sent by SMS, email or an authenticator. | practice |
+| FORM-16 | Never lose typed text to an expired session | Long messages, quote requests, reviews, applications: any form behind a sign-in. | standard |
+| FORM-17 | Give every time its time zone | Appointments, video calls, events, deliveries and deadlines seen by people in other places. | practice |
 
 ## generic.md
 
@@ -83,7 +88,7 @@ Generated from the pattern files. 106 patterns.
 | MOT-01 | Match duration to the size of the change | Setting any duration. | practice |
 | MOT-02 | One element leads, the rest follow | Page or section entrances, hero scenes. | practice |
 | MOT-03 | Stagger lists with tiny, shrinking gaps | Lists, grids, menus and search results appearing. | practice |
-| MOT-04 | Close the gap, don't teleport | Adding, removing, sorting or filtering rows. | practice |
+| MOT-04 | Close the gap, don't teleport | Adding, removing, sorting or filtering rows; any layout that rearranges itself on rotation, resize or expand. | practice |
 | MOT-05 | Carry one shared object between screens | List to detail, card to page, button to panel. | practice |
 | MOT-06 | Add depth by speed, gently | Story or brand pages with layered visuals. | practice |
 | MOT-07 | Let the word to remember arrive first | Short animated headlines and taglines (about 3-5 words). | practice |
@@ -134,6 +139,7 @@ Generated from the pattern files. 106 patterns.
 | SELL-15 | Offer a short set of plans, and recommend one honestly | Pricing pages, packages, service levels. | research |
 | SELL-16 | Let the button say the result, and answer the doubt below it | Main calls to action: book, request, start, buy. | practice |
 | SELL-17 | Open with the visitor, not the company | Home pages, service pages, about sections, first lines of ads and emails. | practice |
+| SELL-18 | Set the scene before the offer | Product pages, landing pages and categories where the first screen frames the choice. | research |
 
 ## visual.md
 

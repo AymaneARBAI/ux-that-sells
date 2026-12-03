@@ -218,3 +218,16 @@
 **Build:** Read the page's first screen and count sentences whose subject is the company versus the visitor; rewrite until the visitor leads. One primary situation per page, others linked. Proof next to the claim it supports (LOOK-05 for figures, SELL-13 for reviews).
 **Check:** Cover the logo: can a stranger tell within five seconds whether this page is for them, and what they would get?
 **Evidence:** practice
+
+## SELL-18 — Set the scene before the offer
+**When:** Product pages, landing pages and categories where the first screen frames the choice.
+**Problem:** What surrounds an offer (images, colors, first words) steers which qualities people weigh; left to chance, it can push them toward price when the product's strength is comfort, taste or quality.
+**Do:**
+- Decide which quality should guide the choice, and show it before the offer: comfort for a sofa, freshness for food, calm for a spa.
+- Give that setting the hero image, the background and the first line; the product follows.
+- For a genuine promotion, lead with the price instead.
+- Keep the setting true to the product: it frames the facts, it never replaces them.
+**Avoid:** Imagery that promises what the product does not deliver, backgrounds that hide the price or conditions, ambient effects that slow the page or never stop moving.
+**Build:** Hero placed above the product block, compressed and sized (CONT-10, VIS-11); a text alternative that describes the scene; test hero variants against a real goal (add to cart, quote request), not clicks.
+**Check:** Show the page for five seconds to someone new: which quality do they name first, and is it the one you chose?
+**Evidence:** research · [Mandel & Johnson, *When Web Pages Influence Choice*](https://business.columbia.edu/sites/default/files-efs/pubfiles/1156/when_web_pages_influence_choice.pdf) (Journal of Consumer Research, 2002): a background of clouds on a furniture site made comfort weigh more in sofa choices, a background of coins made price weigh more. [North, Hargreaves & McKendrick](https://www.nature.com/articles/36484) (Nature, 1997): French wine outsold German wine in a supermarket while French music played, and the reverse with German music.
