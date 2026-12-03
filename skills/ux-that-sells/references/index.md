@@ -1,6 +1,6 @@
 # Pattern index
 
-Generated from the pattern files. 116 patterns.
+Generated from the pattern files. 127 patterns.
 
 ## checkout.md
 
@@ -12,6 +12,7 @@ Generated from the pattern files. 116 patterns.
 | PAY-04 | Ask only for what the order needs | Any order, booking, quote or sign-up form. | research |
 | PAY-05 | Give payment its own visibly protected space | Card or bank details on the page. | research |
 | PAY-06 | Make the pay button impossible to misread or double-fire | Pay, order, book, send: any action with consequences. | practice |
+| PAY-07 | Check and take the last place in one step | Limited stock, last seats, appointment slots, tickets. | practice |
 
 ## content.md
 
@@ -21,7 +22,7 @@ Generated from the pattern files. 116 patterns.
 | CONT-02 | One tap pauses, and shows that it paused | Video and audio players. | practice |
 | CONT-03 | Resume media where it was left | Feeds, courses, product videos, podcasts. | practice |
 | CONT-04 | Put words on screen when they are heard | Captions, narrated demos, karaoke text, guided tours. | practice |
-| CONT-05 | Make the empty state a first step | New accounts, no results, cleared lists, finished tasks. | practice |
+| CONT-05 | Make the empty state a first step | New accounts, no results, cleared lists, finished tasks. | research |
 | CONT-06 | Say one thing at the top, and let people move the rest | Home page heroes, banners, promotional carousels. | research |
 | CONT-07 | Let the photo carry the listing | Rooms, rentals, restaurants, shops, workshops, before/after work. | research |
 | CONT-08 | Show the side of the product this person came for | Catalogs and media with several good images per item, and a known interest. | research |
@@ -31,6 +32,7 @@ Generated from the pattern files. 116 patterns.
 | CONT-12 | Stage a product demo, don't just film the screen | Product videos, app store previews, onboarding clips, social posts that show an interface. | practice |
 | CONT-13 | Show the product in use, with a person | Hero images, product pages, ads and banners for anything worn, held, used or experienced. | practice |
 | CONT-14 | Write for scanning, because few words are read | Landing pages, product descriptions, articles, help pages, any page with more than a few paragraphs. | research |
+| CONT-15 | Let customers keep the page alive, with dates | Local shops, restaurants, makers, services: any site that changes little between redesigns. | practice |
 
 ## feedback.md
 
@@ -49,6 +51,7 @@ Generated from the pattern files. 116 patterns.
 | FB-11 | Never make typing wait for results | Search-as-you-type, filters, autocomplete, live validation. | practice |
 | FB-12 | Show each stage of a camera scan | QR codes, barcodes, cards, documents or receipts read through the camera. | practice |
 | FB-13 | Say you are offline, and keep what already loaded | Apps and sites used on mobile networks: catalogs, orders, messages, timetables, accounts. | practice |
+| FB-14 | One status that changes shape, not a stack of toasts | Apps with frequent confirmations, errors and ongoing tasks. | practice |
 
 ## forms.md
 
@@ -71,6 +74,8 @@ Generated from the pattern files. 116 patterns.
 | FORM-15 | Take a one-time code in one field | Verification codes sent by SMS, email or an authenticator. | practice |
 | FORM-16 | Never lose typed text to an expired session | Long messages, quote requests, reviews, applications: any form behind a sign-in. | standard |
 | FORM-17 | Give every time its time zone | Appointments, video calls, events, deliveries and deadlines seen by people in other places. | practice |
+| FORM-18 | Show the limit beside the amount | Transfers, payments from a balance, credits, quotas, gift cards. | practice |
+| FORM-19 | Make a file upload answer at every step | Attachments, photos, documents, plans: any upload. | practice |
 
 ## generic.md
 
@@ -96,6 +101,7 @@ Generated from the pattern files. 116 patterns.
 | MOT-07 | Let the word to remember arrive first | Short animated headlines and taglines (about 3-5 words). | practice |
 | MOT-08 | Finish the swipe people began | Cards, sheets, carousels, swipe actions. | practice |
 | MOT-09 | Choose the curve by the role of the movement | Sheets, menus, toasts, reordered rows, anything that travels across the screen. | practice |
+| MOT-10 | Let the thumb set the pace of the scroll | Landing pages, product stories, any scroll-driven animation. | research |
 
 ## navigation.md
 
@@ -119,6 +125,7 @@ Generated from the pattern files. 116 patterns.
 | NAV-16 | One obvious way to search | Catalogs, listings, property, travel and job sites. | practice |
 | NAV-17 | A badge must match what is behind it | Unread counts and dots on tabs, icons, menus and app icons. | practice |
 | NAV-18 | Name each language in its own language | Language and region switchers. | practice |
+| NAV-19 | Make the "page not found" a way back | 404 pages, removed products, expired links, mistyped addresses. | practice |
 
 ## selling.md
 
@@ -143,6 +150,8 @@ Generated from the pattern files. 116 patterns.
 | SELL-17 | Open with the visitor, not the company | Home pages, service pages, about sections, first lines of ads and emails. | practice |
 | SELL-18 | Set the scene before the offer | Product pages, landing pages and categories where the first screen frames the choice. | research |
 | SELL-19 | Keep discounts rare and the price explained | Product pages, catalogs and newsletters of brands that want to hold their price. | research |
+| SELL-20 | Answer an inquiry while the visitor is still there | Booking, quote and contact requests, especially outside opening hours. | research |
+| SELL-21 | Raise the value before you cut the price | Offers, service pages, ads and pricing that are not converting. | practice |
 
 ## visual.md
 
@@ -162,3 +171,5 @@ Generated from the pattern files. 116 patterns.
 | VIS-12 | Ease into corners where the browser allows it | Large cards, buttons, app icons and device frames with a generous radius. | practice |
 | VIS-13 | Give the main product room | Product heroes, premium or considered purchases, landing pages built around one offer. | practice |
 | VIS-14 | Pass the glance test before the read test | Home pages, landing pages and product pages that receive visitors from ads, search or social posts. | research |
+| VIS-15 | Take every gap from one spacing scale | Any layout, form or component library. | standard |
+| VIS-16 | Balance the weights, not the number of elements | Heroes, landing sections, cards and any layout with one large image or block. | practice |

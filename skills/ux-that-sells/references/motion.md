@@ -115,3 +115,15 @@ starting points to tune by eye; every pattern needs a reduced-motion version.
 **Build:** Tokens: `--enter:cubic-bezier(.2,.8,.2,1)`, `--leave:cubic-bezier(.4,0,1,1)`, `--move:cubic-bezier(.4,0,.2,1)`, each paired with a duration (MOT-01). Transitions, not keyframes, so a reversed gesture starts from the current position. Reduced motion: short fade or instant change, same final state, focus moved at the same moment.
 **Check:** Play it at 10% speed: does anything stop dead or start late? Reverse it midway: does it jump?
 **Evidence:** practice
+
+## MOT-10 — Let the thumb set the pace of the scroll
+**When:** Landing pages, product stories, any scroll-driven animation.
+**Problem:** When a page takes over scrolling, a small gesture jumps a whole screen and the motion keeps going after the finger stops; people feel pushed and lose their place.
+**Do:**
+- Keep native scrolling: the page moves exactly as far and as fast as the gesture.
+- Tie scroll effects to position, so stopping the scroll stops the effect.
+- Use snapping only for clear, self-contained panels, and keep it gentle.
+**Avoid:** Scroll hijacking, changed scroll speed, forced full-screen steps for text people need to read, disabled scrollbars.
+**Build:** CSS `scroll-snap` (proximity) or scroll-driven animations instead of wheel interception; never `preventDefault` on wheel or touch; respect `prefers-reduced-motion`; keyboard, Page Down and Space still work.
+**Check:** Scroll half a notch and stop: does everything stop with you? Can you reach the footer with the keyboard?
+**Evidence:** research · [Nielsen Norman Group, "Scrolljacking 101"](https://www.nngroup.com/articles/scrolljacking-101/): in usability tests, scrolljacking threatened user control, discoverability, attention, efficiency and task success.

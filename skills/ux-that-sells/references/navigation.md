@@ -222,3 +222,15 @@
 **Build:** Links or a menu with `lang` and `hreflang` on each option so screen readers pronounce them correctly; `aria-current="true"` on the active one; a globe icon plus the language name or code as the trigger label. Store the choice, and send `Content-Language` and `<html lang>` accordingly.
 **Check:** Switch the site to a language you cannot read: can you find your way back in one glance, from any page?
 **Evidence:** practice
+
+## NAV-19 — Make the "page not found" a way back
+**When:** 404 pages, removed products, expired links, mistyped addresses.
+**Problem:** A bare "404 Not Found" is a dead end; the visitor closes the tab instead of looking elsewhere.
+**Do:**
+- Admit the page is missing in one plain sentence, in the brand's voice.
+- Offer a way back: home, a search field, and the most requested pages.
+- For a removed product, show the closest replacement.
+**Avoid:** Jargon ("404", "server"), jokes that blame the visitor, redirecting silently to the home page, an error page without the site header.
+**Build:** Return a real 404 status; keep the normal header and search; log broken links and redirect the known ones with 301.
+**Check:** From the error page, can someone reach what they came for in one action?
+**Evidence:** practice

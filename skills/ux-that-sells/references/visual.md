@@ -7,10 +7,12 @@
 - Keep the brand accent identical everywhere (site, packaging, emails, app) and over years, so it becomes recognizable on its own.
 - Reserve the accent for the action you want pressed; make the rest neutral.
 - One filled primary per view; secondary actions are outlined or plain.
+- Split the surface roughly 60% neutral background, 30% secondary (cards, panels), 10% accent; a third color at equal weight is what makes a palette look cheap.
+- Tint the neutrals slightly toward the brand hue instead of using cold grays.
 - Use semantic colors (error, success) only for their meaning, with text or an icon.
 **Avoid:** Accent as decoration; two filled buttons side by side; brand color on every heading.
 **Build:** Separate tokens: `--accent-action`, `--text`, `--muted`, `--danger`. Check contrast (4.5:1 text, 3:1 controls).
-**Check:** Blur the screen: is there one spot of color, and is it the right one?
+**Check:** Blur the screen: do you see three calm zones and one spot of accent, on the right action?
 **Evidence:** practice
 
 ## VIS-02 — Three numbers beat a wall of them
@@ -20,7 +22,8 @@
 - Choose one headline number and reveal it alone; then at most two more.
 - Give each a plain label in human terms ("customers who stayed").
 - End with a short recap and one message.
-**Avoid:** Unsourced or rounded-up figures; charts for decoration; count-up animations that delay reading.
+- On a dashboard: one primary metric large, the others small and plain; every figure names its period and shows its trend (a sparkline) rather than a bare "+12.5%".
+**Avoid:** Unsourced or rounded-up figures; charts for decoration; count-up animations that delay reading; the generic dashboard look: gradients, a pastel icon tile per card, identical cards of equal weight, a shadow on everything, placeholder greetings.
 **Build:** The real value in the HTML; count-up under about 1 s with `font-variant-numeric: tabular-nums`; reduced motion shows it directly. Details go behind a link.
 **Check:** One minute later, can someone quote a number and what it meant?
 **Evidence:** practice
@@ -175,3 +178,26 @@
 **Check:** Five-second test with five strangers: can they say what is sold, for whom, and what to do next?
 **Evidence:** research · Visual appeal is judged within 50 ms, and those ratings match longer looks ([Lindgaard et al., 2006, *Behaviour & Information Technology*](https://doi.org/10.1080/01449290500330448)). Low visual complexity and high prototypicality were rated most appealing, already at 17–50 ms ([Tuch et al., 2012, Google](https://research.google/pubs/pub38315/)). In a Stanford study of 2,684 people, "design look" was the most frequent credibility comment, in 46.1% of comments ([Fogg et al., 2002](https://advocacy.consumerreports.org/research/how-do-people-evaluate-a-web-sites-credibility/)). The effect on sales is not measured by these studies. Why owners miss it: the curse of knowledge (Camerer, Loewenstein & Weber, 1989, *Journal of Political Economy*), and inattentional blindness: about half of viewers counting passes missed a person in a gorilla suit (Simons & Chabris, 1999, *Perception*).
 
+## VIS-15 — Take every gap from one spacing scale
+**When:** Any layout, form or component library.
+**Problem:** Gaps of 13, 15 and 19 px look accidental; the eye senses disorder before it can name it.
+**Do:**
+- Pick gaps from one scale (4, 8, 16, 24, 32, 48) and nothing else.
+- Small gaps inside a group, larger gaps between groups (proximity does the grouping).
+- Two or three spacing values per screen are usually enough; padding grows with the text size.
+**Avoid:** Inventing a new gap per screen, dividers that compensate for bad spacing, equal gaps everywhere.
+**Build:** Spacing tokens (`--space-1: 4px` … `--space-6: 48px`); lint for raw pixel values; check with an 8 px grid overlay.
+**Check:** With a grid overlay, do edges land on lines? Can you see the groups with the dividers removed?
+**Evidence:** standard · [Material Design: spacing methods](https://material.io/design/layout/spacing-methods.html) aligns components to an 8 dp grid (4 dp for small elements and type); grouping by proximity is a Gestalt principle.
+
+## VIS-16 — Balance the weights, not the number of elements
+**When:** Heroes, landing sections, cards and any layout with one large image or block.
+**Problem:** When the large, dark and saturated elements all sit on one side or at the top, the screen looks like it tips over, before anyone reads it.
+**Do:**
+- Judge weight by size, darkness, saturation and distance from the center, not by counting items.
+- Counter a large neutral mass with a small, vivid element on the other side, such as the accent action.
+- Keep a little more mass in the lower half so the layout feels grounded.
+**Avoid:** Every heavy element on the left, a top-heavy hero with nothing below, adding filler items to "balance" by count.
+**Build:** Check at thumbnail size or squinting; in responsive layouts re-check balance when columns stack.
+**Check:** Shrink the screen to a thumbnail: does it look stable, and does the eye land on the action?
+**Evidence:** practice · visual weight and balance were described by Rudolf Arnheim in "Art and Visual Perception" (1954); later experiments (McManus et al., 2011) did not confirm his detailed model, so use it as a design heuristic.

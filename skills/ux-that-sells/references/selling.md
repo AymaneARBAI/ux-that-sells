@@ -246,3 +246,30 @@
 **Build:** Price component with a single price by default and an optional, dated sale state; product facts in structured data (`Product`, `Offer`).
 **Check:** How many days a year does the product sell at full price? Can a visitor name two facts that justify it?
 **Evidence:** research · The same wine labeled at a higher price was rated more pleasant and raised medial orbitofrontal activity ([Plassmann, O'Doherty, Shiv & Rangel, 2008, *PNAS*](https://www.pnas.org/doi/10.1073/pnas.0706929105)). Over about eight years of panel data, promotions made consumers more price-sensitive in the long run (Mela, Gupta & Lehmann, 1997, *Journal of Marketing Research*).
+
+## SELL-20 — Answer an inquiry while the visitor is still there
+**When:** Booking, quote and contact requests, especially outside opening hours.
+**Problem:** A question left for "within 3 working days" sends the visitor to the next result; the first business to answer usually gets the booking.
+**Do:**
+- Answer the common questions (availability, price, hours, location) instantly, from your real data.
+- Offer the next concrete step in the same place: a free slot, a booking link.
+- Hand the request to a person with name, contact and context already filled in.
+- Say plainly when a human will follow up, and that the instant answer is automated.
+**Avoid:** A contact form as the only door, auto-replies that say nothing, an assistant that invents availability or prices, hiding the phone number behind the bot.
+**Build:** Read availability and prices from the same source as the booking system; log every handoff; keep the conversation keyboard and screen-reader accessible (`role="log"`, labelled input); store nothing the visitor did not type.
+**Check:** At 2 a.m., can a visitor get a correct answer and a confirmed next step without waiting for you?
+**Evidence:** research · [Harvard Business Review, "The Short Life of Online Sales Leads" (2011)](https://hbr.org/2011/03/the-short-life-of-online-sales-leads): in an audit of 2,241 U.S. companies, 37% answered a web lead within an hour and 23% never answered; firms that responded within an hour were far more likely to qualify the lead. Present bias explains why an answer now outweighs a promise for later.
+
+## SELL-21 — Raise the value before you cut the price
+**When:** Offers, service pages, ads and pricing that are not converting.
+**Problem:** A discount makes the same offer cheaper, not better, and trains buyers to wait for the next one.
+**Do:**
+- Describe the outcome the buyer wants, in the words they use for it.
+- Raise belief that they will get it: real reviews, examples, a guarantee you can honour.
+- Shorten the wait for a first result, and say when it comes.
+- Remove effort: what is prepared, included or done for them.
+- Give each ad or section one of these four levers, and measure which one is weak.
+**Avoid:** Inventing results, testimonials or guarantees; stacking vague bonuses; dropping the price before testing the four levers.
+**Build:** One block per lever on the page; proof placed next to the claim it supports; the time to first result stated as a fact, not a promise.
+**Check:** Without touching the price, can you point to what makes this offer more likely, faster and easier than last month?
+**Evidence:** practice · the four levers (dream outcome, perceived likelihood, time delay, effort and sacrifice) come from Alex Hormozi's value equation in "$100M Offers" (2021), a practitioner framework rather than a study.

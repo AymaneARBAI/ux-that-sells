@@ -165,3 +165,15 @@
 **Build:** Listen to `online`/`offline` events and also treat failed requests as a signal; keep the last good data (HTTP cache, service worker or local store) with its timestamp; notice in a `role="status"` region; retry with backoff; queued writes with a visible pending state.
 **Check:** Turn on airplane mode on a loaded page, then off: does the content stay, is the state explained, and does it update without a tap?
 **Evidence:** practice
+
+## FB-14 — One status that changes shape, not a stack of toasts
+**When:** Apps with frequent confirmations, errors and ongoing tasks.
+**Problem:** Toasts that pile up in a corner push each other away before they are read, and vanish with the information.
+**Do:**
+- Keep one status area in a fixed place.
+- Let it grow for what needs a decision (an error with its reason and one action), and shrink back for simple confirmations.
+- Queue messages instead of stacking them; keep ongoing tasks (upload, timer) visible in the same place.
+**Avoid:** Several toasts at once, errors that disappear on a timer, morphing that hides the text while it moves.
+**Build:** A single live region (`role="status"`, `role="alert"` for errors); errors stay until handled; reduced motion swaps the morph for a fade; durations per FB-06.
+**Check:** Trigger three events in a row: can you read each one, and does the error wait for you?
+**Evidence:** practice · Apple introduced the Dynamic Island with iPhone 14 Pro in 2022, one area that adapts to show alerts, notifications and activities ([Apple Newsroom](https://www.apple.com/newsroom/2022/09/apple-debuts-iphone-14-pro-and-iphone-14-pro-max/)).

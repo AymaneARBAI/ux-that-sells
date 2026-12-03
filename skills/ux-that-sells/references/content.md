@@ -56,10 +56,11 @@
 - Offer one action that fills it, named with a verb.
 - Distinguish new, no result, all done and error: each needs its own text.
 - Keep text readable; an image supports, never replaces it.
+- For no results: repeat the query so a typo shows, suggest a correction or a nearby search, and still show a few items worth a look.
 **Avoid:** Pale gray icon and no action, "OK" as the only button, jokes on errors, showing empty while still loading.
 **Build:** A heading, text and a real button; announce result changes with `role="status"`; show loading separately; keep filters visible with a clear-filters action.
-**Check:** Can a newcomer name what belongs here and how to add the first one?
-**Evidence:** practice
+**Check:** Can a newcomer name what belongs here and how to add the first one? After a search with a typo, is there one tap to a result?
+**Evidence:** research · [Baymard Institute: the "No Results" page](https://baymard.com/blog/no-results-page) finds that a large share of e-commerce sites leave shoppers without an effective way to recover from a search with no results.
 
 ## CONT-06 — Say one thing at the top, and let people move the rest
 **When:** Home page heroes, banners, promotional carousels.
@@ -178,3 +179,14 @@
 **Check:** Read only the headings and bold words: is the message still complete?
 **Evidence:** research · Users read at most 28% of the words on an average page, 20% being more likely ([Nielsen, 2008, Nielsen Norman Group](https://www.nngroup.com/articles/how-little-do-users-read/)); based on log data, not on a store.
 
+## CONT-15 — Let customers keep the page alive, with dates
+**When:** Local shops, restaurants, makers, services: any site that changes little between redesigns.
+**Problem:** A page with the same photos and text for months looks abandoned, and people trust what other customers say more than what the shop says.
+**Do:**
+- Let customers add a photo of what they bought in one step, with their first name.
+- Show reviews with their date, newest first, including the less glowing ones.
+- Moderate for abuse, not for praise.
+**Avoid:** Fake or bought reviews, undated testimonials, a review section that never changes, posting customer photos without consent.
+**Build:** Upload with consent checkbox, size limit and alt text prompt; dates in `<time datetime>`; a "verified purchase" mark only when it is true.
+**Check:** Is there anything on the page from the last two weeks that the business did not write?
+**Evidence:** practice · Waze builds its live map from drivers' own reports ([Waze Help](https://support.google.com/waze/answer/6071177)); see also SELL-13 on honest, mixed reviews.

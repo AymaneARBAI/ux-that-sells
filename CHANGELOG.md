@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.9.0
+- Add 11 patterns (lead reply, value levers, customer content, 404, scroll control, single status, spacing scale, last-place booking, limit beside amount, visual balance, upload) and enrich empty states, accent split and dashboards
+
 ## 1.8.0
 - CONT-13 product in use, CONT-14 write for scanning, SELL-19 rare discounts; evidence for SELL-04, SELL-12, VIS-01, VIS-14
 

@@ -209,3 +209,29 @@
 **Build:** Store instants in UTC with the event's IANA zone; format with `Intl.DateTimeFormat` and `timeZone`; detect the visitor's zone with `Intl.DateTimeFormat().resolvedOptions().timeZone` and let them change it; calendar files with `TZID` or UTC times; mark up with `<time datetime>`.
 **Check:** Set your device to another continent and open the booking page, the email and the invite: do all three name the same moment, with its zone?
 **Evidence:** practice
+
+## FORM-18 — Show the limit beside the amount
+**When:** Transfers, payments from a balance, credits, quotas, gift cards.
+**Problem:** Without the balance in view, people guess; they learn the amount was too high only after pressing pay.
+**Do:**
+- Show the available balance next to each source account.
+- Label the amount field above it (FORM-01), with the currency sign inside.
+- Flag an amount over the limit as soon as it is typed, under the field, with the available figure.
+- Keep one corner radius and one light border color across the screen, so nothing looks out of place.
+**Avoid:** A placeholder as the only label, the error only after submit, heavy borders of different grays.
+**Build:** `inputmode="decimal"`, currency as a suffix outside the value, error linked with `aria-describedby`, the pay button disabled only with a visible reason.
+**Check:** Type an amount above the balance: do you know why it fails before pressing anything?
+**Evidence:** practice
+
+## FORM-19 — Make a file upload answer at every step
+**When:** Attachments, photos, documents, plans: any upload.
+**Problem:** A drop zone that does not react, a spinner that hides the progress, and a failure at 90% that forces a restart make people doubt the file arrived.
+**Do:**
+- React before the drop: border, background and text change while a file is over the zone.
+- Show real progress (percent, time left), and resume after a cut instead of restarting.
+- Give each file its own progress, preview, type and size; one failure never blocks the others, and retries in place.
+- Confirm with what was received: thumbnail, name, size.
+**Avoid:** A spinner only, clearing the selection on error, one bar for ten files, confirming with a file name alone.
+**Build:** `dragenter`/`dragleave` states plus a real `<input type="file">` and a keyboard-reachable button; chunked or resumable uploads; progress announced politely (`aria-live`); limits on type and size stated before upload.
+**Check:** Cut the network at 90%: does the upload resume? Upload three files with one bad one: do the other two finish?
+**Evidence:** practice

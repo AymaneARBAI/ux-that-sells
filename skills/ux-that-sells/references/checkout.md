@@ -73,3 +73,15 @@
 **Build:** Client lock **plus** a server idempotency key per order attempt. `aria-busy="true"`, status in `role="status"`. After a timeout, query the payment state rather than resubmitting.
 **Check:** Double-tap on a slow network, refresh midway, retry: exactly one charge each time?
 **Evidence:** practice · see FB-01 for the response-time thresholds.
+
+## PAY-07 — Check and take the last place in one step
+**When:** Limited stock, last seats, appointment slots, tickets.
+**Problem:** Two people book the last place in the same second; both get a confirmation, and the business has to refund and apologise.
+**Do:**
+- Reserve and confirm in one operation that only succeeds if a place is left.
+- Tell the second person at once that it is full, and offer what comes next: waiting list, next date.
+- Hold a place briefly during payment, and show how long (FORM-06).
+**Avoid:** Reading the stock, then writing it in a separate step; confirming before the reservation is stored; a generic error for "sold out".
+**Build:** A conditional update (`UPDATE … SET left = left - 1 WHERE id = ? AND left > 0`) or a row lock; idempotency keys against double submits (PAY-06); test with concurrent requests.
+**Check:** Fire two bookings for the last place at the same moment: exactly one succeeds, the other sees "full" with a next step.
+**Evidence:** practice
