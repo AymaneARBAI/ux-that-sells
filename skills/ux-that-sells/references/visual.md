@@ -146,7 +146,7 @@
 **Avoid:** Masks that cut off shadows or focus rings, scripts that redraw shapes on resize just for this, spending time here before contrast and spacing are right.
 **Build:** `border-radius: 26px; corner-shape: squircle;` — engines without support ignore the second line. Adjust the radius inside `@supports (corner-shape: squircle)`. Check outline, shadow and clipped children.
 **Check:** Disable the property: is the layout identical and still finished?
-**Evidence:** practice · [corner-shape values on MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/corner-shape-value); support is still limited, so verify it before relying on it.
+**Evidence:** practice · [corner-shape values on MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/corner-shape-value); support is still limited, so verify it before relying on it. Curves in general: people prefer curved objects to sharp-angled ones, and sharp angles raise amygdala activity ([Bar & Neta, 2006](https://pubmed.ncbi.nlm.nih.gov/16913943/); [Bar & Neta, 2007, *Neuropsychologia*](https://www.nmr.mgh.harvard.edu/node/882)). These studies used objects and patterns, not interface controls; treat them as a hint, not proof that rounder buttons sell more.
 
 ## VIS-13 — Give the main product room
 **When:** Product heroes, premium or considered purchases, landing pages built around one offer.
@@ -160,3 +160,17 @@
 **Build:** A spacing scale with large steps for the hero (for example 48–96 px around the product), a constrained text width, one accent (VIS-01). Check the smallest supported screen: product, name, price and action in the first view. Real product imagery with `alt`.
 **Check:** Squint at the screen: is there one obvious thing? Is the action still reachable without scrolling on a small phone?
 **Evidence:** practice
+
+## VIS-14 — Pass the glance test before the read test
+**When:** Home pages, landing pages and product pages that receive visitors from ads, search or social posts.
+**Problem:** Visitors decide whether a site looks trustworthy before reading a word. Owners look at their own site every day and no longer see what a stranger sees in that first glance.
+**Do:**
+- Make the first screen simple and familiar for its category: one message, one image, one action, a recognizable layout.
+- Remove clutter that adds visual complexity without information: stacked banners, competing colors, decorative text.
+- Bring the visual quality of the site up to the level of the ads that send traffic to it: same photography, type and care.
+- Test with people who have never seen the site: show the first screen for a few seconds, hide it, and ask what the business sells and whether they would trust it.
+**Avoid:** Judging the page yourself after months of work on it; originality that makes the layout unrecognizable; a beautiful first screen that hides what is sold.
+**Build:** Keep the first view light: a single hero image with explicit dimensions, system or preloaded fonts, no layout shift. Same message in the page title and the first heading.
+**Check:** Five-second test with five strangers: can they say what is sold, for whom, and what to do next?
+**Evidence:** research · Visual appeal is judged within 50 ms, and those ratings match longer looks ([Lindgaard et al., 2006, *Behaviour & Information Technology*](https://doi.org/10.1080/01449290500330448)). Low visual complexity and high prototypicality were rated most appealing, already at 17–50 ms ([Tuch et al., 2012, Google](https://research.google/pubs/pub38315/)). In a Stanford study of 2,684 people, "design look" was the most frequent credibility comment, in 46.1% of comments ([Fogg et al., 2002](https://advocacy.consumerreports.org/research/how-do-people-evaluate-a-web-sites-credibility/)). The effect on sales is not measured by these studies.
+

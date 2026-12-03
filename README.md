@@ -2,7 +2,7 @@
 
 <p align="center">
   An agent skill for interfaces that feel effortless and sell better.<br>
-  <a href="skills/ux-that-sells/references/index.md"><b>112 rules</b></a> &nbsp;·&nbsp; <a href="#install"><b>Install</b></a> &nbsp;·&nbsp; <a href="https://refletorigin.com"><b>refletorigin.com</b></a>
+  <a href="skills/ux-that-sells/references/index.md"><b>113 rules</b></a> &nbsp;·&nbsp; <a href="#install"><b>Install</b></a> &nbsp;·&nbsp; <a href="https://refletorigin.com"><b>refletorigin.com</b></a>
 </p>
 
 ## Examples

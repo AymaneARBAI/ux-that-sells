@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.7.0
+- VIS-14 first impression glance test; evidence for VIS-12, SELL-12, SELL-15
+
 ## 1.6.0
 - Six new patterns (staged demos, camera scans, offline state, session expiry, time zones, setting the scene) and richer evidence for progress bars, search debounce, form fields and layout motion
 

@@ -1,6 +1,6 @@
 # Pattern index
 
-Generated from the pattern files. 112 patterns.
+Generated from the pattern files. 113 patterns.
 
 ## checkout.md
 
@@ -133,7 +133,7 @@ Generated from the pattern files. 112 patterns.
 | SELL-09 | Show the product before asking for an account | Apps, marketplaces, tools and content that have something to show without personal data. | practice |
 | SELL-10 | Let the cart open over the shelf, and stay | Add to cart where baskets often hold several items. | research |
 | SELL-11 | Show the size next to something familiar | Furniture, decor, bags, tools, jewelry, packaged goods: anything whose size matters. | research |
-| SELL-12 | Translate each specification into a moment | Technical products, services with options, plans. | practice |
+| SELL-12 | Translate each specification into a moment | Technical products, services with options, plans. | research |
 | SELL-13 | Let reviews look as mixed as they are | Any page with ratings or testimonials. | research |
 | SELL-14 | Make leaving as easy as joining | Subscriptions, trials, memberships, newsletters, accounts. | case-study |
 | SELL-15 | Offer a short set of plans, and recommend one honestly | Pricing pages, packages, service levels. | research |
@@ -158,3 +158,4 @@ Generated from the pattern files. 112 patterns.
 | VIS-11 | Make the photo serve the words | Heroes, banners, cards with text over images. | standard |
 | VIS-12 | Ease into corners where the browser allows it | Large cards, buttons, app icons and device frames with a generous radius. | practice |
 | VIS-13 | Give the main product room | Product heroes, premium or considered purchases, landing pages built around one offer. | practice |
+| VIS-14 | Pass the glance test before the read test | Home pages, landing pages and product pages that receive visitors from ads, search or social posts. | research |

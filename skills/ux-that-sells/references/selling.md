@@ -150,10 +150,11 @@
 - On an offer page, open with what the purchase changes in the buyer's life, as two or three concrete moments, then list what is included.
 - State the condition behind the figure (volume, temperature, load).
 - Keep the full sheet one tap away for those who compare.
+- Show the person using it and what they become with it (the runner, the calm commute, the finished room), not only the object; let the text describe that life, then the specification.
 **Avoid:** Replacing the figure with a vague promise, picturing an outcome the offer cannot deliver, uses the product is not rated for, unexplained acronyms.
 **Build:** A short benefit list, then a `<table>` with row headers; same units across comparable products.
 **Check:** Can a newcomer say what each line changes for them, and an expert still find the number?
-**Evidence:** practice
+**Evidence:** research · Possessions become part of how people see themselves ([Belk, 1988, *Journal of Consumer Research*](https://doi.org/10.1086/209154)); objects people imagine owning spontaneously activate the medial prefrontal cortex, linked to self-processing ([Kim & Johnson, 2013, *SCAN*](https://pmc.ncbi.nlm.nih.gov/articles/PMC4090970/)). Neither study measures sales; test the page.
 
 ## SELL-13 — Let reviews look as mixed as they are
 **When:** Any page with ratings or testimonials.
@@ -191,7 +192,7 @@
 **Avoid:** A plan that exists only to make another look better, invented popularity, hiding the cheapest plan, burying the billing period.
 **Build:** A list of cards with a heading each; badge text inside the heading so it is announced; on mobile keep price order and let the lead stand out by style, not by shuffling the reading order.
 **Check:** Cover the prices: can someone say which plan fits them, and why?
-**Evidence:** research · Asymmetric dominance: Huber, Payne & Puto (1982). Choice overload is not universal: a meta-analysis by Scheibehenne, Greifeneder & Todd (2010) found a mean effect near zero, with wide variation. Test the number of plans on your own page.
+**Evidence:** research · Asymmetric dominance: Huber, Payne & Puto (1982). Choice overload is not universal: a meta-analysis by Scheibehenne, Greifeneder & Todd (2010) found a mean effect near zero, with wide variation. Test the number of plans on your own page. Ariely's classroom example with three Economist subscriptions (web $59, print $125, print + web $125): 84% chose print + web; without the print-only option, 32% did and 68% chose web only ([decoy effect](https://en.wikipedia.org/wiki/Decoy_effect); Predictably Irrational, 2008). A demonstration on 100 students, not a field test; a third plan should still be useful to someone.
 
 ## SELL-16 — Let the button say the result, and answer the doubt below it
 **When:** Main calls to action: book, request, start, buy.
