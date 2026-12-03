@@ -1,6 +1,6 @@
 # Pattern index
 
-Generated from the pattern files. 113 patterns.
+Generated from the pattern files. 116 patterns.
 
 ## checkout.md
 
@@ -29,6 +29,8 @@ Generated from the pattern files. 113 patterns.
 | CONT-10 | Let images arrive, not pop | Hero images, galleries, product photos, article covers. | practice |
 | CONT-11 | Teach in place, one tip at a time | First use of an app, new features, unfamiliar gestures. | practice |
 | CONT-12 | Stage a product demo, don't just film the screen | Product videos, app store previews, onboarding clips, social posts that show an interface. | practice |
+| CONT-13 | Show the product in use, with a person | Hero images, product pages, ads and banners for anything worn, held, used or experienced. | practice |
+| CONT-14 | Write for scanning, because few words are read | Landing pages, product descriptions, articles, help pages, any page with more than a few paragraphs. | research |
 
 ## feedback.md
 
@@ -140,6 +142,7 @@ Generated from the pattern files. 113 patterns.
 | SELL-16 | Let the button say the result, and answer the doubt below it | Main calls to action: book, request, start, buy. | practice |
 | SELL-17 | Open with the visitor, not the company | Home pages, service pages, about sections, first lines of ads and emails. | practice |
 | SELL-18 | Set the scene before the offer | Product pages, landing pages and categories where the first screen frames the choice. | research |
+| SELL-19 | Keep discounts rare and the price explained | Product pages, catalogs and newsletters of brands that want to hold their price. | research |
 
 ## visual.md
 

@@ -4,6 +4,7 @@
 **When:** Any screen with an intended action.
 **Problem:** With color on links, icons, charts and badges, nothing stands out and the eye wanders.
 **Do:**
+- Keep the brand accent identical everywhere (site, packaging, emails, app) and over years, so it becomes recognizable on its own.
 - Reserve the accent for the action you want pressed; make the rest neutral.
 - One filled primary per view; secondary actions are outlined or plain.
 - Use semantic colors (error, success) only for their meaning, with text or an icon.
@@ -172,5 +173,5 @@
 **Avoid:** Judging the page yourself after months of work on it; originality that makes the layout unrecognizable; a beautiful first screen that hides what is sold.
 **Build:** Keep the first view light: a single hero image with explicit dimensions, system or preloaded fonts, no layout shift. Same message in the page title and the first heading.
 **Check:** Five-second test with five strangers: can they say what is sold, for whom, and what to do next?
-**Evidence:** research · Visual appeal is judged within 50 ms, and those ratings match longer looks ([Lindgaard et al., 2006, *Behaviour & Information Technology*](https://doi.org/10.1080/01449290500330448)). Low visual complexity and high prototypicality were rated most appealing, already at 17–50 ms ([Tuch et al., 2012, Google](https://research.google/pubs/pub38315/)). In a Stanford study of 2,684 people, "design look" was the most frequent credibility comment, in 46.1% of comments ([Fogg et al., 2002](https://advocacy.consumerreports.org/research/how-do-people-evaluate-a-web-sites-credibility/)). The effect on sales is not measured by these studies.
+**Evidence:** research · Visual appeal is judged within 50 ms, and those ratings match longer looks ([Lindgaard et al., 2006, *Behaviour & Information Technology*](https://doi.org/10.1080/01449290500330448)). Low visual complexity and high prototypicality were rated most appealing, already at 17–50 ms ([Tuch et al., 2012, Google](https://research.google/pubs/pub38315/)). In a Stanford study of 2,684 people, "design look" was the most frequent credibility comment, in 46.1% of comments ([Fogg et al., 2002](https://advocacy.consumerreports.org/research/how-do-people-evaluate-a-web-sites-credibility/)). The effect on sales is not measured by these studies. Why owners miss it: the curse of knowledge (Camerer, Loewenstein & Weber, 1989, *Journal of Political Economy*), and inattentional blindness: about half of viewers counting passes missed a person in a gorilla suit (Simons & Chabris, 1999, *Perception*).
 

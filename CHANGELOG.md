@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.8.0
+- CONT-13 product in use, CONT-14 write for scanning, SELL-19 rare discounts; evidence for SELL-04, SELL-12, VIS-01, VIS-14
+
 ## 1.7.0
 - VIS-14 first impression glance test; evidence for VIS-12, SELL-12, SELL-15
 

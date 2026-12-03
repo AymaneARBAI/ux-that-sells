@@ -46,7 +46,7 @@
 - **How does it work?** Three or four short steps.
 - **Can I trust it?** Verifiable proof: named reviews, real work, guarantees, address.
 - **What now?** One action, worded as the result ("Plan my week"), repeated where the decision happens.
-**Avoid:** Opening with company history; proof before people know what it is; several equal calls to action; a blank-looking section while reveals wait to play.
+**Avoid:** A ready-made theme whose section order nobody chose; opening with company history; proof before people know what it is; several equal calls to action; a blank-looking section while reveals wait to play.
 **Build:** One `<section>` per question with a heading that answers it. Content is in the HTML; reveal motion only decorates it.
 **Check:** Read only the headings. Do they answer the four questions in sequence? Can someone act without scrolling back up?
 **Evidence:** practice
@@ -150,11 +150,13 @@
 - On an offer page, open with what the purchase changes in the buyer's life, as two or three concrete moments, then list what is included.
 - State the condition behind the figure (volume, temperature, load).
 - Keep the full sheet one tap away for those who compare.
+- Prefer words that can be felt ("soft against the skin in the morning") before words that measure ("350 g/m²"), and keep the measures below.
+- Tell a short, true story about the object or its making when it has one.
 - Show the person using it and what they become with it (the runner, the calm commute, the finished room), not only the object; let the text describe that life, then the specification.
 **Avoid:** Replacing the figure with a vague promise, picturing an outcome the offer cannot deliver, uses the product is not rated for, unexplained acronyms.
 **Build:** A short benefit list, then a `<table>` with row headers; same units across comparable products.
 **Check:** Can a newcomer say what each line changes for them, and an expert still find the number?
-**Evidence:** research · Possessions become part of how people see themselves ([Belk, 1988, *Journal of Consumer Research*](https://doi.org/10.1086/209154)); objects people imagine owning spontaneously activate the medial prefrontal cortex, linked to self-processing ([Kim & Johnson, 2013, *SCAN*](https://pmc.ncbi.nlm.nih.gov/articles/PMC4090970/)). Neither study measures sales; test the page.
+**Evidence:** research · Possessions become part of how people see themselves ([Belk, 1988, *Journal of Consumer Research*](https://doi.org/10.1086/209154)); objects people imagine owning spontaneously activate the medial prefrontal cortex, linked to self-processing ([Kim & Johnson, 2013, *SCAN*](https://pmc.ncbi.nlm.nih.gov/articles/PMC4090970/)). Action words activate the matching motor areas when read (Hauk, Johnsrude & Pulvermüller, 2004, *Neuron*). Case: the Significant Objects project (Rob Walker & Joshua Glenn, 2009) resold thrift objects bought for $128.74 for $3,612.51 on eBay after adding a short invented story by a writer to each listing. None of these measures sales on a store; test the page.
 
 ## SELL-13 — Let reviews look as mixed as they are
 **When:** Any page with ratings or testimonials.
@@ -232,3 +234,15 @@
 **Build:** Hero placed above the product block, compressed and sized (CONT-10, VIS-11); a text alternative that describes the scene; test hero variants against a real goal (add to cart, quote request), not clicks.
 **Check:** Show the page for five seconds to someone new: which quality do they name first, and is it the one you chose?
 **Evidence:** research · [Mandel & Johnson, *When Web Pages Influence Choice*](https://business.columbia.edu/sites/default/files-efs/pubfiles/1156/when_web_pages_influence_choice.pdf) (Journal of Consumer Research, 2002): a background of clouds on a furniture site made comfort weigh more in sofa choices, a background of coins made price weigh more. [North, Hargreaves & McKendrick](https://www.nature.com/articles/36484) (Nature, 1997): French wine outsold German wine in a supermarket while French music played, and the reverse with German music.
+
+## SELL-19 — Keep discounts rare and the price explained
+**When:** Product pages, catalogs and newsletters of brands that want to hold their price.
+**Problem:** A permanent discount teaches customers to wait for the next one and lowers the value they see in the product.
+**Do:**
+- Keep the regular price stable and visible; reserve reductions for a few announced occasions.
+- Explain the price with specific, checkable facts: the material, where and by whom it is made, how long it lasts.
+- Show what is included rather than how much is taken off.
+**Avoid:** Fake "was" prices, countdowns that reset, a discount badge on every product, vague claims ("premium quality") instead of facts.
+**Build:** Price component with a single price by default and an optional, dated sale state; product facts in structured data (`Product`, `Offer`).
+**Check:** How many days a year does the product sell at full price? Can a visitor name two facts that justify it?
+**Evidence:** research · The same wine labeled at a higher price was rated more pleasant and raised medial orbitofrontal activity ([Plassmann, O'Doherty, Shiv & Rangel, 2008, *PNAS*](https://www.pnas.org/doi/10.1073/pnas.0706929105)). Over about eight years of panel data, promotions made consumers more price-sensitive in the long run (Mela, Gupta & Lehmann, 1997, *Journal of Marketing Research*).

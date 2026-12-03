@@ -151,3 +151,30 @@
 **Build:** Rebuild the key component in a clean frame (live HTML or a design file) instead of filming the app; script the pointer path; export in the target ratio (9:16 or 1:1); add captions for silent autoplay; provide a still or reduced-motion version.
 **Check:** Watch it on a phone at arm's length with the sound off: can you name each step and its outcome?
 **Evidence:** practice
+
+## CONT-13 — Show the product in use, with a person
+**When:** Hero images, product pages, ads and banners for anything worn, held, used or experienced.
+**Problem:** A product alone on a white background tells people what it is, not what it feels like to own it. Visitors remember the picture far more than the title.
+**Do:**
+- Lead with a photo of the product being used: a hand holding it, a person wearing it, the room after it arrived.
+- Keep at least one clean packshot in the gallery for detail and comparison.
+- Show the moment the buyer is after (the quiet commute, the finished outfit), not a generic smiling model.
+- Match the people and settings to the real audience.
+**Avoid:** Stock models unrelated to the product, faces that pull the eye away from the product, edited photos that misrepresent size or color, removing the packshot people need to check details.
+**Build:** Hero image with explicit dimensions and `alt` text that describes the scene and the product; responsive `srcset`; lifestyle first, packshot second in the gallery; same crop ratio across products.
+**Check:** Show the first screen for three seconds: can people say what the product is and how it is used?
+**Evidence:** practice · Mirror neurons fire both when acting and when watching an action ([Gallese, Fadiga, Fogassi & Rizzolatti, 1996, *Brain*](https://doi.org/10.1093/brain/119.2.593)); this is background, not proof that photos with people convert better. Test it on your own pages.
+
+## CONT-14 — Write for scanning, because few words are read
+**When:** Landing pages, product descriptions, articles, help pages, any page with more than a few paragraphs.
+**Problem:** On an average page people read at most about a quarter of the words. Long, even blocks of text hide the few words that would convince them.
+**Do:**
+- Put the point in the first two words of headings, list items and paragraphs.
+- Use headings, short paragraphs and lists so the eye can jump to what it needs.
+- Let images, layout and the buying path carry the first impression; keep text for what images cannot say.
+- Cut words that do not answer a visitor's question.
+**Avoid:** Walls of text, clever headings that hide the topic, key facts (price, delivery, size) buried mid-paragraph, cutting so much that the details people check disappear.
+**Build:** Real heading levels (`h2`, `h3`), lists as `<ul>`, line length around 60–75 characters, key facts in a scannable table or definition list.
+**Check:** Read only the headings and bold words: is the message still complete?
+**Evidence:** research · Users read at most 28% of the words on an average page, 20% being more likely ([Nielsen, 2008, Nielsen Norman Group](https://www.nngroup.com/articles/how-little-do-users-read/)); based on log data, not on a store.
+
