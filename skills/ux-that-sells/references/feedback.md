@@ -34,10 +34,11 @@
 - Put it where the person acted, then confirm in the same place.
 - Use skeletons that match the final layout for content, so nothing moves when it arrives; keep a spinner for short, shapeless waits.
 - When the work has slow and fast parts, run the slow ones first and let the bar finish briskly: people judge a wait mostly by how it ends.
+- If it runs long, say so in words, state what has not happened yet ("Your card has not been charged"), and offer retry or cancel that cannot charge twice.
 **Avoid:** Fake bars that stall at 99%, steps that tick on a timer instead of real events, full-screen blockers for a local action, layout shift when content arrives.
 **Build:** `<progress>` or `role="progressbar"`; reserve dimensions; optimistic updates with rollback for low-risk actions.
 **Check:** At any moment, can the person tell that it is working, and whether they may leave?
-**Evidence:** research · [Harrison, Amento, Kuznetsov & Bell, *Rethinking the Progress Bar*](https://www.chrisharrison.net/index.php/Research/ProgressBars) (UIST 2007): bars that sped up toward the end felt faster than steady ones of the same length. Pace the display within the real progress only; never invent it. Studies on skeletons versus spinners are small and disagree; see [NN/g on skeleton screens](https://www.nngroup.com/articles/skeleton-screens/). Pair with `aria-busy` and stop shimmer under reduced motion.
+**Evidence:** research · [Harrison, Amento, Kuznetsov & Bell, *Rethinking the Progress Bar*](https://www.chrisharrison.net/index.php/Research/ProgressBars) (UIST 2007): bars that sped up toward the end felt faster than steady ones of the same length. Pace the display within the real progress only; never invent it. Studies on skeletons versus spinners are small and disagree; see [NN/g on skeleton screens](https://www.nngroup.com/articles/skeleton-screens/). Pair with `aria-busy` and stop shimmer under reduced motion. Google reported that 53% of mobile visits are likely to be abandoned when a page takes over 3 seconds to load ([Google, 2016](https://blog.google/products/admanager/the-need-for-mobile-speed/)).
 
 ## FB-04 — Make confirmations say exactly what happens
 **When:** Dialogs before consequences: delete, cancel, send, publish.
@@ -108,10 +109,11 @@
 - Move the item itself toward its destination, shrinking as it goes.
 - Land with one small settle, then mark the new spot briefly and update its counter.
 - If the destination is off screen, send it to its entry point (cart icon) and offer "View".
+- Combine channels for actions that are easy to repeat by mistake: motion, a changing count, a short haptic on mobile, and the button's text ("Added").
 **Avoid:** Long flights, blocking input, celebrating before the save succeeds.
 **Build:** FLIP or the View Transitions API; animate transform only; about 300-500 ms. Reduced motion: highlight the destination.
 **Check:** Ask "where is it now?" right after the action: is the answer immediate?
-**Evidence:** practice
+**Evidence:** practice · phone camera "clicks" are synthetic sounds, kept so people know the photo was taken.
 
 ## FB-10 — Keep a setting the moment it changes
 **When:** Preference switches and selects without a submit.

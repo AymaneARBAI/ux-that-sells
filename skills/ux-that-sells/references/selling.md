@@ -273,3 +273,16 @@
 **Build:** One block per lever on the page; proof placed next to the claim it supports; the time to first result stated as a fact, not a promise.
 **Check:** Without touching the price, can you point to what makes this offer more likely, faster and easier than last month?
 **Evidence:** practice · the four levers (dream outcome, perceived likelihood, time delay, effort and sacrifice) come from Alex Hormozi's value equation in "$100M Offers" (2021), a practitioner framework rather than a study.
+
+## SELL-22 — Let a recognizable name, not the padlock, carry trust
+**When:** Any site that takes payments, logins or personal details, especially businesses with a shop or a local presence.
+**Problem:** Visitors read the padlock as "this site is safe", but it only means the connection is encrypted: a copy of the site can show it too.
+**Do:**
+- Use one short domain everywhere: shop window, receipts, invoices, emails, social profiles.
+- Show the business name, real address and phone on every page, including the payment step.
+- Send emails from the site's own domain and link only to it.
+- When payment moves to a provider, say so by name before the hand-off.
+**Avoid:** "100% secure" badges, several look-alike domains, payment pages on an unrelated domain without explanation.
+**Build:** Redirect secondary domains to one canonical host; SPF, DKIM and DMARC on the sending domain.
+**Check:** After one visit, can a customer recall the address? Do every email and receipt show the same one?
+**Evidence:** case-study · Google replaced the padlock with a neutral icon in Chrome 117 (2023), saying HTTPS no longer signals a trustworthy site ([Chromium blog, May 2023](https://blog.chromium.org/2023/05/an-update-on-lock-icon.html)). Familiar things are preferred: the mere-exposure effect (Zajonc, 1968).

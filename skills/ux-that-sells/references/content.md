@@ -190,3 +190,16 @@
 **Build:** Upload with consent checkbox, size limit and alt text prompt; dates in `<time datetime>`; a "verified purchase" mark only when it is true.
 **Check:** Is there anything on the page from the last two weeks that the business did not write?
 **Evidence:** practice · Waze builds its live map from drivers' own reports ([Waze Help](https://support.google.com/waze/answer/6071177)); see also SELL-13 on honest, mixed reviews.
+
+## CONT-16 — Essentials first, details on request
+**When:** Product pages, service pages, menus, offers with long descriptions.
+**Problem:** Hurried visitors scroll past paragraphs to find the price and the button; careful ones cannot find details spread through the text.
+**Do:**
+- First screen: name, price, delivery or availability, main button.
+- Below: details in named sections (composition, care, sizes, reviews) that open in place.
+- Make section titles specific enough that scanning them answers questions.
+- Open by default the section that decides the purchase, if there is one.
+**Avoid:** Price, fees or return terms inside a closed section; sections that close others unexpectedly; text that page search cannot find.
+**Build:** `<details><summary>`, or buttons with `aria-expanded` and `aria-controls`; `hidden="until-found"` keeps closed text findable.
+**Check:** In five seconds, can a visitor tell the price, the delay and what to press? Can another find care instructions in two taps?
+**Evidence:** practice · progressive disclosure ([Nielsen, NN/g, 2006](https://www.nngroup.com/articles/progressive-disclosure/)).

@@ -91,10 +91,11 @@
 - Extend the hit area beyond the drawing, without moving the drawing.
 - When intent is predictable, resolve ambiguous taps toward the likely target (next letter, next step).
 - Keep the visible layout still: visible resizing makes people miss more.
+- Leave a gap between neighbouring targets with opposite effects (− and +, delete and edit).
 **Avoid:** Overlapping hit areas between a safe and a destructive action; predictions that override a clear tap.
 **Build:** A pseudo-element: `.icon{position:relative}.icon::after{content:"";position:absolute;inset:-10px}`. Check that enlarged areas do not overlap.
 **Check:** Tap slightly off-center twenty times: how many reach the intended target?
-**Evidence:** practice · mobile keyboards are a well-known example of predictive hit areas.
+**Evidence:** standard · Apple asks for hit targets of at least 44 × 44 points ([Apple HIG](https://developer.apple.com/design/tips/)); Google for 48 × 48 dp, about 9 mm, spaced 8 dp apart ([Android accessibility](https://support.google.com/accessibility/android/answer/7101858)). Mobile keyboards are a well-known example of predictive hit areas.
 
 ## FORM-09 — Switches act now, checkboxes wait
 **When:** Settings, consent, options in a form.
@@ -235,3 +236,42 @@
 **Build:** `dragenter`/`dragleave` states plus a real `<input type="file">` and a keyboard-reachable button; chunked or resumable uploads; progress announced politely (`aria-live`); limits on type and size stated before upload.
 **Check:** Cut the network at 90%: does the upload resume? Upload three files with one bad one: do the other two finish?
 **Evidence:** practice
+
+## FORM-20 — Circles for one answer, squares for several
+**When:** Any choice in a form: time slots, options, delivery modes, preferences.
+**Problem:** With the wrong control, people cannot tell whether a second tick replaces the first or adds to it.
+**Do:**
+- One answer: radio buttons (circles) in a group. Several: checkboxes (squares).
+- Preselect the most chosen option when the default is harmless, and say why ("Most chosen").
+- Show all options when there are about five or fewer; use a select or a search beyond.
+- Ask the group's question as its label.
+**Avoid:** Checkboxes drawn as circles, radios that untick on a second tap, a paid extra preselected.
+**Build:** `<fieldset><legend>` with `<input type="radio" name="slot">`; arrow keys move inside the group, which is one tab stop.
+**Check:** Without instructions, can a tester say how many options they may pick?
+**Evidence:** standard · the name comes from mechanical preset buttons on old radios, where pressing one released the others; the [WAI-ARIA radio group pattern](https://www.w3.org/WAI/ARIA/apg/patterns/radio/) and platform guidelines keep the convention.
+
+## FORM-21 — Let password managers fill, and never block paste
+**When:** Login, sign-up, password change, address and payment forms.
+**Problem:** Fields a manager cannot recognize push people to type, reuse or simplify passwords, and they lose a quiet anti-phishing check: a manager will not fill on a look-alike domain.
+**Do:**
+- Name fields with standard autocomplete tokens: `username`, `current-password`, `new-password`, `one-time-code`, `email`, `cc-number`.
+- On a two-step login, keep the username in the form of the password step (it may be hidden).
+- Allow paste in every field, confirmation and code fields included.
+- Log in on one stable domain so saved credentials match.
+**Avoid:** `autocomplete="off"` on login fields, paste blocking, passwords split into boxes, logins spread over several subdomains.
+**Build:** `<input autocomplete="username">` + `<input type="password" autocomplete="current-password">`; `new-password` on sign-up so managers offer a strong one.
+**Check:** With a password manager, is sign-in one action? Does sign-up accept a generated 20+ character password?
+**Evidence:** case-study · in 2017 [Xudong Zheng showed](https://www.xudongz.com/blog/2017/idn-phishing/) a look-alike "apple.com" written with Cyrillic letters that several browsers displayed as the real name; a manager matches the actual domain, so it stays empty on such copies.
+
+## FORM-22 — Make Enter move forward
+**When:** Search fields and forms, on mobile and desktop.
+**Problem:** People press Enter, or the keyboard's action key, and expect progress; when nothing happens they hunt for the button.
+**Do:**
+- Submit search and one-field forms on Enter.
+- On mobile, label the key with its effect: "Next" between fields, then "Search", "Go" or "Send".
+- "Next" moves focus to the following field; only the last field submits, after validation.
+- In multi-line text, keep Enter for new lines and show the send shortcut.
+**Avoid:** Enter submitting a long form half-filled, Enter silently swallowed, custom inputs that ignore it.
+**Build:** A real `<form>` with a submit button; `enterkeyhint="next|search|send|go|done"`; the right `inputmode`.
+**Check:** Can the form be completed from the keyboard alone, without touching the screen or mouse between fields?
+**Evidence:** practice · the return key's bent arrow is a typewriter move: down one line, back to the start.

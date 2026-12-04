@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.11.0
+- Six new rules (trust, radio/checkbox, password managers, Enter key, progressive disclosure, search suggestions) and three enriched
+
 ## 1.10.0
 - VIS-17: align edges to shared lines, center icons by eye
 

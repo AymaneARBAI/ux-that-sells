@@ -1,6 +1,6 @@
 # Pattern index
 
-Generated from the pattern files. 128 patterns.
+Generated from the pattern files. 134 patterns.
 
 ## checkout.md
 
@@ -33,6 +33,7 @@ Generated from the pattern files. 128 patterns.
 | CONT-13 | Show the product in use, with a person | Hero images, product pages, ads and banners for anything worn, held, used or experienced. | practice |
 | CONT-14 | Write for scanning, because few words are read | Landing pages, product descriptions, articles, help pages, any page with more than a few paragraphs. | research |
 | CONT-15 | Let customers keep the page alive, with dates | Local shops, restaurants, makers, services: any site that changes little between redesigns. | practice |
+| CONT-16 | Essentials first, details on request | Product pages, service pages, menus, offers with long descriptions. | practice |
 
 ## feedback.md
 
@@ -64,7 +65,7 @@ Generated from the pattern files. 128 patterns.
 | FORM-05 | Make the whole row the target | Checkboxes, radios, list selections, toggles. | standard |
 | FORM-06 | Show how long a code lives, and offer the next one | One-time codes, payment holds, reserved seats, sessions. | practice |
 | FORM-07 | Preview exactly what will be saved | Avatar and product photo crops, documents, exports, emails. | practice |
-| FORM-08 | Be forgiving beyond the visible edge | Small, frequent or fast targets: keyboards, icon rows, sliders, close buttons. | practice |
+| FORM-08 | Be forgiving beyond the visible edge | Small, frequent or fast targets: keyboards, icon rows, sliders, close buttons. | standard |
 | FORM-09 | Switches act now, checkboxes wait | Settings, consent, options in a form. | practice |
 | FORM-10 | Type known dates, pick undecided ones | Birth dates, expiry dates, bookings, appointments. | practice |
 | FORM-11 | Show few options, search many | Delivery modes, formats, titles, countries, categories. | practice |
@@ -76,6 +77,9 @@ Generated from the pattern files. 128 patterns.
 | FORM-17 | Give every time its time zone | Appointments, video calls, events, deliveries and deadlines seen by people in other places. | practice |
 | FORM-18 | Show the limit beside the amount | Transfers, payments from a balance, credits, quotas, gift cards. | practice |
 | FORM-19 | Make a file upload answer at every step | Attachments, photos, documents, plans: any upload. | practice |
+| FORM-20 | Circles for one answer, squares for several | Any choice in a form: time slots, options, delivery modes, preferences. | standard |
+| FORM-21 | Let password managers fill, and never block paste | Login, sign-up, password change, address and payment forms. | case-study |
+| FORM-22 | Make Enter move forward | Search fields and forms, on mobile and desktop. | practice |
 
 ## generic.md
 
@@ -126,6 +130,7 @@ Generated from the pattern files. 128 patterns.
 | NAV-17 | A badge must match what is behind it | Unread counts and dots on tabs, icons, menus and app icons. | practice |
 | NAV-18 | Name each language in its own language | Language and region switchers. | practice |
 | NAV-19 | Make the "page not found" a way back | 404 pages, removed products, expired links, mistyped addresses. | practice |
+| NAV-20 | Suggest after two letters, and forgive typos | Site search in shops, catalogs, menus and directories. | case-study |
 
 ## selling.md
 
@@ -152,6 +157,7 @@ Generated from the pattern files. 128 patterns.
 | SELL-19 | Keep discounts rare and the price explained | Product pages, catalogs and newsletters of brands that want to hold their price. | research |
 | SELL-20 | Answer an inquiry while the visitor is still there | Booking, quote and contact requests, especially outside opening hours. | research |
 | SELL-21 | Raise the value before you cut the price | Offers, service pages, ads and pricing that are not converting. | practice |
+| SELL-22 | Let a recognizable name, not the padlock, carry trust | Any site that takes payments, logins or personal details, especially businesses with a shop or a local presence. | case-study |
 
 ## visual.md
 

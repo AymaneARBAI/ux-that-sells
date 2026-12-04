@@ -234,3 +234,16 @@
 **Build:** Return a real 404 status; keep the normal header and search; log broken links and redirect the known ones with 301.
 **Check:** From the error page, can someone reach what they came for in one action?
 **Evidence:** practice
+
+## NAV-20 — Suggest after two letters, and forgive typos
+**When:** Site search in shops, catalogs, menus and directories.
+**Problem:** Exact-match search answers "no results" to a misspelling or a plural, and the visitor leaves.
+**Do:**
+- Suggest after two or three characters: products with photo and price first, then categories.
+- Match typos, plurals, accents and synonyms, and say what was searched ("Results for …").
+- Let arrow keys move through suggestions; Enter opens the highlighted one or the full results.
+- Never end on an empty page: show the closest matches or popular items.
+**Avoid:** Suggestions that reorder while someone moves through them, ads disguised as suggestions, focus stolen from the field.
+**Build:** Debounce about 100-200 ms; WAI-ARIA combobox pattern (`role="combobox"`, `aria-activedescendant`); fuzzy matching on the server.
+**Check:** Type a common product with one wrong letter: does the right item appear before typing ends?
+**Evidence:** case-study · Google says autocomplete cuts typing by about 25% on average ([Google, 2018](https://blog.google/products/search/how-google-autocomplete-works-search/)).
