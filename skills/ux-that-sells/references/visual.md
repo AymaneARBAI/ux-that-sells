@@ -201,3 +201,16 @@
 **Build:** Check at thumbnail size or squinting; in responsive layouts re-check balance when columns stack.
 **Check:** Shrink the screen to a thumbnail: does it look stable, and does the eye land on the action?
 **Evidence:** practice · visual weight and balance were described by Rudolf Arnheim in "Art and Visual Perception" (1954); later experiments (McManus et al., 2011) did not confirm his detailed model, so use it as a design heuristic.
+
+## VIS-17 — Align edges to shared lines, center icons by eye
+**When:** Buttons with icons or arrows, play buttons, cards, forms and any screen where several blocks stack.
+**Problem:** Edges that miss each other by a few pixels and icons centered by their bounding box look careless; people read the screen as harder to use and less trustworthy before they try it.
+**Do:**
+- Give each column one left edge (and one right edge when blocks share a width), and snap text, fields, images and buttons to it.
+- Center asymmetric glyphs by their visual mass, not their box: a play triangle moves right by about a sixth of its width; arrows and chevrons move toward their point.
+- Center text in buttons on the cap height and baseline, not the line box, so the label does not look low.
+- After any fix, compare the screen at thumbnail size: nothing should look a pixel off.
+**Avoid:** Mixed left offsets (40, 46, 52 px) on the same column, a centered play icon that looks pushed left, nudging items by hand on one screen only instead of fixing the shared component.
+**Build:** Put optical offsets in the icon component (or in the SVG viewBox), not in each screen; use a layout grid and shared padding tokens; test with a 1 px outline overlay and at 200 % zoom; keep the hit area centered even when the glyph is offset.
+**Check:** With an overlay, do left edges share one line? With the bounding box hidden, does each icon look centered in its circle?
+**Evidence:** research · [Kurosu & Kashimura, "Apparent Usability vs. Inherent Usability", CHI '95](https://chi1995.chistatic.hosting.acm.org/proceedings/shortppr/mk_bdy.htm) (Hitachi Design Center): across 26 ATM screen layouts, perceived ease of use followed aesthetics more than actual usability; [Tractinsky (1997)](https://chi1997.acm.org/proceedings/paper/nt.html) replicated the link. Optical centering of glyphs is design practice.

@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.10.0
+- VIS-17: align edges to shared lines, center icons by eye
+
 ## 1.9.0
 - Add 11 patterns (lead reply, value levers, customer content, 404, scroll control, single status, spacing scale, last-place booking, limit beside amount, visual balance, upload) and enrich empty states, accent split and dashboards
 

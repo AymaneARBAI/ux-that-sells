@@ -1,6 +1,6 @@
 # Pattern index
 
-Generated from the pattern files. 127 patterns.
+Generated from the pattern files. 128 patterns.
 
 ## checkout.md
 
@@ -173,3 +173,4 @@ Generated from the pattern files. 127 patterns.
 | VIS-14 | Pass the glance test before the read test | Home pages, landing pages and product pages that receive visitors from ads, search or social posts. | research |
 | VIS-15 | Take every gap from one spacing scale | Any layout, form or component library. | standard |
 | VIS-16 | Balance the weights, not the number of elements | Heroes, landing sections, cards and any layout with one large image or block. | practice |
+| VIS-17 | Align edges to shared lines, center icons by eye | Buttons with icons or arrows, play buttons, cards, forms and any screen where several blocks stack. | research |
