@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.11.1
+- CONT-07: show the real place, dish and team, with prices beside photos
+
 ## 1.11.0
 - Six new rules (trust, radio/checkbox, password managers, Enter key, progressive disclosure, search suggestions) and three enriched
 

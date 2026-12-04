@@ -83,6 +83,7 @@
 - Straighten verticals, clear surfaces, keep true colors and proportions.
 - Lead with the image that shows the most; give it most of the card.
 - Keep a consistent ratio so cards align.
+- Show the real place, the real dish, the real team; put each price or name right next to its photo.
 **Avoid:** Ultra-wide lenses that misstate size, heavy filters, stock photos of another place, text baked into the image.
 **Build:** `srcset` and `sizes`, AVIF/WebP, fixed `aspect-ratio`, `fetchpriority="high"` on the lead image only; useful `alt`; a neutral placeholder if loading fails.
 **Check:** Show the card for a second: can people say what is offered and whether it looks cared for?
