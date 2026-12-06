@@ -204,3 +204,16 @@
 **Build:** `<details><summary>`, or buttons with `aria-expanded` and `aria-controls`; `hidden="until-found"` keeps closed text findable.
 **Check:** In five seconds, can a visitor tell the price, the delay and what to press? Can another find care instructions in two taps?
 **Evidence:** practice · progressive disclosure ([Nielsen, NN/g, 2006](https://www.nngroup.com/articles/progressive-disclosure/)).
+
+## CONT-17 — Start media silent; sound is the visitor's choice
+**When:** Hero videos, product videos, background clips, ads on your own pages.
+**Problem:** Sound nobody asked for startles people, who hunt for the control or close the tab.
+**Do:**
+- Start muted, with the words on screen (captions or titles) so the clip makes sense without sound.
+- Give sound its own clear button, labelled, where the eye already is.
+- After the tap, fade the sound in over a few hundred milliseconds instead of starting at full volume.
+- Remember the choice for the session.
+**Avoid:** Unmuted autoplay; a tiny unlabelled speaker icon; resetting to muted on every page; captions burned in too small to read.
+**Build:** `<video autoplay muted playsinline>` with a `<track kind="captions">`; a real `<button aria-pressed>` for sound; ramp with the Web Audio API gain or `volume` steps; pause button reachable by keyboard; no autoplay under `prefers-reduced-motion` or data saver.
+**Check:** Open the page in a quiet room with the volume up: does anything make a sound before you ask?
+**Evidence:** standard · since Chrome 66 (April 2018), [Chrome blocks autoplay with sound](https://developer.chrome.com/blog/autoplay) unless the visitor has interacted with the site; muted autoplay is always allowed. Related: reactance, people resist what is imposed on them.

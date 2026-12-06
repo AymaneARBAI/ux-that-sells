@@ -179,3 +179,15 @@
 **Build:** A single live region (`role="status"`, `role="alert"` for errors); errors stay until handled; reduced motion swaps the morph for a fade; durations per FB-06.
 **Check:** Trigger three events in a row: can you read each one, and does the error wait for you?
 **Evidence:** practice · Apple introduced the Dynamic Island with iPhone 14 Pro in 2022, one area that adapts to show alerts, notifications and activities ([Apple Newsroom](https://www.apple.com/newsroom/2022/09/apple-debuts-iphone-14-pro-and-iphone-14-pro-max/)).
+
+## FB-15 — End the task on a success mark people can feel
+**When:** Payment done, booking made, form sent, account created.
+**Problem:** The happiest moment of the journey ends on a grey sentence, and people are not sure it worked.
+**Do:**
+- Close a circle first (the system has it), then draw the check: short stroke down, longer stroke up, then a brief settle.
+- Keep it to about one second, large enough to see at a glance, with the result in words underneath ("Booked · Saturday 2:30 pm").
+- Follow with what happens next; the mark is the moment, the summary is the proof.
+**Avoid:** A mark that loops or bounces for seconds; success only in colour; a confetti burst on routine actions; animation that delays the next step.
+**Build:** SVG paths animated with `stroke-dashoffset`; the result text in `role="status"`; under `prefers-reduced-motion` show the finished mark at once.
+**Check:** Watch someone complete the task: do they relax at the mark, or reread the screen?
+**Evidence:** research · [peak-end rule](https://en.wikipedia.org/wiki/Peak%E2%80%93end_rule): Kahneman, Fredrickson, Schreiber & Redelmeier, *When More Pain Is Preferred to Less* (Psychological Science, 1993): experiences are remembered mostly by their peak and their end.

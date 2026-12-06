@@ -127,3 +127,16 @@ starting points to tune by eye; every pattern needs a reduced-motion version.
 **Build:** CSS `scroll-snap` (proximity) or scroll-driven animations instead of wheel interception; never `preventDefault` on wheel or touch; respect `prefers-reduced-motion`; keyboard, Page Down and Space still work.
 **Check:** Scroll half a notch and stop: does everything stop with you? Can you reach the footer with the keyboard?
 **Evidence:** research · [Nielsen Norman Group, "Scrolljacking 101"](https://www.nngroup.com/articles/scrolljacking-101/): in usability tests, scrolljacking threatened user control, discoverability, attention, efficiency and task success.
+
+## MOT-11 — Show where a dragged item will land
+**When:** Reorderable lists, kanban boards, playlists, menus, image order in a listing.
+**Problem:** Nothing in the list hints at the drop position, so people drop by guess, miss, and start again.
+**Do:**
+- While dragging, open a gap exactly where the item will land; the other items slide aside smoothly.
+- Lift the dragged item (scale, shadow) so it reads as held.
+- On release, let it settle into the gap without a jump.
+- Offer a non-drag way: move up/down buttons or a "Move to…" menu.
+**Avoid:** A thin line as the only hint; items that jump instead of sliding; reorder that only works with a mouse.
+**Build:** A sortable library with a placeholder element and animated siblings (FLIP); keyboard: Space to pick up, arrows to move, Space to drop, with live announcements ("Item moved to position 3 of 5"); shorter or no slides under `prefers-reduced-motion`.
+**Check:** Ask someone to move the fourth item to second place in one try, by touch and by keyboard.
+**Evidence:** practice · on the iPhone home screen, other apps move aside to make room while one is dragged.

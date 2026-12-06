@@ -1,6 +1,6 @@
 # Pattern index
 
-Generated from the pattern files. 134 patterns.
+Generated from the pattern files. 138 patterns.
 
 ## checkout.md
 
@@ -34,6 +34,7 @@ Generated from the pattern files. 134 patterns.
 | CONT-14 | Write for scanning, because few words are read | Landing pages, product descriptions, articles, help pages, any page with more than a few paragraphs. | research |
 | CONT-15 | Let customers keep the page alive, with dates | Local shops, restaurants, makers, services: any site that changes little between redesigns. | practice |
 | CONT-16 | Essentials first, details on request | Product pages, service pages, menus, offers with long descriptions. | practice |
+| CONT-17 | Start media silent; sound is the visitor's choice | Hero videos, product videos, background clips, ads on your own pages. | standard |
 
 ## feedback.md
 
@@ -53,6 +54,7 @@ Generated from the pattern files. 134 patterns.
 | FB-12 | Show each stage of a camera scan | QR codes, barcodes, cards, documents or receipts read through the camera. | practice |
 | FB-13 | Say you are offline, and keep what already loaded | Apps and sites used on mobile networks: catalogs, orders, messages, timetables, accounts. | practice |
 | FB-14 | One status that changes shape, not a stack of toasts | Apps with frequent confirmations, errors and ongoing tasks. | practice |
+| FB-15 | End the task on a success mark people can feel | Payment done, booking made, form sent, account created. | research |
 
 ## forms.md
 
@@ -67,9 +69,9 @@ Generated from the pattern files. 134 patterns.
 | FORM-07 | Preview exactly what will be saved | Avatar and product photo crops, documents, exports, emails. | practice |
 | FORM-08 | Be forgiving beyond the visible edge | Small, frequent or fast targets: keyboards, icon rows, sliders, close buttons. | standard |
 | FORM-09 | Switches act now, checkboxes wait | Settings, consent, options in a form. | practice |
-| FORM-10 | Type known dates, pick undecided ones | Birth dates, expiry dates, bookings, appointments. | practice |
+| FORM-10 | Type known dates, pick undecided ones | Birth dates, expiry dates, bookings, appointments. | standard |
 | FORM-11 | Show few options, search many | Delivery modes, formats, titles, countries, categories. | practice |
-| FORM-12 | Pair a slider with a field | Budgets, loans, quantities, filters with exact values. | practice |
+| FORM-12 | Pair a slider with a field | Budgets, loans, quantities, filters with exact values. | research |
 | FORM-13 | Judge a field after it, not during it | Email, phone, card, postcode and other formatted inputs. | practice |
 | FORM-14 | A blocked button must say what is missing | Any submit that can be unavailable. | practice |
 | FORM-15 | Take a one-time code in one field | Verification codes sent by SMS, email or an authenticator. | practice |
@@ -106,6 +108,7 @@ Generated from the pattern files. 134 patterns.
 | MOT-08 | Finish the swipe people began | Cards, sheets, carousels, swipe actions. | practice |
 | MOT-09 | Choose the curve by the role of the movement | Sheets, menus, toasts, reordered rows, anything that travels across the screen. | practice |
 | MOT-10 | Let the thumb set the pace of the scroll | Landing pages, product stories, any scroll-driven animation. | research |
+| MOT-11 | Show where a dragged item will land | Reorderable lists, kanban boards, playlists, menus, image order in a listing. | practice |
 
 ## navigation.md
 
@@ -119,7 +122,7 @@ Generated from the pattern files. 134 patterns.
 | NAV-06 | Let panels come from an edge and leave the same way | Filters, carts, menus, detail sheets. | practice |
 | NAV-07 | Keep a toggle under the pointer | Sidebar collapse, expand/collapse, show more/less, play/pause. | practice |
 | NAV-08 | Tabs that overflow must say so | Document tabs, category pills, horizontal filters. | practice |
-| NAV-09 | Never trap a thumb in a map | Embedded maps, canvases, 3D viewers, carousels inside a scrolling page. | practice |
+| NAV-09 | Never trap a thumb in a map | Embedded maps, canvases, 3D viewers, carousels and scrollable boxes (reviews, menus, code, tables) inside a scrolling page. | case-study |
 | NAV-10 | Sheets for choices, pages for work | Mobile panels, modals, editors, filters. | practice |
 | NAV-11 | Pages to find again, scroll to wander | Catalogs, search results, mail, galleries, feeds. | practice |
 | NAV-12 | Group settings and show their value | Settings, account and admin lists. | practice |
@@ -131,6 +134,7 @@ Generated from the pattern files. 134 patterns.
 | NAV-18 | Name each language in its own language | Language and region switchers. | practice |
 | NAV-19 | Make the "page not found" a way back | 404 pages, removed products, expired links, mistyped addresses. | practice |
 | NAV-20 | Suggest after two letters, and forgive typos | Site search in shops, catalogs, menus and directories. | case-study |
+| NAV-21 | Show where people are in a gallery, and where it ends | Photo galleries, product images, carousels, onboarding slides, stories. | practice |
 
 ## selling.md
 

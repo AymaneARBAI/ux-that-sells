@@ -67,12 +67,12 @@
 **Do:**
 - React visibly on press, then lock and show progress in the button itself.
 - Keep the label meaningful ("Paying…"), and keep button size stable.
-- End in place with an unmistakable success and what happens next (receipt, date).
+- End in place with an unmistakable success, then a summary: amount, what was bought, when and where it arrives or is collected, order number, and where the receipt was sent.
 - On failure: unlock, keep all input, say what went wrong and whether money moved.
 **Avoid:** Relying only on a disabled button; moving to an unrelated page as the only confirmation; telling people "do not refresh" as a fix.
 **Build:** Client lock **plus** a server idempotency key per order attempt. `aria-busy="true"`, status in `role="status"`. After a timeout, query the payment state rather than resubmitting.
 **Check:** Double-tap on a slow network, refresh midway, retry: exactly one charge each time?
-**Evidence:** practice · see FB-01 for the response-time thresholds.
+**Evidence:** practice · the doubt right after a purchase is the post-decision dissonance described by Leon Festinger (*A Theory of Cognitive Dissonance*, 1957); a clear summary answers it. See FB-01 for the response-time thresholds and FB-15 for the success mark.
 
 ## PAY-07 — Check and take the last place in one step
 **When:** Limited stock, last seats, appointment slots, tickets.

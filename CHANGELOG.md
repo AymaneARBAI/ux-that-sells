@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.12.0
+- Add gallery position (NAV-21), silent media start (CONT-17), success mark (FB-15), drop preview (MOT-11); enrich NAV-09, FORM-10, FORM-12, PAY-06
+
 ## 1.11.1
 - CONT-07: show the real place, dish and team, with prices beside photos
 

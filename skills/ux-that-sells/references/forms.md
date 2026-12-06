@@ -116,10 +116,11 @@
 - Known or written on a document: text entry with a visible format and automatic separators.
 - Still deciding: calendar with weekdays, unavailable days and price or capacity.
 - Accept both in ambiguous cases, and echo the date in words.
-**Avoid:** Calendar-only birth dates, month and day in an unstated order, year as a long wheel, clearing the field on error.
+- If a year list cannot be avoided, open it on the most chosen years of your real users, not on today, and add decade shortcuts.
+**Avoid:** Calendar-only birth dates, month and day in an unstated order, year as a long wheel starting at the current year, clearing the field on error.
 **Build:** Birth date: one or three inputs, `inputmode="numeric"`, `autocomplete="bday"` (or `bday-day` etc.). Bookings: grid with arrow keys, `aria-selected`, an equivalent text field. Accept pasted dates and repeat them in full.
 **Check:** Enter a date from sixty years ago on a phone: count the gestures.
-**Evidence:** practice
+**Evidence:** standard · [GOV.UK Design System, date input](https://design-system.service.gov.uk/components/date-input/): typed fields for dates people already know, never a calendar as the only way in.
 
 ## FORM-11 — Show few options, search many
 **When:** Delivery modes, formats, titles, countries, categories.
@@ -137,14 +138,15 @@
 **When:** Budgets, loans, quantities, filters with exact values.
 **Problem:** A slider is good for exploring but skips the precise number someone came with.
 **Do:**
-- Show the result live while dragging.
+- The thumb stays under the finger with no visible lag, and the value and its consequence (price, total) change during the drag, not after release.
+- Snap to clear steps when values come in steps, so each stop feels certain.
 - Let people type the value; the thumb follows.
 - Accept values between the steps when the business allows it.
 - Show minimum and maximum, and explain a correction.
 **Avoid:** Slider-only money entry, silent rounding, tiny thumbs, a value hidden under the finger.
 **Build:** `<input type="range">` and a text input bound to one state; `inputmode="decimal"`; correct only on blur; `aria-valuetext` with the unit; arrow and Page keys.
-**Check:** Ask for an odd amount: is it reachable in one attempt, by touch and by keyboard?
-**Evidence:** practice
+**Check:** Ask for an odd amount: is it reachable in one attempt, by touch and by keyboard? Drag fast on a mid-range phone: does the thumb ever trail the finger?
+**Evidence:** research · [Ng et al., Microsoft Research](https://www.microsoft.com/en-us/research/?p=187424), *How fast is fast enough?* (UIST 2012): people notice touch latency of a few milliseconds while dragging. See FB-01.
 
 ## FORM-13 — Judge a field after it, not during it
 **When:** Email, phone, card, postcode and other formatted inputs.

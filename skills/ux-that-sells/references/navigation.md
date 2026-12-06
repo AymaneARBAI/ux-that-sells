@@ -97,16 +97,17 @@
 **Evidence:** practice
 
 ## NAV-09 — Never trap a thumb in a map
-**When:** Embedded maps, canvases, 3D viewers, carousels inside a scrolling page.
-**Problem:** Scrolling the page moves the map, or the map captures the thumb and the page is stuck.
+**When:** Embedded maps, canvases, 3D viewers, carousels and scrollable boxes (reviews, menus, code, tables) inside a scrolling page.
+**Problem:** Scrolling the page moves the map, or an inner element captures the thumb and the page is stuck.
 **Do:**
 - One finger scrolls the page; two fingers move the map (desktop: modifier + wheel to zoom).
 - Explain once, at the moment someone tries with one finger.
 - Leave side margins and offer an "Open full map" button.
-**Avoid:** Full-height embeds; permanent instructions; zoom on plain wheel.
+- Scrollable boxes: scroll the box only when the gesture starts inside it; at its end, hand the gesture back to the page; fade the cut edge so people see there is more inside.
+**Avoid:** Full-height embeds; permanent instructions; zoom on plain wheel; `overscroll-behavior: contain` on boxes that sit in the page flow.
 **Build:** Most map SDKs have cooperative gesture handling; otherwise `touch-action: pan-y` on the wrapper. Provide the address as text and buttons for zoom.
-**Check:** Scroll from top to bottom with the thumb starting on the map: does the page move?
-**Evidence:** practice
+**Check:** Scroll from top to bottom with the thumb starting on the map, then on the scrollable box: does the page always reach its end? Repeat with the keyboard (Tab into the box, arrows, then Tab out).
+**Evidence:** case-study · in November 2016 [Google Maps made one-finger scrolling move the page](https://maps-apis.googleblog.com/2016/11/smart-scrolling-comes-to-mobile-web-maps.html) on embedded mobile maps, with two fingers to pan the map.
 
 ## NAV-10 — Sheets for choices, pages for work
 **When:** Mobile panels, modals, editors, filters.
@@ -247,3 +248,16 @@
 **Build:** Debounce about 100-200 ms; WAI-ARIA combobox pattern (`role="combobox"`, `aria-activedescendant`); fuzzy matching on the server.
 **Check:** Type a common product with one wrong letter: does the right item appear before typing ends?
 **Evidence:** case-study · Google says autocomplete cuts typing by about 25% on average ([Google, 2018](https://blog.google/products/search/how-google-autocomplete-works-search/)).
+
+## NAV-21 — Show where people are in a gallery, and where it ends
+**When:** Photo galleries, product images, carousels, onboarding slides, stories.
+**Problem:** People swipe without knowing how many items remain, tire, and leave before the best ones.
+**Do:**
+- Show position under the item: dots up to about seven, "3 / 12" beyond; the current one is clearly larger or filled.
+- Let the next item peek from the edge so swiping is obvious.
+- At the last item, stop with a short elastic bounce instead of looping silently.
+- Put the strongest item early, and never hide essentials at the end.
+**Avoid:** No indicator; dots too small to see; infinite loops in a gallery that has an end; autoplay that moves while someone is looking.
+**Build:** Scroll snap (`scroll-snap-type: x mandatory`) or a carousel library with real overscroll; indicator as `aria-label="Photo 3 of 12"` on the region, buttons for previous and next, arrow keys; no bounce or slide under `prefers-reduced-motion`.
+**Check:** Hand the page to someone and ask how many photos there are without letting them swipe to the end.
+**Evidence:** practice · since February 2017 Instagram shows dots (company announcement, 22 February 2017) under multi-photo posts so viewers know they can swipe for more. Related: goal-gradient effect, people push harder as the end gets closer.
