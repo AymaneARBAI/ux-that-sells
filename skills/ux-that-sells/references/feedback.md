@@ -191,3 +191,29 @@
 **Build:** SVG paths animated with `stroke-dashoffset`; the result text in `role="status"`; under `prefers-reduced-motion` show the finished mark at once.
 **Check:** Watch someone complete the task: do they relax at the mark, or reread the screen?
 **Evidence:** research · [peak-end rule](https://en.wikipedia.org/wiki/Peak%E2%80%93end_rule): Kahneman, Fredrickson, Schreiber & Redelmeier, *When More Pain Is Preferred to Less* (Psychological Science, 1993): experiences are remembered mostly by their peak and their end.
+
+## FB-16 — Make the first screen useful before the page finishes
+**When:** Product pages, catalogs, landing pages, especially on mobile networks.
+**Problem:** A blank screen for a second or two sends people back to the results before anything appears.
+**Do:**
+- Send the name, price and main image first; load reviews, recommendations and lower images as they come near.
+- Serve images at the size displayed, in modern formats, with the main image prioritized.
+- Reserve space for everything so nothing jumps as it arrives.
+- Measure on a mid-range phone and a slow connection, not on the office computer.
+**Avoid:** Full-page spinners, waiting for all scripts before showing any text, heavy hero videos, third-party scripts blocking the first paint, lazy-loading the main image.
+**Build:** HTML rendered on the server; `fetchpriority="high"` on the main image and `loading="lazy"` below the fold; `srcset` with AVIF or WebP; `font-display: swap`; `width`/`height` or `aspect-ratio` on media; track Core Web Vitals from real users (LCP under 2.5 s, CLS under 0.1).
+**Check:** Throttle a mid-range phone to slow 4G: are name, price and photo visible within about 2.5 s, without anything jumping?
+**Evidence:** research · In Deloitte's "Milliseconds Make Millions" (2020), commissioned by Google, a 0.1 s faster mobile site went with 8.4% more conversions for retail sites ([Deloitte](https://www.deloitte.com/ie/en/services/consulting/research/milliseconds-make-millions.html)). Correlational. See FB-01 for feedback on actions.
+
+## FB-17 — Show what can be clicked before the click
+**When:** Clickable cards, product tiles, list rows, images that open something.
+**Problem:** When nothing reacts under the pointer, people click titles and photos at random and conclude the site is broken.
+**Do:**
+- On hover and on keyboard focus, change the item visibly: a slight lift or shadow, a border or an underline, and a pointer cursor.
+- When a card leads to one place, make the whole card the target; keep its action (add, book) in the same spot on every card.
+- On touch screens, show that action at rest, since there is no hover to reveal it.
+- Keep the change small and quick (about 150-200 ms).
+**Avoid:** Actions revealed only on hover; images and titles that look clickable but are not; several hidden competing links in one card; movements that push neighbors around.
+**Build:** One real `<a>` per card, stretched over it with a pseudo-element, secondary buttons layered above with their own focus; `:hover` and `:focus-visible` styled together; hover-only polish inside a `(hover: hover)` media query; transforms rather than layout changes; under `prefers-reduced-motion`, replace the lift with a color change.
+**Check:** Tab through the grid, then hover each card: does everything clickable announce itself, and nothing else?
+**Evidence:** research · Affordances and signifiers: Norman, *The Psychology of Everyday Things* (1988). See FB-02 and FORM-05.

@@ -85,3 +85,16 @@
 **Build:** A conditional update (`UPDATE … SET left = left - 1 WHERE id = ? AND left > 0`) or a row lock; idempotency keys against double submits (PAY-06); test with concurrent requests.
 **Check:** Fire two bookings for the last place at the same moment: exactly one succeeds, the other sees "full" with a next step.
 **Evidence:** practice
+
+## PAY-08 — Keep the cart, and remind once
+**When:** Online shops where people add items, then leave before paying.
+**Problem:** Most carts are left unfinished; if the cart is empty on return, or on another device, the sale starts again from zero.
+**Do:**
+- Keep the cart intact for days: on every device for signed-in customers, in the same browser for guests.
+- Send at most one reminder, the next day, with photos of the items and a link that reopens the cart as it was, and only to people who agreed to emails.
+- Say in the reminder if a price or the stock has changed.
+- Make unsubscribing a single click.
+**Avoid:** Fake urgency, countdowns, a series of reminders, a discount in every reminder (it teaches people to abandon on purpose), reminding someone who already bought.
+**Build:** Cart stored on the server, and in `localStorage` for guests, merged at sign-in; signed restore links that expire; reminders cancelled on purchase; price and stock checked again on restore.
+**Check:** Add items on a phone, sign in on a laptop the next day: is the cart there? Is exactly one reminder sent, and none after a purchase?
+**Evidence:** research · Baymard Institute puts the average documented cart abandonment rate at 70.22% ([Baymard Institute](https://baymard.com/lists/cart-abandonment-rate), 2025). Related: Zeigarnik effect, an unfinished task stays on the mind.

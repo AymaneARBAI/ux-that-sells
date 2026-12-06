@@ -1,6 +1,6 @@
 # Pattern index
 
-Generated from the pattern files. 138 patterns.
+Generated from the pattern files. 159 patterns.
 
 ## checkout.md
 
@@ -13,6 +13,7 @@ Generated from the pattern files. 138 patterns.
 | PAY-05 | Give payment its own visibly protected space | Card or bank details on the page. | research |
 | PAY-06 | Make the pay button impossible to misread or double-fire | Pay, order, book, send: any action with consequences. | practice |
 | PAY-07 | Check and take the last place in one step | Limited stock, last seats, appointment slots, tickets. | practice |
+| PAY-08 | Keep the cart, and remind once | Online shops where people add items, then leave before paying. | research |
 
 ## content.md
 
@@ -24,7 +25,7 @@ Generated from the pattern files. 138 patterns.
 | CONT-04 | Put words on screen when they are heard | Captions, narrated demos, karaoke text, guided tours. | practice |
 | CONT-05 | Make the empty state a first step | New accounts, no results, cleared lists, finished tasks. | research |
 | CONT-06 | Say one thing at the top, and let people move the rest | Home page heroes, banners, promotional carousels. | research |
-| CONT-07 | Let the photo carry the listing | Rooms, rentals, restaurants, shops, workshops, before/after work. | research |
+| CONT-07 | Let the photo carry the listing | Rooms, rentals, restaurants, shops, workshops, before/after work, menus and catalogs listed as text. | research |
 | CONT-08 | Show the side of the product this person came for | Catalogs and media with several good images per item, and a known interest. | research |
 | CONT-09 | Let the picture follow the scrub | Seek bars in video and audio players. | practice |
 | CONT-10 | Let images arrive, not pop | Hero images, galleries, product photos, article covers. | practice |
@@ -32,9 +33,15 @@ Generated from the pattern files. 138 patterns.
 | CONT-12 | Stage a product demo, don't just film the screen | Product videos, app store previews, onboarding clips, social posts that show an interface. | practice |
 | CONT-13 | Show the product in use, with a person | Hero images, product pages, ads and banners for anything worn, held, used or experienced. | practice |
 | CONT-14 | Write for scanning, because few words are read | Landing pages, product descriptions, articles, help pages, any page with more than a few paragraphs. | research |
-| CONT-15 | Let customers keep the page alive, with dates | Local shops, restaurants, makers, services: any site that changes little between redesigns. | practice |
+| CONT-15 | Let customers keep the page alive, with dates | Local shops, restaurants, makers, services: any site that changes little between redesigns; product pages where size or fit is hard to judge. | practice |
 | CONT-16 | Essentials first, details on request | Product pages, service pages, menus, offers with long descriptions. | practice |
 | CONT-17 | Start media silent; sound is the visitor's choice | Hero videos, product videos, background clips, ads on your own pages. | standard |
+| CONT-18 | Give every shared link a preview worth tapping | Any page people share in messages or posts: products, offers, articles, the home page. | standard |
+| CONT-19 | Put before and after in the same frame | Renovation, cleaning, repair, restoration, retouching, gardening: any work judged by the change it makes. | practice |
+| CONT-20 | Build the FAQ from questions customers really ask | Service businesses, shops, booking sites: any page with a FAQ or help section. | practice |
+| CONT-21 | Say whether you are open right now, holidays included | Shops, restaurants, clinics, workshops: any place people travel to. | practice |
+| CONT-22 | Let people zoom where they look | Product photos where texture, finish or detail sells: leather, fabric, jewelry, food, furniture, art. | research |
+| CONT-23 | Let people skip what they have already seen | Series, courses, tutorials, podcasts, onboarding: anything with a repeated intro or recap. | case-study |
 
 ## feedback.md
 
@@ -55,6 +62,8 @@ Generated from the pattern files. 138 patterns.
 | FB-13 | Say you are offline, and keep what already loaded | Apps and sites used on mobile networks: catalogs, orders, messages, timetables, accounts. | practice |
 | FB-14 | One status that changes shape, not a stack of toasts | Apps with frequent confirmations, errors and ongoing tasks. | practice |
 | FB-15 | End the task on a success mark people can feel | Payment done, booking made, form sent, account created. | research |
+| FB-16 | Make the first screen useful before the page finishes | Product pages, catalogs, landing pages, especially on mobile networks. | research |
+| FB-17 | Show what can be clicked before the click | Clickable cards, product tiles, list rows, images that open something. | research |
 
 ## forms.md
 
@@ -82,6 +91,8 @@ Generated from the pattern files. 138 patterns.
 | FORM-20 | Circles for one answer, squares for several | Any choice in a form: time slots, options, delivery modes, preferences. | standard |
 | FORM-21 | Let password managers fill, and never block paste | Login, sign-up, password change, address and payment forms. | case-study |
 | FORM-22 | Make Enter move forward | Search fields and forms, on mobile and desktop. | practice |
+| FORM-23 | Preselect what most people choose, never a paid extra | Order options, sizes, delivery slots, settings, sign-up choices. | research |
+| FORM-24 | One decision per screen in long sign-ups | Sign-ups, bookings, onboarding and applications with several distinct decisions. | research |
 
 ## generic.md
 
@@ -109,6 +120,7 @@ Generated from the pattern files. 138 patterns.
 | MOT-09 | Choose the curve by the role of the movement | Sheets, menus, toasts, reordered rows, anything that travels across the screen. | practice |
 | MOT-10 | Let the thumb set the pace of the scroll | Landing pages, product stories, any scroll-driven animation. | research |
 | MOT-11 | Show where a dragged item will land | Reorderable lists, kanban boards, playlists, menus, image order in a listing. | practice |
+| MOT-12 | Honor reduced motion with fades, not removal | Any site with parallax, zooms, sliding images, scroll effects or motion that plays by itself. | standard |
 
 ## navigation.md
 
@@ -132,9 +144,12 @@ Generated from the pattern files. 138 patterns.
 | NAV-16 | One obvious way to search | Catalogs, listings, property, travel and job sites. | practice |
 | NAV-17 | A badge must match what is behind it | Unread counts and dots on tabs, icons, menus and app icons. | practice |
 | NAV-18 | Name each language in its own language | Language and region switchers. | practice |
-| NAV-19 | Make the "page not found" a way back | 404 pages, removed products, expired links, mistyped addresses. | practice |
+| NAV-19 | Make the "page not found" a way back | 404 pages, removed products, expired links, mistyped addresses. | standard |
 | NAV-20 | Suggest after two letters, and forgive typos | Site search in shops, catalogs, menus and directories. | case-study |
 | NAV-21 | Show where people are in a gallery, and where it ends | Photo galleries, product images, carousels, onboarding slides, stories. | practice |
+| NAV-22 | Land every outside link on the promise it made | QR codes on windows, packaging and flyers; links in social profiles, ads, emails and print. | practice |
+| NAV-23 | Make the phone number a button | Locksmiths, plumbers, taxis, clinics, restaurants: any business people call, often in a hurry. | practice |
+| NAV-24 | Give long pages a way back up | Long menus, catalogs, FAQs, articles and one-page sites on phones. | practice |
 
 ## selling.md
 
@@ -145,7 +160,7 @@ Generated from the pattern files. 138 patterns.
 | SELL-03 | Test showing a real sale price smaller than the old one | A genuine reduction shows both old and new prices. | research |
 | SELL-04 | Make the page answer four questions, in order | Landing pages, home pages, service pages. | practice |
 | SELL-05 | Launch over several days, one idea per day | Announcing a product, feature or opening. | practice |
-| SELL-06 | Ask for permission after giving value | Notifications, location, camera, newsletter, app review. | practice |
+| SELL-06 | Ask for permission after giving value | Notifications, location, camera, newsletter, app review. | research |
 | SELL-07 | Start progress above zero, honestly | Loyalty cards, onboarding checklists, profile completion, multi-step programs. | research |
 | SELL-08 | Write the price with as little as possible | Price tags, menus, plans, quotes. | research |
 | SELL-09 | Show the product before asking for an account | Apps, marketplaces, tools and content that have something to show without personal data. | practice |
@@ -162,6 +177,9 @@ Generated from the pattern files. 138 patterns.
 | SELL-20 | Answer an inquiry while the visitor is still there | Booking, quote and contact requests, especially outside opening hours. | research |
 | SELL-21 | Raise the value before you cut the price | Offers, service pages, ads and pricing that are not converting. | practice |
 | SELL-22 | Let a recognizable name, not the padlock, carry trust | Any site that takes payments, logins or personal details, especially businesses with a shop or a local presence. | case-study |
+| SELL-23 | Prove the work with real, dated projects | Craftspeople, builders, agencies, designers: any service sold on the quality of past work. | research |
+| SELL-24 | Turn "sold out" into "tell me when it is back" | Out-of-stock products, sold-out dates, seasonal items, waiting lists. | research |
+| SELL-25 | Show prices, or a range and what moves it | Services, quotes, made-to-order work: any offer currently priced "on request". | research |
 
 ## visual.md
 
@@ -184,3 +202,6 @@ Generated from the pattern files. 138 patterns.
 | VIS-15 | Take every gap from one spacing scale | Any layout, form or component library. | standard |
 | VIS-16 | Balance the weights, not the number of elements | Heroes, landing sections, cards and any layout with one large image or block. | practice |
 | VIS-17 | Align edges to shared lines, center icons by eye | Buttons with icons or arrows, play buttons, cards, forms and any screen where several blocks stack. | research |
+| VIS-18 | Design the phone screen first, then widen | Any site, especially local businesses found through search on a phone. | case-study |
+| VIS-19 | Give every item in a grid the same frame | Catalogs, galleries, portfolios, menus with photos, search results. | research |
+| VIS-20 | One action, one button, the same everywhere | Add to cart, book, buy, subscribe: any action repeated across pages and lists. | practice |

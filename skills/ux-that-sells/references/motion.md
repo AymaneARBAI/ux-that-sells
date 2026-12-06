@@ -130,7 +130,7 @@ starting points to tune by eye; every pattern needs a reduced-motion version.
 
 ## MOT-11 — Show where a dragged item will land
 **When:** Reorderable lists, kanban boards, playlists, menus, image order in a listing.
-**Problem:** Nothing in the list hints at the drop position, so people drop by guess, miss, and start again.
+**Problem:** The list gives no sign of where the item will land, so people drop by guesswork, miss, and start again.
 **Do:**
 - While dragging, open a gap exactly where the item will land; the other items slide aside smoothly.
 - Lift the dragged item (scale, shadow) so it reads as held.
@@ -140,3 +140,16 @@ starting points to tune by eye; every pattern needs a reduced-motion version.
 **Build:** A sortable library with a placeholder element and animated siblings (FLIP); keyboard: Space to pick up, arrows to move, Space to drop, with live announcements ("Item moved to position 3 of 5"); shorter or no slides under `prefers-reduced-motion`.
 **Check:** Ask someone to move the fourth item to second place in one try, by touch and by keyboard.
 **Evidence:** practice · on the iPhone home screen, other apps move aside to make room while one is dragged.
+
+## MOT-12 — Honor reduced motion with fades, not removal
+**When:** Any site with parallax, zooms, sliding images, scroll effects or motion that plays by itself.
+**Problem:** Large movement tied to scrolling can make some people dizzy or nauseous, and they leave the page.
+**Do:**
+- Read the system setting; when less motion is requested, replace travel, zoom, parallax and spin with short opacity fades.
+- Keep every piece of content and every state change; only the way it moves changes.
+- Stop motion that plays by itself, or give it a visible pause control.
+- Keep small essential feedback (focus rings, progress), shortened.
+**Avoid:** Ignoring the setting; content that stays hidden because its entrance animation was switched off; endless loops; parallax behind text.
+**Build:** A `prefers-reduced-motion: reduce` media query in CSS and `matchMedia` in scripts, listening for changes; motion tokens with a reduced variant; an on-page motion switch when movement is part of the brand.
+**Check:** Turn on the reduce-motion setting of the system and scroll the whole page: does anything still slide, zoom or float, and is any content missing?
+**Evidence:** standard · [WCAG 2.3.3 Animation from Interactions](https://www.w3.org/WAI/WCAG22/Understanding/animation-from-interactions.html); browsers expose the setting as [`prefers-reduced-motion`](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion). Apple added Reduce Motion to iOS 7 in 2013.

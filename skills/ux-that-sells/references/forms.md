@@ -230,12 +230,13 @@
 **When:** Attachments, photos, documents, plans: any upload.
 **Problem:** A drop zone that does not react, a spinner that hides the progress, and a failure at 90% that forces a restart make people doubt the file arrived.
 **Do:**
+- Put the upload inside the form that needs it, instead of asking for files by email; on phones, offer the camera and the photo library.
 - React before the drop: border, background and text change while a file is over the zone.
 - Show real progress (percent, time left), and resume after a cut instead of restarting.
 - Give each file its own progress, preview, type and size; one failure never blocks the others, and retries in place.
-- Confirm with what was received: thumbnail, name, size.
+- Confirm with what was received: thumbnail, name, size, shown as soon as the file is picked, with a control to remove it.
 **Avoid:** A spinner only, clearing the selection on error, one bar for ten files, confirming with a file name alone.
-**Build:** `dragenter`/`dragleave` states plus a real `<input type="file">` and a keyboard-reachable button; chunked or resumable uploads; progress announced politely (`aria-live`); limits on type and size stated before upload.
+**Build:** `dragenter`/`dragleave` states plus a real `<input type="file" accept="image/*" multiple>` (add `capture` only when a fresh photo is required) and a keyboard-reachable button; a remove button per file whose label names the file; chunked or resumable uploads; progress announced politely (`aria-live`); limits on type and size stated before upload.
 **Check:** Cut the network at 90%: does the upload resume? Upload three files with one bad one: do the other two finish?
 **Evidence:** practice
 
@@ -277,3 +278,30 @@
 **Build:** A real `<form>` with a submit button; `enterkeyhint="next|search|send|go|done"`; the right `inputmode`.
 **Check:** Can the form be completed from the keyboard alone, without touching the screen or mouse between fields?
 **Evidence:** practice · the return key's bent arrow is a typewriter move: down one line, back to the start.
+
+## FORM-23 — Preselect what most people choose, never a paid extra
+**When:** Order options, sizes, delivery slots, settings, sign-up choices.
+**Problem:** A form where every question starts empty makes people stop and weigh each line; a paid extra slipped in as a default destroys trust once noticed.
+**Do:**
+- Preselect the option most customers already pick, when it is free and harmless: the usual size, the first available slot.
+- Leave anything that costs money, and every consent, unchecked; the customer adds it.
+- Show the default as a visible choice that changes in one tap.
+- Review defaults against real order data from time to time.
+**Avoid:** Prechecked paid add-ons, insurance or newsletter boxes; defaults that serve the shop rather than the customer; defaults hidden in a collapsed section.
+**Build:** `checked` on the default radio inside a `<fieldset>` with a `<legend>`; the total updates live and says what each option adds; consent checkboxes never prechecked; document why each default was chosen.
+**Check:** Submit without touching any option: is the result what most customers would choose, at no extra cost?
+**Evidence:** research · Default effect: consent to organ donation was far higher in countries where it was the default ([Johnson & Goldstein, 2003, *Science*, "Do Defaults Save Lives?"](https://doi.org/10.1126/science.1091721)). In the EU, consent to extra payments cannot be inferred from prechecked boxes (Consumer Rights Directive 2011/83/EU, art. 22). See FORM-11.
+
+## FORM-24 — One decision per screen in long sign-ups
+**When:** Sign-ups, bookings, onboarding and applications with several distinct decisions.
+**Problem:** One screen asking for everything (identity, level, time slot, payment, preferences) gives no obvious place to start, so people put it off.
+**Do:**
+- Split by decision: one question, or one small group, per screen, in the order people think about it.
+- When there are few choices, show them as large buttons so one tap answers and moves on.
+- Show a quiet progress indicator with the total number of steps.
+- Put payment last, after the choices, with a summary.
+- Keep every answer when someone goes back.
+**Avoid:** Splitting a short form that fits on one screen, an unknown number of steps, answers lost on Back, optional questions blocking progress.
+**Build:** Each step gets its own URL or history entry so Back works (NAV-01); move focus to the step heading; progress as text ("Step 2 of 4"); validate per step; keep a saved draft (FORM-16).
+**Check:** Can someone answer the first screen in one tap, and go back two steps without losing anything?
+**Evidence:** research · Hick's law: decision time grows with the number of choices ([Hick, 1952, *Quarterly Journal of Experimental Psychology*](https://doi.org/10.1080/17470215208416600)).

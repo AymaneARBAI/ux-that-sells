@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.13.0
+- Add 21 rules: link previews, before/after, real FAQs, open-now hours, photo zoom, skip intro (CONT-18 to CONT-23); outside links and QR codes, call button, back to top (NAV-22 to NAV-24); project pages, back-in-stock alerts, visible prices (SELL-23 to SELL-25); honest defaults, one decision per screen (FORM-23, FORM-24); saved carts (PAY-08); mobile-first, even grids, one button per action (VIS-18 to VIS-20); first-screen speed, clickable cards (FB-16, FB-17); reduced motion (MOT-12). Enrich CONT-07, CONT-15, CONT-17, NAV-19, SELL-03, SELL-04, SELL-06, SELL-15, SELL-20, VIS-14, FORM-19
+
 ## 1.12.0
 - Add gallery position (NAV-21), silent media start (CONT-17), success mark (FB-15), drop preview (MOT-11); enrich NAV-09, FORM-10, FORM-12, PAY-06
 

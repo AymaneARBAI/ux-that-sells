@@ -231,10 +231,11 @@
 - Admit the page is missing in one plain sentence, in the brand's voice.
 - Offer a way back: home, a search field, and the most requested pages.
 - For a removed product, show the closest replacement.
-**Avoid:** Jargon ("404", "server"), jokes that blame the visitor, redirecting silently to the home page, an error page without the site header.
-**Build:** Return a real 404 status; keep the normal header and search; log broken links and redirect the known ones with 301.
-**Check:** From the error page, can someone reach what they came for in one action?
-**Evidence:** practice
+- Before a redesign goes live, list every old address and map each one to its new page.
+**Avoid:** Redirecting every old address to the home page; chains of redirects; jargon ("404", "server"), jokes that blame the visitor, redirecting silently to the home page, an error page without the site header.
+**Build:** Return a real 404 status; keep the normal header and search; log broken links and redirect the known ones with 301. For a redesign, export old URLs from the sitemap, analytics and inbound links, redirect them one to one on the server, and keep the redirects in place for at least a year.
+**Check:** From the error page, can someone reach what they came for in one action? After a redesign, open ten old links from search results and shared messages: does each land on its new page?
+**Evidence:** standard · Google Search Central recommends permanent server-side redirects (301) when a page moves ([Google Search Central](https://developers.google.com/search/docs/crawling-indexing/301-redirects)).
 
 ## NAV-20 — Suggest after two letters, and forgive typos
 **When:** Site search in shops, catalogs, menus and directories.
@@ -261,3 +262,42 @@
 **Build:** Scroll snap (`scroll-snap-type: x mandatory`) or a carousel library with real overscroll; indicator as `aria-label="Photo 3 of 12"` on the region, buttons for previous and next, arrow keys; no bounce or slide under `prefers-reduced-motion`.
 **Check:** Hand the page to someone and ask how many photos there are without letting them swipe to the end.
 **Evidence:** practice · since February 2017 Instagram shows dots (company announcement, 22 February 2017) under multi-photo posts so viewers know they can swipe for more. Related: goal-gradient effect, people push harder as the end gets closer.
+
+## NAV-22 — Land every outside link on the promise it made
+**When:** QR codes on windows, packaging and flyers; links in social profiles, ads, emails and print.
+**Problem:** A code or link that opens the home page breaks the promise printed beside it; the visitor has to search, and on a phone most give up.
+**Do:**
+- Point each code or link at the exact page its label announces, already set to the right option (an "order for tomorrow" code opens ordering for tomorrow).
+- Write that promise next to the code in a few words, so people know why to scan.
+- Repeat the essentials on the landing page: hours, address and the next step.
+- For a social profile, link to a page listing the items from recent posts, in the same order, each with its price and a buy button.
+- Keep printed codes alive: point them at a redirect you control, so the destination can change without reprinting.
+**Avoid:** Codes and links to the home page; landing pages that need zoom or an app install; chains of tracking redirects; codes printed too small or on glossy glare; destinations that expire.
+**Build:** Short URLs on your own domain redirecting to the target, with campaign parameters; a mobile-first landing page with the action in the first screen; QR codes with a quiet zone and strong contrast, tested at real size and distance; app links that fall back to the web page (see NAV-14).
+**Check:** Scan or tap each code and link on a phone with weak signal: does it open the promised page, action visible, in one step?
+**Evidence:** practice · The QR code was created by Denso Wave in 1994 and can hold any URL, not only a home page. Instagram has allowed up to five links in a profile bio since April 2023. Related: message match, the landing page repeats the words and image that earned the click.
+
+## NAV-23 — Make the phone number a button
+**When:** Locksmiths, plumbers, taxis, clinics, restaurants: any business people call, often in a hurry.
+**Problem:** A number shown in an image or tiny text cannot be tapped or copied; people retype it, get a digit wrong and reach someone else.
+**Do:**
+- On phones, put a large "Call" button at the top of every page that opens the dialer directly.
+- Also write the number as plain, selectable text, with the hours it is answered next to it.
+- When calling is the main action, keep the button reachable while the page scrolls.
+- On desktop, show the number as text and offer another route: a callback request or online booking.
+**Avoid:** Numbers inside images, a call button that opens a form, the number hidden behind a chatbot, formats the dialer cannot read.
+**Build:** `<a href="tel:+…">` in international format, visible text in the local grouping; an accessible name that includes the number; a target of at least 44 px; `telephone` in `LocalBusiness` structured data; count taps as a conversion.
+**Check:** On a phone, from any page, can you start the call with one tap, and does the dialed number match the written one?
+**Evidence:** practice · Related: principle of least effort, under stress people take the first path that works. See NAV-13.
+
+## NAV-24 — Give long pages a way back up
+**When:** Long menus, catalogs, FAQs, articles and one-page sites on phones.
+**Problem:** At the bottom of a long page, returning to the top or another section takes many thumb swipes, and people lose their place.
+**Do:**
+- After about two screens of scrolling, show a small "Back to top" button near the thumb; hide it again near the top.
+- Keep section shortcuts visible at the top (a sticky row of section links), so any section is one tap away.
+- Highlight the current section in that row as the page scrolls.
+**Avoid:** A back-to-top button covering content or the main action, showing it on short pages, instant jumps that leave people unsure where they are, section links landing under a sticky header.
+**Build:** Links to section `id`s; `scroll-padding-top` equal to the sticky header height; smooth scrolling only when reduced motion is not requested; move focus to the target heading; a real link with a text label; IntersectionObserver to set `aria-current` on the current section link.
+**Check:** From the last section, can you reach any other section in one or two taps, and does keyboard focus follow?
+**Evidence:** practice · Related: user control and freedom, people want to move around and change their path at will. See NAV-05 and NAV-08.

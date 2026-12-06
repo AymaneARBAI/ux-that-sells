@@ -76,18 +76,19 @@
 **Evidence:** research · NN/g on [auto-forwarding](https://www.nngroup.com/articles/auto-forwarding/) (2013). On one [university home page](https://erikrunyon.com/2013/01/carousel-interaction-stats/) (2013) about 1% of visitors clicked a feature, 84% of those clicks on the first position; old and specific to that site.
 
 ## CONT-07 — Let the photo carry the listing
-**When:** Rooms, rentals, restaurants, shops, workshops, before/after work.
+**When:** Rooms, rentals, restaurants, shops, workshops, before/after work, menus and catalogs listed as text.
 **Problem:** Dark, blurred or crooked photos make a good place look like a risk, and no text repairs that first glance.
 **Do:**
 - Shoot from a corner so two walls show, camera level at chest height, in daylight.
 - Straighten verticals, clear surfaces, keep true colors and proportions.
 - Lead with the image that shows the most; give it most of the card.
+- Show first, explain after: each item opens with its photo, then its name and price in smaller type, instead of a list of names.
 - Keep a consistent ratio so cards align.
 - Show the real place, the real dish, the real team; put each price or name right next to its photo.
 **Avoid:** Ultra-wide lenses that misstate size, heavy filters, stock photos of another place, text baked into the image.
 **Build:** `srcset` and `sizes`, AVIF/WebP, fixed `aspect-ratio`, `fetchpriority="high"` on the lead image only; useful `alt`; a neutral placeholder if loading fails.
 **Check:** Show the card for a second: can people say what is offered and whether it looks cared for?
-**Evidence:** research · Visual appeal of web pages was judged consistently after 50 ms in Lindgaard et al. (2006), *Behaviour & Information Technology* 25(2). The study covered home pages, not listings.
+**Evidence:** research · Visual appeal of web pages was judged consistently after 50 ms in Lindgaard et al. (2006), *Behaviour & Information Technology* 25(2). The study covered home pages, not listings. Picture superiority effect: pictures are remembered better than words ([Nelson, Reed & Walling, 1976, *Journal of Experimental Psychology: Human Learning and Memory*](https://doi.org/10.1037/0278-7393.2.5.523)).
 
 ## CONT-08 — Show the side of the product this person came for
 **When:** Catalogs and media with several good images per item, and a known interest.
@@ -181,16 +182,17 @@
 **Evidence:** research · Users read at most 28% of the words on an average page, 20% being more likely ([Nielsen, 2008, Nielsen Norman Group](https://www.nngroup.com/articles/how-little-do-users-read/)); based on log data, not on a store.
 
 ## CONT-15 — Let customers keep the page alive, with dates
-**When:** Local shops, restaurants, makers, services: any site that changes little between redesigns.
+**When:** Local shops, restaurants, makers, services: any site that changes little between redesigns; product pages where size or fit is hard to judge.
 **Problem:** A page with the same photos and text for months looks abandoned, and people trust what other customers say more than what the shop says.
 **Do:**
 - Let customers add a photo of what they bought in one step, with their first name.
+- Show those photos in a row under the product, beside the studio shots, with first name and town; invite buyers to add theirs with one button after delivery.
 - Show reviews with their date, newest first, including the less glowing ones.
 - Moderate for abuse, not for praise.
 **Avoid:** Fake or bought reviews, undated testimonials, a review section that never changes, posting customer photos without consent.
 **Build:** Upload with consent checkbox, size limit and alt text prompt; dates in `<time datetime>`; a "verified purchase" mark only when it is true.
 **Check:** Is there anything on the page from the last two weeks that the business did not write?
-**Evidence:** practice · Waze builds its live map from drivers' own reports ([Waze Help](https://support.google.com/waze/answer/6071177)); see also SELL-13 on honest, mixed reviews.
+**Evidence:** practice · Amazon lets customers attach their own photos to reviews, under the product. Waze builds its live map from drivers' own reports ([Waze Help](https://support.google.com/waze/answer/6071177)); see also SELL-13 on honest, mixed reviews.
 
 ## CONT-16 — Essentials first, details on request
 **When:** Product pages, service pages, menus, offers with long descriptions.
@@ -210,10 +212,90 @@
 **Problem:** Sound nobody asked for startles people, who hunt for the control or close the tab.
 **Do:**
 - Start muted, with the words on screen (captions or titles) so the clip makes sense without sound.
+- Write the clip to be understood muted: one short line of large text per shot, and an end card with what to act on (price, hours, address).
 - Give sound its own clear button, labelled, where the eye already is.
 - After the tap, fade the sound in over a few hundred milliseconds instead of starting at full volume.
 - Remember the choice for the session.
-**Avoid:** Unmuted autoplay; a tiny unlabelled speaker icon; resetting to muted on every page; captions burned in too small to read.
+**Avoid:** Unmuted autoplay; a message that only the voice carries; a tiny unlabelled speaker icon; resetting to muted on every page; captions burned in too small to read.
 **Build:** `<video autoplay muted playsinline>` with a `<track kind="captions">`; a real `<button aria-pressed>` for sound; ramp with the Web Audio API gain or `volume` steps; pause button reachable by keyboard; no autoplay under `prefers-reduced-motion` or data saver.
-**Check:** Open the page in a quiet room with the volume up: does anything make a sound before you ask?
-**Evidence:** standard · since Chrome 66 (April 2018), [Chrome blocks autoplay with sound](https://developer.chrome.com/blog/autoplay) unless the visitor has interacted with the site; muted autoplay is always allowed. Related: reactance, people resist what is imposed on them.
+**Check:** Open the page in a quiet room with the volume up: does anything make a sound before you ask? Watch the clip muted: can you say what is offered and what to do next?
+**Evidence:** standard · since Chrome 66 (April 2018), [Chrome blocks autoplay with sound](https://developer.chrome.com/blog/autoplay) unless the visitor has interacted with the site; muted autoplay is always allowed. Related: reactance, people resist what is imposed on them. Dual coding: Paivio, *Imagery and Verbal Processes* (1971): information given as both image and words is remembered better than either alone.
+
+## CONT-18 — Give every shared link a preview worth tapping
+**When:** Any page people share in messages or posts: products, offers, articles, the home page.
+**Problem:** A shared link without a preview shows a bare address; the people receiving it cannot tell what it is and scroll past.
+**Do:**
+- Give each page its own preview title, one-line description and image, written for someone who has never seen the site.
+- For a product, use its own photo and put its price in the description, so the click holds no surprise.
+- Crop the image for the wide preview ratio (about 1.91:1) and keep any text in it short and away from the edges.
+- Fall back to a good site-wide image and description for pages that have none of their own.
+**Avoid:** The same logo preview on every page; titles stuffed with keywords; a preview price that differs from the page; preview images behind a login or blocked by robots rules.
+**Build:** `og:title`, `og:description`, `og:image` (absolute HTTPS URL, about 1200×630), `og:image:alt`, `og:url`, `og:type`, plus `twitter:card` set to `summary_large_image`; generate them from the same data as the page; after a change, refresh the cached preview with each platform's debugging tool.
+**Check:** Paste five different page links into a messaging app: does each show its own image, title and, for products, the right price?
+**Evidence:** standard · [Open Graph protocol](https://ogp.me/), introduced by Facebook in April 2010 and now read by most messaging apps and social platforms to build link previews. Related: social proof, a link sent by a friend already carries a recommendation.
+
+## CONT-19 — Put before and after in the same frame
+**When:** Renovation, cleaning, repair, restoration, retouching, gardening: any work judged by the change it makes.
+**Problem:** Photos of finished work hide the starting point, so visitors cannot measure how much was done.
+**Do:**
+- Shoot both states from the same spot, angle and light, so only the work changes.
+- Show them in one frame with a handle the visitor drags, starting in the middle.
+- Under the image, give the duration and what was done in two or three lines.
+- On small screens, let a tap switch between the states as well as dragging.
+**Avoid:** Different angles or crops between the two photos, flattering light only on the result, retouched results that misstate the work, a slider that captures vertical page scrolling.
+**Build:** Two stacked images, the top one clipped by a CSS variable; the handle is a native `<input type="range">` (arrow keys work, `aria-label` naming the comparison, `aria-valuetext` such as "60% after"); `touch-action: pan-y` so the page still scrolls; `alt` text on both images; no automatic sweep under `prefers-reduced-motion`.
+**Check:** With the keyboard only, can you move the comparison? On a phone, does a vertical swipe over it still scroll the page?
+**Evidence:** practice · Contrast effect: a change is judged against the reference shown beside it. See SELL-23 for project pages.
+
+## CONT-20 — Build the FAQ from questions customers really ask
+**When:** Service businesses, shops, booking sites: any page with a FAQ or help section.
+**Problem:** A FAQ written from the business's point of view answers what it wants to say; the visitor's actual question is missing, so they call or leave.
+**Do:**
+- Collect questions from calls, emails, chats and reviews, and keep the customers' own words in each question.
+- Put the most frequent first: price, delay, availability, opening days.
+- Answer in the first sentence with the concrete figure or condition, then add details.
+- Place the next action right under the answers (book, order, call).
+- Repeat key answers where the doubt arises (product page, checkout), not only on the FAQ page.
+**Avoid:** Company history presented as a FAQ, "it depends, contact us" answers, dozens of questions in one block, answers inside PDFs, out-of-date prices.
+**Build:** `<details>`/`<summary>` or headings with short paragraphs, all text in the HTML so search and find-in-page reach it; an anchor per question for sharing; `FAQPage` structured data only when it matches the visible text; a search field above long lists.
+**Check:** Take the five questions asked most often last month: does the page answer each one in its first sentence?
+**Evidence:** practice · Amazon shows customers' questions and answers on product pages, next to the product. Related: objection handling, each unanswered doubt is a reason to leave.
+
+## CONT-21 — Say whether you are open right now, holidays included
+**When:** Shops, restaurants, clinics, workshops: any place people travel to.
+**Problem:** A site showing usual hours on a public holiday sends customers to a closed door, and their trust leaves with them.
+**Do:**
+- Show today's status near the top: open or closed, until or from what time, computed from the real schedule.
+- Announce holidays, closures and changed hours in advance, with dates.
+- Keep the same exceptional hours on the site and on map and directory listings.
+- When closed, show the next opening.
+**Avoid:** Hours baked into an image, an "open" label that never changes, closures announced only on social media, different hours on the site and the listings.
+**Build:** One source of hours with dated exceptions, computed server-side in the business's time zone (FORM-17); `OpeningHoursSpecification` structured data with `validFrom`/`validThrough` for exceptions; status written as text, not color alone; dates in `<time>`.
+**Check:** Set the date to the next public holiday: do the page, the status line and the map listing all say the same thing?
+**Evidence:** practice · Google Business Profile lets owners set special hours for holidays and events ([Google Business Profile Help](https://support.google.com/business/answer/6303076)).
+
+## CONT-22 — Let people zoom where they look
+**When:** Product photos where texture, finish or detail sells: leather, fabric, jewelry, food, furniture, art.
+**Problem:** Online, nobody can touch; a small fixed photo hides the details people would check in a shop.
+**Do:**
+- Let a pinch, double tap or click enlarge the image around the point touched.
+- Serve a high-resolution version that stays sharp at full zoom.
+- Include close-ups of seams, materials and finish among the photos.
+- Make leaving the zoom easy: one tap, Escape, or a pinch back.
+**Avoid:** Hover-only zoom lenses on touch screens, disabling browser pinch-zoom, blurry upscaled images, a full-screen zoom with no visible way out.
+**Build:** Load the large file only when zoom is requested; set `transform-origin` at the pointer; a full-screen viewer in a `<dialog>` with a labelled close button, arrow keys between photos and focus returned on close; never `user-scalable=no`; `alt` text that names the detail shown.
+**Check:** On a phone, zoom on a detail: is it sharp, centered where you touched, and can you get back in one gesture?
+**Evidence:** research · Touching a product raised the sense of owning it ([Peck & Shu, 2009, *Journal of Consumer Research*](https://doi.org/10.1086/598614)); zoom is the closest a screen gets. Related: endowment effect, people value more what already feels like theirs.
+
+## CONT-23 — Let people skip what they have already seen
+**When:** Series, courses, tutorials, podcasts, onboarding: anything with a repeated intro or recap.
+**Problem:** Sitting through the same opening every time wastes the viewer's time and pushes them to quit before the content.
+**Do:**
+- While a repeated intro or recap plays, show a clear "Skip intro" button for its whole duration.
+- Jump straight to where the content starts; when lessons follow each other, start the next one there.
+- Keep it optional, so first-time viewers can still watch it.
+- Remember progress so returning viewers resume where the substance is (CONT-03).
+**Avoid:** A small or late skip button, skipping content that matters, forcing the skip on everyone, ads presented as intros.
+**Build:** Store intro start and end times with each video; a real `<button>` reachable by keyboard, announced politely when it appears without stealing focus; a documented keyboard shortcut.
+**Check:** Start the third episode or lesson: can you reach the first real second of content in one action?
+**Evidence:** case-study · Netflix launched Skip Intro in 2017; five years later the button was pressed about 136 million times a day ([Netflix](https://about.netflix.com/news/looking-back-on-the-origin-of-skip-intro-five-years-later)).

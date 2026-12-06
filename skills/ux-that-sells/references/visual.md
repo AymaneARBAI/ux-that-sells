@@ -170,13 +170,14 @@
 **Problem:** Visitors decide whether a site looks trustworthy before reading a word. Owners look at their own site every day and no longer see what a stranger sees in that first glance.
 **Do:**
 - Make the first screen simple and familiar for its category: one message, one image, one action, a recognizable layout.
+- For local services, the first screen answers three questions with one line and one button: what you do, where, and how to reach you now.
 - Remove clutter that adds visual complexity without information: stacked banners, competing colors, decorative text.
 - Bring the visual quality of the site up to the level of the ads that send traffic to it: same photography, type and care.
 - Test with people who have never seen the site: show the first screen for a few seconds, hide it, and ask what the business sells and whether they would trust it.
-**Avoid:** Judging the page yourself after months of work on it; originality that makes the layout unrecognizable; a beautiful first screen that hides what is sold.
+**Avoid:** Opening with a welcome or a founding year; judging the page yourself after months of work on it; originality that makes the layout unrecognizable; a beautiful first screen that hides what is sold.
 **Build:** Keep the first view light: a single hero image with explicit dimensions, system or preloaded fonts, no layout shift. Same message in the page title and the first heading.
 **Check:** Five-second test with five strangers: can they say what is sold, for whom, and what to do next?
-**Evidence:** research · Visual appeal is judged within 50 ms, and those ratings match longer looks ([Lindgaard et al., 2006, *Behaviour & Information Technology*](https://doi.org/10.1080/01449290500330448)). Low visual complexity and high prototypicality were rated most appealing, already at 17–50 ms ([Tuch et al., 2012, Google](https://research.google/pubs/pub38315/)). In a Stanford study of 2,684 people, "design look" was the most frequent credibility comment, in 46.1% of comments ([Fogg et al., 2002](https://advocacy.consumerreports.org/research/how-do-people-evaluate-a-web-sites-credibility/)). The effect on sales is not measured by these studies. Why owners miss it: the curse of knowledge (Camerer, Loewenstein & Weber, 1989, *Journal of Political Economy*), and inattentional blindness: about half of viewers counting passes missed a person in a gorilla suit (Simons & Chabris, 1999, *Perception*).
+**Evidence:** research · Visual appeal is judged within 50 ms, and those ratings match longer looks ([Lindgaard et al., 2006, *Behaviour & Information Technology*](https://doi.org/10.1080/01449290500330448)). Low visual complexity and high prototypicality were rated most appealing, already at 17–50 ms ([Tuch et al., 2012, Google](https://research.google/pubs/pub38315/)). In a Stanford study of 2,684 people, "design look" was the most frequent credibility comment, in 46.1% of comments ([Fogg et al., 2002](https://advocacy.consumerreports.org/research/how-do-people-evaluate-a-web-sites-credibility/)). The effect on sales is not measured by these studies. Primacy effect: the first information about someone weighed more than what came later ([Asch, 1946, *Journal of Abnormal and Social Psychology*](https://doi.org/10.1037/h0055756)). Why owners miss it: the curse of knowledge (Camerer, Loewenstein & Weber, 1989, *Journal of Political Economy*), and inattentional blindness: about half of viewers counting passes missed a person in a gorilla suit (Simons & Chabris, 1999, *Perception*).
 
 ## VIS-15 — Take every gap from one spacing scale
 **When:** Any layout, form or component library.
@@ -214,3 +215,42 @@
 **Build:** Put optical offsets in the icon component (or in the SVG viewBox), not in each screen; use a layout grid and shared padding tokens; test with a 1 px outline overlay and at 200 % zoom; keep the hit area centered even when the glyph is offset.
 **Check:** With an overlay, do left edges share one line? With the bounding box hidden, does each icon look centered in its circle?
 **Evidence:** research · [Kurosu & Kashimura, "Apparent Usability vs. Inherent Usability", CHI '95](https://chi1995.chistatic.hosting.acm.org/proceedings/shortppr/mk_bdy.htm) (Hitachi Design Center): across 26 ATM screen layouts, perceived ease of use followed aesthetics more than actual usability; [Tractinsky (1997)](https://chi1997.acm.org/proceedings/paper/nt.html) replicated the link. Optical centering of glyphs is design practice.
+
+## VIS-18 — Design the phone screen first, then widen
+**When:** Any site, especially local businesses found through search on a phone.
+**Problem:** A desktop layout shrunk onto a phone forces pinching and zooming; links are missed and the visitor leaves.
+**Do:**
+- Lay out the narrow screen first, in a single column; add columns only when the width allows.
+- Put the essentials at the top: what, where, hours, and one large call or directions button.
+- Body text of at least 16 px, sections stacking in reading order.
+- Touch targets of at least about 44 px, spaced apart, the main ones within thumb reach.
+- Keep the same content on phone and desktop; do not cut what people or search engines need.
+**Avoid:** Fixed-width layouts, disabling zoom, hover-only menus, tables that overflow the screen, a separate cut-down mobile site.
+**Build:** `<meta name="viewport" content="width=device-width, initial-scale=1">`; `min-width` media queries that build up from the phone; fluid images; test at 320 px wide and with text zoomed to 200% (WCAG 1.4.10 Reflow).
+**Check:** On a real phone, can you find the address and start a call without zooming, using one thumb?
+**Evidence:** case-study · Google finished moving to mobile-first indexing: it crawls and ranks the mobile version of sites ([Google Search Central, October 2023](https://developers.google.com/search/blog/2023/10/mobile-first-is-here)). Related: Fitts's law (1954), bigger and closer targets are faster to hit. See NAV-13.
+
+## VIS-19 — Give every item in a grid the same frame
+**When:** Catalogs, galleries, portfolios, menus with photos, search results.
+**Problem:** Images of mixed sizes, crops and spacing make the eye jump; nothing can be compared, so people skim and stop on nothing.
+**Do:**
+- Use one aspect ratio and one cropping rule for every item in a grid.
+- Keep the same gap around each item.
+- Put the title and price in the same place under every image, in the same style.
+- Let an item differ only when it means something (on sale, sold out), and say so in text.
+**Avoid:** Masonry layouts for items meant to be compared, captions that shift with title length, mixed photo styles, badges on every card.
+**Build:** CSS grid with `repeat(auto-fill, minmax(…))`; `aspect-ratio` with `object-fit: cover` (or `contain` on a neutral background for products); titles clamped to two lines with the full title on the detail page; the grid as a list, each card with its own heading.
+**Check:** Blur the page: do you see an even, calm rhythm, where every exception means something?
+**Evidence:** research · Law of similarity: Wertheimer (1923) showed that elements that look alike are seen as one group. See CONT-07 and VIS-15.
+
+## VIS-20 — One action, one button, the same everywhere
+**When:** Add to cart, book, buy, subscribe: any action repeated across pages and lists.
+**Problem:** When the same action is a blue button on one page, a green one on the next and a text link elsewhere, people hunt for it each time and wonder whether it does the same thing.
+**Do:**
+- Give each action one look, one label and one place: same color, shape, wording and position relative to the price.
+- Use that same component on product pages, in lists, in the cart and in emails.
+- Follow the placements people know from other sites (cart at top right, logo back to home).
+**Avoid:** Restyling per page, synonyms for one action, the main action as a plain link, color tests per page that leave nothing matching.
+**Build:** One button component with its variants defined once in the design system; labels in a shared string file; visual regression tests to catch one-off styles.
+**Check:** Screenshot the main action on five different page types: are look, words and placement identical?
+**Evidence:** practice · Jakob's law: people spend most of their time on other sites and expect yours to work the same way ([Nielsen Norman Group](https://www.nngroup.com/articles/end-of-web-design/)). See VIS-01 and FB-02.

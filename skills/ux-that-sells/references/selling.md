@@ -32,24 +32,24 @@
 **Do:**
 - Set the previous price larger and the sale price in a smaller size, close together so they are compared at a glance.
 - Keep the sale price easy to find and readable: use weight, position or the accent, rather than size, to mark it.
-- State the saving in plain words, and label both prices.
+- State the saving in plain words or in currency, label both prices, and give the offer's start and end dates.
 **Avoid:** Illegible prices, fake "before" prices, striking through a price nobody paid. Treat this as something to test, not a law: on a price-led page, findability can matter more.
 **Build:** `<s>` with a visually hidden "Previous price" and a "Sale price" label for screen readers. In the EU, an announced reduction must reference the lowest price of at least the previous 30 days (Price Indication Directive, art. 6a; check national rules).
-**Check:** Is the reduction real and documented? Is the price to pay identifiable in one second at arm's length?
-**Evidence:** research · Coulter & Coulter (2005), "Size Does Matter", *Journal of Consumer Psychology* 15(1) ([PDF](https://production.wordpress.uconn.edu/businessmarketing/wp-content/uploads/sites/724/2014/08/size-does-matter.pdf)). Lab experiments; the effect on a live store needs testing.
+**Check:** Is the reduction real and documented? Was the crossed-out price the lowest of the previous 30 days? Is the price to pay identifiable in one second at arm's length?
+**Evidence:** research · Coulter & Coulter (2005), "Size Does Matter", *Journal of Consumer Psychology* 15(1) ([PDF](https://production.wordpress.uconn.edu/businessmarketing/wp-content/uploads/sites/724/2014/08/size-does-matter.pdf)). Lab experiments; the effect on a live store needs testing. In France, since 28 May 2022, the reference price of an announced reduction is the lowest price of the previous 30 days (Code de la consommation, art. L112-1-1, from the EU Omnibus Directive). Related: anchoring, which only works honestly when the anchor is true.
 
 ## SELL-04 — Make the page answer four questions, in order
 **When:** Landing pages, home pages, service pages.
 **Problem:** Each scroll is a silent question. If the next section answers a different one, people leave.
 **Do:**
 - **What is it?** Outcome in one headline, plus the real product visible.
-- **How does it work?** Three or four short steps.
+- **How does it work?** Three or four short, numbered steps. For an unfamiliar service, they answer who does what, when, and when payment happens.
 - **Can I trust it?** Verifiable proof: named reviews, real work, guarantees, address.
 - **What now?** One action, worded as the result ("Plan my week"), repeated where the decision happens.
-**Avoid:** A ready-made theme whose section order nobody chose; opening with company history; proof before people know what it is; several equal calls to action; a blank-looking section while reveals wait to play.
+**Avoid:** A ready-made theme whose section order nobody chose; steps that leave the payment moment unclear; opening with company history; proof before people know what it is; several equal calls to action; a blank-looking section while reveals wait to play.
 **Build:** One `<section>` per question with a heading that answers it. Content is in the HTML; reveal motion only decorates it.
-**Check:** Read only the headings. Do they answer the four questions in sequence? Can someone act without scrolling back up?
-**Evidence:** practice
+**Check:** Read only the headings. Do they answer the four questions in sequence? Can someone act without scrolling back up? After reading the steps, can a newcomer say what happens first, next and last?
+**Evidence:** practice · Related: processing fluency, what is easy to understand feels easier to do. See VIS-14 for the first screen.
 
 ## SELL-05 — Launch over several days, one idea per day
 **When:** Announcing a product, feature or opening.
@@ -67,15 +67,16 @@
 **When:** Notifications, location, camera, newsletter, app review.
 **Problem:** A system prompt at first launch arrives before any reason to accept. A refusal is hard to undo.
 **Do:**
+- Give something useful first, freely and in full (a guide, a tool, a sample), before asking for an email; put the request after it, tied to that value.
 - Wait for the moment when the permission helps, such as just after an order.
 - Say the concrete benefit and limit ("One message when it ships, nothing else").
 - Show your own small card first; open the system prompt only after a yes.
 - Make "Not now" equally easy, and keep a setting to change it later.
 - Keep another way to finish after a refusal (type the code, pick the city), with a link to the right settings screen.
-**Avoid:** Prompts on load, stacked prompts, re-asking every visit, vague "Stay updated", blocking the task.
+**Avoid:** Prompts on load, sign-up walls before any content, gifts that only unlock after giving an email, stacked prompts, re-asking every visit, vague "Stay updated", blocking the task.
 **Build:** Trigger `Notification.requestPermission()` only inside the click handler of your soft prompt. Store a dismissal date and do not ask again soon.
-**Check:** At the time of asking, can the person name what they gain? Is the task still possible after a refusal?
-**Evidence:** practice
+**Check:** At the time of asking, can the person name what they gain? Is the task still possible after a refusal? Has the visitor received something useful before the first request?
+**Evidence:** research · Reciprocity: people who had received a small unrequested favor bought more raffle tickets from the giver ([Regan, 1971, *Journal of Experimental Social Psychology*](https://doi.org/10.1016/0022-1031%2871%2990025-4)).
 
 ## SELL-07 — Start progress above zero, honestly
 **When:** Loyalty cards, onboarding checklists, profile completion, multi-step programs.
@@ -189,12 +190,13 @@
 **Do:**
 - Show about three plans that differ in ways a customer can name.
 - Make the one that suits most people the visual lead: position, contrast, and the only filled button.
+- Keep the other plans plain, with the same information in the same order, so comparison stays fair.
 - Tell who each plan is for, and list differences rather than everything.
 - Use "most chosen" only when your own data says so; otherwise write "recommended for…".
 **Avoid:** A plan that exists only to make another look better, invented popularity, hiding the cheapest plan, burying the billing period.
 **Build:** A list of cards with a heading each; badge text inside the heading so it is announced; on mobile keep price order and let the lead stand out by style, not by shuffling the reading order.
 **Check:** Cover the prices: can someone say which plan fits them, and why?
-**Evidence:** research · Asymmetric dominance: Huber, Payne & Puto (1982). Choice overload is not universal: a meta-analysis by Scheibehenne, Greifeneder & Todd (2010) found a mean effect near zero, with wide variation. Test the number of plans on your own page. Ariely's classroom example with three Economist subscriptions (web $59, print $125, print + web $125): 84% chose print + web; without the print-only option, 32% did and 68% chose web only ([decoy effect](https://en.wikipedia.org/wiki/Decoy_effect); Predictably Irrational, 2008). A demonstration on 100 students, not a field test; a third plan should still be useful to someone.
+**Evidence:** research · Isolation effect: an item that differs from the rest of a series is noticed and remembered more ([von Restorff, 1933, *Psychologische Forschung*](https://doi.org/10.1007/BF02409636)). Asymmetric dominance: Huber, Payne & Puto (1982). Choice overload is not universal: a meta-analysis by Scheibehenne, Greifeneder & Todd (2010) found a mean effect near zero, with wide variation. Test the number of plans on your own page. Ariely's classroom example with three Economist subscriptions (web $59, print $125, print + web $125): 84% chose print + web; without the print-only option, 32% did and 68% chose web only ([decoy effect](https://en.wikipedia.org/wiki/Decoy_effect); Predictably Irrational, 2008). A demonstration on 100 students, not a field test; a third plan should still be useful to someone.
 
 ## SELL-16 — Let the button say the result, and answer the doubt below it
 **When:** Main calls to action: book, request, start, buy.
@@ -253,9 +255,10 @@
 **Do:**
 - Answer the common questions (availability, price, hours, location) instantly, from your real data.
 - Offer the next concrete step in the same place: a free slot, a booking link.
+- Let people book a real free slot themselves, at any hour, with an instant confirmation and a reminder the day before.
 - Hand the request to a person with name, contact and context already filled in.
 - Say plainly when a human will follow up, and that the instant answer is automated.
-**Avoid:** A contact form as the only door, auto-replies that say nothing, an assistant that invents availability or prices, hiding the phone number behind the bot.
+**Avoid:** "Call us to book" as the only way in, a contact form as the only door, auto-replies that say nothing, an assistant that invents availability or prices, hiding the phone number behind the bot.
 **Build:** Read availability and prices from the same source as the booking system; log every handoff; keep the conversation keyboard and screen-reader accessible (`role="log"`, labelled input); store nothing the visitor did not type.
 **Check:** At 2 a.m., can a visitor get a correct answer and a confirmed next step without waiting for you?
 **Evidence:** research · [Harvard Business Review, "The Short Life of Online Sales Leads" (2011)](https://hbr.org/2011/03/the-short-life-of-online-sales-leads): in an audit of 2,241 U.S. companies, 37% answered a web lead within an hour and 23% never answered; firms that responded within an hour were far more likely to qualify the lead. Present bias explains why an answer now outweighs a promise for later.
@@ -286,3 +289,42 @@
 **Build:** Redirect secondary domains to one canonical host; SPF, DKIM and DMARC on the sending domain.
 **Check:** After one visit, can a customer recall the address? Do every email and receipt show the same one?
 **Evidence:** case-study · Google replaced the padlock with a neutral icon in Chrome 117 (2023), saying HTTPS no longer signals a trustworthy site ([Chromium blog, May 2023](https://blog.chromium.org/2023/05/an-update-on-lock-icon.html)). Familiar things are preferred: the mere-exposure effect (Zajonc, 1968).
+
+## SELL-23 — Prove the work with real, dated projects
+**When:** Craftspeople, builders, agencies, designers: any service sold on the quality of past work.
+**Problem:** "Careful, made-to-measure work" is what every competitor writes, so it proves nothing and the visitor keeps comparing.
+**Do:**
+- Publish a projects page: each project with its own photos, town, date and the client's request in one line.
+- Add a short quote from the client, with first name and permission, under the photos.
+- Let people filter by type of job so they find one like theirs.
+- End each project with the next step: ask for a similar job.
+**Avoid:** Stock photos, undated galleries, adjectives instead of facts, quotes used without consent, a single flawless showcase project.
+**Build:** One page per project (shareable and indexable) with `<figure>` and `<figcaption>`, dates in `<time>`, `alt` text describing the work; filters as links or buttons with `aria-pressed`; images sized with `srcset`.
+**Check:** Can a visitor find a project like theirs in two taps, and say where and when it was done?
+**Evidence:** research · Social proof: Cialdini, *Influence* (1984): people rely on what others like them have already chosen. See CONT-19 for before and after views.
+
+## SELL-24 — Turn "sold out" into "tell me when it is back"
+**When:** Out-of-stock products, sold-out dates, seasonal items, waiting lists.
+**Problem:** A page that only says "sold out" is a dead end; the visitor leaves and buys elsewhere.
+**Do:**
+- Offer a small step: a "Notify me" button that asks for an email address and nothing else.
+- Give the expected return date when known, or say honestly that it is not.
+- Send one message when stock is back, with a direct link to buy, then nothing more.
+- Suggest close alternatives that are in stock.
+**Avoid:** Removing sold-out items from the site without explanation, requiring an account, adding the address to a newsletter without consent, invented scarcity.
+**Build:** Keep the product page live with `OutOfStock` or `BackOrder` availability in structured data; a short form with a labelled email field and a `role="status"` confirmation; a one-time alert deleted once sent, with an unsubscribe link.
+**Check:** On a sold-out product, can someone sign up in under ten seconds, and do they receive exactly one message when it returns?
+**Evidence:** research · Foot-in-the-door: people who agreed to a small request were more likely to accept a larger one ([Freedman & Fraser, 1966, *Journal of Personality and Social Psychology*](https://doi.org/10.1037/h0023552)).
+
+## SELL-25 — Show prices, or a range and what moves it
+**When:** Services, quotes, made-to-order work: any offer currently priced "on request".
+**Problem:** "Prices on request" makes people imagine the worst; many never ask and pick the competitor who shows a figure.
+**Do:**
+- Publish a simple grid: the service, the main variable (size, duration, area) and a "from" price.
+- When the price really varies, give a range and say plainly what makes it go up or down.
+- Say what is included and what is not.
+- Place the booking or quote action right under the grid.
+**Avoid:** "From" prices almost nobody gets, fees revealed at the end, ranges so wide they say nothing, prices only in a PDF or an image.
+**Build:** A real `<table>` with header cells (or a stacked list on small screens), prices as text with the currency; `Offer` structured data only for fixed prices; a visible date of last update.
+**Check:** Can a visitor estimate their own price within a reasonable range without contacting you?
+**Evidence:** research · Ambiguity aversion: people prefer a known risk to an unknown one ([Ellsberg, 1961, *Quarterly Journal of Economics*](https://doi.org/10.2307/1884324)).
