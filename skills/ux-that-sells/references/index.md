@@ -1,6 +1,6 @@
 # Pattern index
 
-Generated from the pattern files. 159 patterns.
+Generated from the pattern files. 163 patterns.
 
 ## checkout.md
 
@@ -51,7 +51,7 @@ Generated from the pattern files. 159 patterns.
 | FB-02 | Give a button its full life | Primary actions. | practice |
 | FB-03 | Give the wait a shape | Anything over about a second: payment, upload, search, generation. | research |
 | FB-04 | Make confirmations say exactly what happens | Dialogs before consequences: delete, cancel, send, publish. | practice |
-| FB-05 | Let deletion leave gently, and offer undo | Removing items, archiving, clearing. | practice |
+| FB-05 | Let deletion leave gently, and offer undo | Removing items, archiving, clearing. | case-study |
 | FB-06 | Keep a message as long as it takes to read, plus a beat | Toasts and transient confirmations. | practice |
 | FB-07 | Make small rewards feel alive, once | Like, save, add to favorites, complete a task. | practice |
 | FB-08 | Make refresh visible from pull to result | Pull-to-refresh, live lists, sync. | practice |
@@ -64,6 +64,8 @@ Generated from the pattern files. 159 patterns.
 | FB-15 | End the task on a success mark people can feel | Payment done, booking made, form sent, account created. | research |
 | FB-16 | Make the first screen useful before the page finishes | Product pages, catalogs, landing pages, especially on mobile networks. | research |
 | FB-17 | Show what can be clicked before the click | Clickable cards, product tiles, list rows, images that open something. | research |
+| FB-18 | Let a changed number count to its new value | Loyalty points, balances, totals, scores, stock levels, statistics that update while people watch. | research |
+| FB-19 | Show that someone is on the other side of a chat | Contact chat on a business site, support, booking by message, marketplace conversations. | research |
 
 ## forms.md
 
@@ -121,12 +123,13 @@ Generated from the pattern files. 159 patterns.
 | MOT-10 | Let the thumb set the pace of the scroll | Landing pages, product stories, any scroll-driven animation. | research |
 | MOT-11 | Show where a dragged item will land | Reorderable lists, kanban boards, playlists, menus, image order in a listing. | practice |
 | MOT-12 | Honor reduced motion with fades, not removal | Any site with parallax, zooms, sliding images, scroll effects or motion that plays by itself. | standard |
+| MOT-13 | Land a map pin with its shadow, once | "Find us" maps, store locators, delivery addresses, any map with one place that matters. | research |
 
 ## navigation.md
 
 | ID | Rule | Use it for | Evidence |
 |---|---|---|---|
-| NAV-01 | Back means back | Lists leading to details, filters, multi-step flows, sheets. | practice |
+| NAV-01 | Back means back | Lists leading to details, filters, multi-step flows, sheets. | standard |
 | NAV-02 | Keep the tab bar still | Mobile apps and app-like sites with 3-5 sections. | practice |
 | NAV-03 | Forgive the diagonal toward a submenu | Hover-opened submenus, mega menus, nested context menus. | practice |
 | NAV-04 | Open menus on click, close them on purpose | Site navigation, account menus, filter popovers. | practice |
@@ -205,3 +208,4 @@ Generated from the pattern files. 159 patterns.
 | VIS-18 | Design the phone screen first, then widen | Any site, especially local businesses found through search on a phone. | case-study |
 | VIS-19 | Give every item in a grid the same frame | Catalogs, galleries, portfolios, menus with photos, search results. | research |
 | VIS-20 | One action, one button, the same everywhere | Add to cart, book, buy, subscribe: any action repeated across pages and lists. | practice |
+| VIS-21 | Show a schedule as a real week | Booking pages for hairdressers, clinics, classes, rentals; staff planning; any list of time slots. | practice |

@@ -254,3 +254,17 @@
 **Build:** One button component with its variants defined once in the design system; labels in a shared string file; visual regression tests to catch one-off styles.
 **Check:** Screenshot the main action on five different page types: are look, words and placement identical?
 **Evidence:** practice · Jakob's law: people spend most of their time on other sites and expect yours to work the same way ([Nielsen Norman Group](https://www.nngroup.com/articles/end-of-web-design/)). See VIS-01 and FB-02.
+
+## VIS-21 — Show a schedule as a real week
+**When:** Booking pages for hairdressers, clinics, classes, rentals; staff planning; any list of time slots.
+**Problem:** A long list of times ("Mon 9:00, Mon 9:30…") hides the shape of the week, so people scroll and still cannot see where there is room.
+**Do:**
+- Lay out days as columns and hours as rows, so the screen looks like the week it shows.
+- Mark today clearly, and grey out closed days.
+- Draw each booking or free slot as a block whose length is its duration.
+- Make free slots stand out (one accent), and fill the week in time order when it first appears.
+- On narrow screens, show three days at a time with a swipe or arrows, keeping the same grid.
+**Avoid:** Labels written inside every block when length already says the duration, mixing several colors for meaning, hiding the free slots behind a "Show more".
+**Build:** CSS grid with one row per 15 or 30 minutes; blocks spanning rows; a keyboard-navigable list of free slots behind the grid (buttons with full date and time as their label); time zones handled as in FORM-17 when relevant.
+**Check:** In three seconds, can you name the first free two-hour slot this week?
+**Evidence:** practice · Natural mapping: controls and displays are easier to use when their layout matches what they stand for (Norman, *The Psychology of Everyday Things*, 1988; [Nielsen Norman Group, natural mappings](https://www.nngroup.com/articles/natural-mappings/)).

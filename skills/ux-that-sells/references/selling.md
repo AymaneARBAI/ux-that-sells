@@ -69,6 +69,7 @@
 **Do:**
 - Give something useful first, freely and in full (a guide, a tool, a sample), before asking for an email; put the request after it, tied to that value.
 - Wait for the moment when the permission helps, such as just after an order.
+- Ask for a rating only after a task is complete and went well (order confirmed, delivery received), never over a field the person is typing in.
 - Say the concrete benefit and limit ("One message when it ships, nothing else").
 - Show your own small card first; open the system prompt only after a yes.
 - Make "Not now" equally easy, and keep a setting to change it later.
@@ -76,7 +77,7 @@
 **Avoid:** Prompts on load, sign-up walls before any content, gifts that only unlock after giving an email, stacked prompts, re-asking every visit, vague "Stay updated", blocking the task.
 **Build:** Trigger `Notification.requestPermission()` only inside the click handler of your soft prompt. Store a dismissal date and do not ask again soon.
 **Check:** At the time of asking, can the person name what they gain? Is the task still possible after a refusal? Has the visitor received something useful before the first request?
-**Evidence:** research · Reciprocity: people who had received a small unrequested favor bought more raffle tickets from the giver ([Regan, 1971, *Journal of Experimental Social Psychology*](https://doi.org/10.1016/0022-1031%2871%2990025-4)).
+**Evidence:** research · Reciprocity: people who had received a small unrequested favor bought more raffle tickets from the giver ([Regan, 1971, *Journal of Experimental Social Psychology*](https://doi.org/10.1016/0022-1031%2871%2990025-4)). Peak-end rule: an experience is judged mostly by its most intense moment and its end ([Kahneman et al., 1993, *Psychological Science*](https://doi.org/10.1111/j.1467-9280.1993.tb00589.x)), so ask at the end of a good moment. Apple shows the system review prompt at most three times a year per app ([Apple, Ratings and reviews](https://developer.apple.com/app-store/ratings-and-reviews/)).
 
 ## SELL-07 — Start progress above zero, honestly
 **When:** Loyalty cards, onboarding checklists, profile completion, multi-step programs.

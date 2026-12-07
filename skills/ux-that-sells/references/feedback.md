@@ -60,10 +60,11 @@
 - Fade the item, then close the gap (MOT-04).
 - Name what was removed, with an Undo that stays long enough to use.
 - Undo restores the exact position and briefly marks the item.
+- For swipe-to-delete, let the row slide out under the finger, then close the gap; the Undo bar sits within thumb reach.
 **Avoid:** Undo in a hidden menu only; permanent server deletion before the undo period ends; toast as the sole recovery route for important data.
 **Build:** Soft delete plus a delayed purge; a trash view for valuable data; keyboard-reachable Undo and pause the timer on hover or focus.
 **Check:** Delete the wrong item by accident: is it back in one action, in the same place?
-**Evidence:** practice
+**Evidence:** case-study · Gmail's Undo Send began in Gmail Labs in 2009 and became a standard setting in 2015, with a delay of up to 30 seconds ([NPR, 2015](https://www.npr.org/sections/thetwo-way/2015/06/24/417117823/gmail-now-features-a-way-to-ease-senders-remorse)): a short delay before the irreversible step makes one-tap recovery possible.
 
 ## FB-06 — Keep a message as long as it takes to read, plus a beat
 **When:** Toasts and transient confirmations.
@@ -217,3 +218,30 @@
 **Build:** One real `<a>` per card, stretched over it with a pseudo-element, secondary buttons layered above with their own focus; `:hover` and `:focus-visible` styled together; hover-only polish inside a `(hover: hover)` media query; transforms rather than layout changes; under `prefers-reduced-motion`, replace the lift with a color change.
 **Check:** Tab through the grid, then hover each card: does everything clickable announce itself, and nothing else?
 **Evidence:** research · Affordances and signifiers: Norman, *The Psychology of Everyday Things* (1988). See FB-02 and FORM-05.
+
+## FB-18 — Let a changed number count to its new value
+**When:** Loyalty points, balances, totals, scores, stock levels, statistics that update while people watch.
+**Problem:** A number that swaps in one frame is easy to miss; people do not notice the change, or not which way it went.
+**Do:**
+- Count from the old value to the new one, at a pace the eye can follow (about 0.4-0.8 s, faster for small changes).
+- Keep each digit in place while it counts (VIS-06).
+- Show the direction and the gap next to it: an arrow and "+30", in words as well as color.
+- Animate only changes the person caused or is waiting for; let routine refreshes update quietly.
+**Avoid:** Counting on every refresh, slot-machine spins that delay reading, color alone for up or down, counting the final total of a payment.
+**Build:** Interpolate with `requestAnimationFrame` and an ease-out; `font-variant-numeric: tabular-nums`; announce only the settled value in an `aria-live="polite"` region; under `prefers-reduced-motion`, show the new value at once with the "+30" label.
+**Check:** Change the value while looking elsewhere on the screen: can you still tell it changed, which way, and by how much?
+**Evidence:** research · Change blindness: about half the people asking a stranger for directions did not notice that the stranger had been replaced by someone else ([Simons & Levin, 1998, *Psychonomic Bulletin & Review*](https://doi.org/10.3758/BF03208840)). Changes that happen in a single cut are easily missed.
+
+## FB-19 — Show that someone is on the other side of a chat
+**When:** Contact chat on a business site, support, booking by message, marketplace conversations.
+**Problem:** A message sent into a silent box leaves people unsure anyone will read it, so they leave or call a competitor.
+**Do:**
+- Show who answers (name, photo of the person or team) and an honest status: online, or the usual reply time.
+- Put their messages on one side and the person's on the other, with distinct surfaces.
+- Show a typing indicator while a real person is writing, and stop it when they stop.
+- Let each new message rise and settle one at a time, then hold still.
+- Answer quickly; when nobody is available, say when the reply will come and offer another channel.
+**Avoid:** A fake typing indicator or invented agent, "online" when nobody is, automatic replies that pretend to be a person, messages that jump in all at once.
+**Build:** Send typing events with a short timeout; an `aria-live="polite"` log for new messages; respect `prefers-reduced-motion` by fading instead of sliding; timestamps and a delivered/read state.
+**Check:** Send a message from the site: within a few seconds, do you know whether a person has seen it and when an answer will come?
+**Evidence:** research · Across 1.25 million inbound sales leads, firms that responded within an hour were nearly seven times as likely to qualify the lead as those that responded later ([Oldroyd, McElheran & Elkington, 2011, *Harvard Business Review*](https://hbr.org/2011/03/the-short-life-of-online-sales-leads)).

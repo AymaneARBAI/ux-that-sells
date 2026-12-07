@@ -153,3 +153,16 @@ starting points to tune by eye; every pattern needs a reduced-motion version.
 **Build:** A `prefers-reduced-motion: reduce` media query in CSS and `matchMedia` in scripts, listening for changes; motion tokens with a reduced variant; an on-page motion switch when movement is part of the brand.
 **Check:** Turn on the reduce-motion setting of the system and scroll the whole page: does anything still slide, zoom or float, and is any content missing?
 **Evidence:** standard · [WCAG 2.3.3 Animation from Interactions](https://www.w3.org/WAI/WCAG22/Understanding/animation-from-interactions.html); browsers expose the setting as [`prefers-reduced-motion`](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion). Apple added Reduce Motion to iOS 7 in 2013.
+
+## MOT-13 — Land a map pin with its shadow, once
+**When:** "Find us" maps, store locators, delivery addresses, any map with one place that matters.
+**Problem:** A small pin that appears in a single frame is lost among streets and labels; people do not see where the place is.
+**Do:**
+- Bring the main pin down onto the map, with its shadow already on the ground.
+- Let the shadow tighten and darken as the pin gets closer: the gap between them reads as height.
+- Land without a bounce, then send one soft ring out from the point, once.
+- Follow with a label: name, address, open or closed now (CONT-21).
+**Avoid:** Pins that bounce or pulse forever, every pin animating at once, a ring that keeps looping, tiny grey pins in the brand's busiest color zone.
+**Build:** Animate `transform` and opacity only, about 400-600 ms with an ease-out; run once when the map enters the viewport; under `prefers-reduced-motion`, show the pin in place with a fade; give the pin an accessible name and the address as text beside the map.
+**Check:** Glance at the map for one second: can you point to the place without searching?
+**Evidence:** research · In Google's 2014 study with Ipsos MediaCT and Purchased, 50% of people who ran a local search on a smartphone visited a store within a day ([Think with Google, *Understanding Consumers' Local Search Behavior*, 2014](https://www.thinkwithgoogle.com/_qs/documents/2940/how-advertisers-can-extend-their-relevance_yaSNdcu.pdf)). Finding the place fast matters; the landing motion uses salience to get there.

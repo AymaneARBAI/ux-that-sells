@@ -7,10 +7,12 @@
 - Restore scroll, filters, sort, loaded pages and the selected item.
 - One press = one step; close the top layer (sheet, modal) first.
 - Reverse the entry transition, and briefly mark the item they came from.
-**Avoid:** Back leading home, duplicate history entries, filters kept only in memory.
+- On the first screen of an app, ask before Back closes it when something is in progress (a cart, a draft), and say that it will be kept.
+- When the app is reopened later, return to the screen and state where the person left.
+**Avoid:** Back leading home, Back that quits the whole app from a deep screen, duplicate history entries, filters kept only in memory.
 **Build:** State in the URL query; `history.scrollRestoration`; cache list data and page cursors; push a history entry for full-screen overlays. Check bfcache eligibility.
-**Check:** Filter, scroll to item 40, open, go back: same filters, same item at the same height?
-**Evidence:** practice
+**Check:** Filter, scroll to item 40, open, go back: same filters, same item at the same height? From a detail screen, does the back gesture land one screen up, never outside the app?
+**Evidence:** standard · Android's predictive back previews the destination while the gesture is still in progress, so people see where Back leads before letting go ([Android Developers, predictive back](https://developer.android.com/guide/navigation/predictive-back-gesture)); apps that intercept Back must keep that one-step behavior.
 
 ## NAV-02 — Keep the tab bar still
 **When:** Mobile apps and app-like sites with 3-5 sections.

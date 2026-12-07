@@ -278,14 +278,15 @@
 **When:** Product photos where texture, finish or detail sells: leather, fabric, jewelry, food, furniture, art.
 **Problem:** Online, nobody can touch; a small fixed photo hides the details people would check in a shop.
 **Do:**
-- Let a pinch, double tap or click enlarge the image around the point touched.
+- Let a pinch, double tap or click enlarge the image around the point touched: the spot between the two fingers stays under the fingers while the image grows around it.
+- On release, let the image settle softly to the nearest allowed zoom, with no jump or bounce.
 - Serve a high-resolution version that stays sharp at full zoom.
 - Include close-ups of seams, materials and finish among the photos.
 - Make leaving the zoom easy: one tap, Escape, or a pinch back.
 **Avoid:** Hover-only zoom lenses on touch screens, disabling browser pinch-zoom, blurry upscaled images, a full-screen zoom with no visible way out.
-**Build:** Load the large file only when zoom is requested; set `transform-origin` at the pointer; a full-screen viewer in a `<dialog>` with a labelled close button, arrow keys between photos and focus returned on close; never `user-scalable=no`; `alt` text that names the detail shown.
+**Build:** Load the large file only when zoom is requested; set `transform-origin` at the pointer, or at the midpoint of the two touches for a pinch, and update it as the fingers move; clamp zoom and pan with an ease-out instead of a snap; a full-screen viewer in a `<dialog>` with a labelled close button, arrow keys between photos and focus returned on close; never `user-scalable=no`; `alt` text that names the detail shown.
 **Check:** On a phone, zoom on a detail: is it sharp, centered where you touched, and can you get back in one gesture?
-**Evidence:** research · Touching a product raised the sense of owning it ([Peck & Shu, 2009, *Journal of Consumer Research*](https://doi.org/10.1086/598614)); zoom is the closest a screen gets. Related: endowment effect, people value more what already feels like theirs.
+**Evidence:** research · Touching a product raised the sense of owning it ([Peck & Shu, 2009, *Journal of Consumer Research*](https://doi.org/10.1086/598614)); zoom is the closest a screen gets. Related: endowment effect, people value more what already feels like theirs. Direct manipulation: the object reacts continuously and reversibly under the hand ([Shneiderman, 1983, *IEEE Computer*](https://www.cl.cam.ac.uk/~pr10/iui/shneiderman83.pdf)).
 
 ## CONT-23 — Let people skip what they have already seen
 **When:** Series, courses, tutorials, podcasts, onboarding: anything with a repeated intro or recap.
