@@ -329,3 +329,16 @@
 **Build:** A real `<table>` with header cells (or a stacked list on small screens), prices as text with the currency; `Offer` structured data only for fixed prices; a visible date of last update.
 **Check:** Can a visitor estimate their own price within a reasonable range without contacting you?
 **Evidence:** research · Ambiguity aversion: people prefer a known risk to an unknown one ([Ellsberg, 1961, *Quarterly Journal of Economics*](https://doi.org/10.2307/1884324)).
+
+## SELL-26 — Test one product per row on mobile when the detail sells
+**When:** Mobile catalogs of products chosen by look or texture: food, fashion, furniture, art, crafts.
+**Problem:** Two products per row shrink each photo to a thumbnail; the detail that makes people buy (a texture, a cut, a finish) is invisible, so they scroll past.
+**Do:**
+- Test a single column: one large photo, name, price and add button per row.
+- Keep two columns for products chosen by name, size or specification.
+- Offer a density switch when both kinds of shoppers exist, and remember the choice.
+- Keep one photo ratio across the grid so rows do not jump.
+**Avoid:** Three products per row on phones; cropping the product to fit; changing the layout site-wide without a test.
+**Build:** CSS grid with `grid-template-columns` driven by a density toggle (`<button aria-pressed>`); `aspect-ratio` on images; `srcset` sized for full width; `loading="lazy"` below the first rows.
+**Check:** On a phone, can a shopper judge the key detail of a product without opening it?
+**Evidence:** case-study · [Clean Commit](https://cleancommit.io/ab-tests/single-column-product-grid/) published a Shopify A/B test (2025) where a single-column grid raised revenue per visitor by about 63%; it is one store, with no sample size given, and another single-column test of theirs lowered conversion, so test on your own catalog. Baymard rates most mobile product lists mediocre or worse (2024).

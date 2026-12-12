@@ -55,6 +55,7 @@ made-up figures · two-word sentences · fade-in on every scroll · pixel effect
 **When:** Headlines, subtitles, feature text, buttons.
 **Problem:** Interchangeable words and chopped slogans sound confident and say nothing to check.
 **Do:**
+- Make the first headline say what you sell and for whom; a brand slogan can sit underneath, never instead.
 - Name the product, the customer, the place, the time or the result.
 - Show ease by naming the steps removed instead of calling it simple.
 - Use full sentences where an explanation is due; vary their length.
@@ -62,7 +63,7 @@ made-up figures · two-word sentences · fade-in on every scroll · pixel effect
 **Avoid:** "Simple", "real", "seamless" as proof; pairs of two-word sentences; a contrast formula in every title.
 **Build:** Keep a banned-words list in the content guide, and search for it before release.
 **Check:** Could a company in another field use this line unchanged? Rewrite it.
-**Evidence:** practice
+**Evidence:** practice · MarketingExperiments (MECLABS), *Clarity trumps persuasion*: clarifying the first seconds of a page beat persuasive wording in their tests.
 
 ## LOOK-05 — Publish no figure you cannot trace
 **When:** Statistics bands, ratings, customer counts, uptime, demo content.

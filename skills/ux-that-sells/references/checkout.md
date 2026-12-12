@@ -22,7 +22,7 @@
 **Avoid:** "Calculated at next step" when you could estimate; fees added after the card is entered; pre-ticked extras.
 **Build:** One price-breakdown component reused on every step from the same server calculation. Announce changes with `aria-live="polite"`.
 **Check:** Does the amount on the first checkout screen equal the amount charged?
-**Evidence:** research · extra costs are the top abandonment reason in Baymard's surveys ([40% of users](https://baymard.com/learn/reduce-cart-abandonment); the figure moves between 39% and 48% by year and wording).
+**Evidence:** research · extra costs are the top abandonment reason in Baymard's surveys ([40% of users](https://baymard.com/learn/reduce-cart-abandonment); the figure moves between 39% and 48% by year and wording). Airbnb made the total price, fees included before taxes, the default display for guests worldwide in April 2025 (Airbnb Newsroom), after offering it as an option from December 2022.
 
 ## PAY-03 — Tuck the promo code behind a link
 **When:** Carts and checkouts that accept codes.
@@ -72,7 +72,7 @@
 **Avoid:** Relying only on a disabled button; moving to an unrelated page as the only confirmation; telling people "do not refresh" as a fix.
 **Build:** Client lock **plus** a server idempotency key per order attempt. `aria-busy="true"`, status in `role="status"`. After a timeout, query the payment state rather than resubmitting.
 **Check:** Double-tap on a slow network, refresh midway, retry: exactly one charge each time?
-**Evidence:** practice · the doubt right after a purchase is the post-decision dissonance described by Leon Festinger (*A Theory of Cognitive Dissonance*, 1957); a clear summary answers it. See FB-01 for the response-time thresholds and FB-15 for the success mark.
+**Evidence:** practice · the doubt right after a purchase is the post-decision dissonance described by Leon Festinger (*A Theory of Cognitive Dissonance*, 1957); a clear summary answers it. See FB-01 for the response-time thresholds and FB-15 for the success mark. Server side, Stripe does not execute twice a request resent with the same idempotency key ([Stripe API: idempotent requests](https://docs.stripe.com/api/idempotent_requests)).
 
 ## PAY-07 — Check and take the last place in one step
 **When:** Limited stock, last seats, appointment slots, tickets.

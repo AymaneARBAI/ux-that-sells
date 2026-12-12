@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.15.0
+- SELL-26 one product per row on mobile; FB-17, PAY-02, PAY-06, NAV-16, LOOK-04 enriched
+
 ## 1.14.0
 - Four new rules (counting numbers, chat presence, map pin landing, week schedules); undo, back, pinch zoom and review timing enriched
 

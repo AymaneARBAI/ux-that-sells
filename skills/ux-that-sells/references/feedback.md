@@ -217,7 +217,7 @@
 **Avoid:** Actions revealed only on hover; images and titles that look clickable but are not; several hidden competing links in one card; movements that push neighbors around.
 **Build:** One real `<a>` per card, stretched over it with a pseudo-element, secondary buttons layered above with their own focus; `:hover` and `:focus-visible` styled together; hover-only polish inside a `(hover: hover)` media query; transforms rather than layout changes; under `prefers-reduced-motion`, replace the lift with a color change.
 **Check:** Tab through the grid, then hover each card: does everything clickable announce itself, and nothing else?
-**Evidence:** research · Affordances and signifiers: Norman, *The Psychology of Everyday Things* (1988). See FB-02 and FORM-05.
+**Evidence:** research · Affordances and signifiers: Norman, *The Psychology of Everyday Things* (1988). Flat, signifier-less elements cost time: in Nielsen Norman Group's eye-tracking study ([Moran, 2017](https://www.nngroup.com/articles/flat-ui-less-attention-cause-uncertainty/)), pages with weak signifiers took 22% longer to scan, and 9 of 24 participants on a flat jewelry page never looked at the link. See FB-02 and FORM-05.
 
 ## FB-18 — Let a changed number count to its new value
 **When:** Loyalty points, balances, totals, scores, stock levels, statistics that update while people watch.

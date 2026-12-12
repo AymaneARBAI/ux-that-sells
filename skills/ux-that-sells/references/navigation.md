@@ -192,13 +192,14 @@
 **Problem:** Several entry points to the same results look like different tools, so visitors stop to compare them.
 **Do:**
 - Keep a single search field, large and near the top.
+- On mobile, show the field itself, not only a magnifier icon, when people arrive knowing what they want; fix zero-result searches first (NAV-20), or the visible field exposes them.
 - Follow it with the two filters that decide most choices, then show results at once.
 - Put the remaining filters behind one labeled control, with the number active.
 - Keep the query, filters and scroll position when people come back (NAV-01).
 **Avoid:** A floating search button duplicating the bar, results hidden until every filter is set, a dead end on zero results.
 **Build:** `<search>` with a labeled `type="search"` input; filters in the URL; announce the result count with `role="status"`; debounce live results; for zero results, offer to loosen the last filter.
 **Check:** Ask someone to find an item: do they hesitate about where to start?
-**Evidence:** practice
+**Evidence:** case-study · [Blend Commerce](https://blendcommerce.com/blogs/shopify/exposed-mobile-search-shopify-ab-tests-2026) published Shopify A/B tests (2026) replacing a mobile search icon with a visible field: one store gained about 20% in conversion, another lost about 12% where a fifth of searches returned nothing.
 
 ## NAV-17 — A badge must match what is behind it
 **When:** Unread counts and dots on tabs, icons, menus and app icons.

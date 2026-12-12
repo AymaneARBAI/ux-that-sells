@@ -1,6 +1,6 @@
 # Pattern index
 
-Generated from the pattern files. 163 patterns.
+Generated from the pattern files. 164 patterns.
 
 ## checkout.md
 
@@ -144,7 +144,7 @@ Generated from the pattern files. 163 patterns.
 | NAV-13 | Put the frequent action where the thumb rests | Mobile screens with one repeated action. | research |
 | NAV-14 | A notification opens what it announced | Push, email, SMS and in-app alerts. | practice |
 | NAV-15 | Keep daily destinations in sight | Apps and mobile sites whose main sections sit behind a menu icon. | research |
-| NAV-16 | One obvious way to search | Catalogs, listings, property, travel and job sites. | practice |
+| NAV-16 | One obvious way to search | Catalogs, listings, property, travel and job sites. | case-study |
 | NAV-17 | A badge must match what is behind it | Unread counts and dots on tabs, icons, menus and app icons. | practice |
 | NAV-18 | Name each language in its own language | Language and region switchers. | practice |
 | NAV-19 | Make the "page not found" a way back | 404 pages, removed products, expired links, mistyped addresses. | standard |
@@ -183,6 +183,7 @@ Generated from the pattern files. 163 patterns.
 | SELL-23 | Prove the work with real, dated projects | Craftspeople, builders, agencies, designers: any service sold on the quality of past work. | research |
 | SELL-24 | Turn "sold out" into "tell me when it is back" | Out-of-stock products, sold-out dates, seasonal items, waiting lists. | research |
 | SELL-25 | Show prices, or a range and what moves it | Services, quotes, made-to-order work: any offer currently priced "on request". | research |
+| SELL-26 | Test one product per row on mobile when the detail sells | Mobile catalogs of products chosen by look or texture: food, fashion, furniture, art, crafts. | case-study |
 
 ## visual.md
 
