@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.17.0
+- CONT-24 readable quotes, CONT-25 true story; CONT-06 enriched
+
 ## 1.16.0
 - SELL-27 loss framing, SELL-28 price order, SELL-29 plain decline; SELL-18 enriched
 

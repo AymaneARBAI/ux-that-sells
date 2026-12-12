@@ -1,6 +1,6 @@
 # Pattern index
 
-Generated from the pattern files. 167 patterns.
+Generated from the pattern files. 169 patterns.
 
 ## checkout.md
 
@@ -42,6 +42,8 @@ Generated from the pattern files. 167 patterns.
 | CONT-21 | Say whether you are open right now, holidays included | Shops, restaurants, clinics, workshops: any place people travel to. | practice |
 | CONT-22 | Let people zoom where they look | Product photos where texture, finish or detail sells: leather, fabric, jewelry, food, furniture, art. | research |
 | CONT-23 | Let people skip what they have already seen | Series, courses, tutorials, podcasts, onboarding: anything with a repeated intro or recap. | case-study |
+| CONT-24 | Make quotes and offers effortless to read | Quotes, estimates, price sheets, terms of service summaries, instructions sent to customers. | research |
+| CONT-25 | Tell the true story behind the business | About pages, social posts, product pages and newsletters of small businesses, makers and local services. | research |
 
 ## feedback.md
 

@@ -73,7 +73,7 @@
 **Avoid:** Autoplay, several competing offers, dots as the only control, essential content only in panel two or later.
 **Build:** CSS scroll snap, buttons with names, focus order in reading order; anything that moves by itself for over 5 s needs a pause control (WCAG 2.2.2).
 **Check:** Glance for five seconds: can someone repeat the offer and find its button?
-**Evidence:** research · NN/g on [auto-forwarding](https://www.nngroup.com/articles/auto-forwarding/) (2013). On one [university home page](https://erikrunyon.com/2013/01/carousel-interaction-stats/) (2013) about 1% of visitors clicked a feature, 84% of those clicks on the first position; old and specific to that site.
+**Evidence:** research · NN/g on [auto-forwarding](https://www.nngroup.com/articles/auto-forwarding/) (2013). On one [university home page](https://erikrunyon.com/2013/01/carousel-interaction-stats/) (2013) about 1% of visitors clicked a feature, 84% of those clicks on the first position; old and specific to that site. Adding weak or irrelevant claims dilutes the strong one: [Meyvis & Janiszewski](https://doi.org/10.1086/338211) (Journal of Consumer Research, 2002) found that obviously irrelevant product information lowered belief in the product's main benefit. Apple launched the iPod in 2001 on one line, "1,000 songs in your pocket" (Apple press release, 23 October 2001).
 
 ## CONT-07 — Let the photo carry the listing
 **When:** Rooms, rentals, restaurants, shops, workshops, before/after work, menus and catalogs listed as text.
@@ -300,3 +300,28 @@
 **Build:** Store intro start and end times with each video; a real `<button>` reachable by keyboard, announced politely when it appears without stealing focus; a documented keyboard shortcut.
 **Check:** Start the third episode or lesson: can you reach the first real second of content in one action?
 **Evidence:** case-study · Netflix launched Skip Intro in 2017; five years later the button was pressed about 136 million times a day ([Netflix](https://about.netflix.com/news/looking-back-on-the-origin-of-skip-intro-five-years-later)).
+
+## CONT-24 — Make quotes and offers effortless to read
+**When:** Quotes, estimates, price sheets, terms of service summaries, instructions sent to customers.
+**Problem:** What is hard to read feels hard to do and riskier to accept; a dense, jargon-heavy quote can lose to a dearer one that reads in a glance.
+**Do:**
+- Open with three lines: the work, the date, the total price.
+- Use one plain, legible typeface at a comfortable size, with short sentences and everyday words.
+- Move details and conditions below, under clear headings.
+**Avoid:** Decorative or condensed fonts for body text, walls of jargon, prices buried in the last page, scanned documents as the only version.
+**Build:** Real text (not images) with semantic headings; body at 16 px or more and line height around 1.5; a printable and accessible PDF generated from the same content.
+**Check:** Can a customer say what they will get, when and for how much after a five-second look?
+**Evidence:** research · [Song & Schwarz, *If It's Hard to Read, It's Hard to Do*](https://doi.org/10.1111/j.1467-9280.2008.02189.x) (Psychological Science, 2008): the same exercise instructions in a hard-to-read font were estimated to take 15.1 minutes against 8.2 in an easy font, and people were less willing to make it a habit.
+
+## CONT-25 — Tell the true story behind the business
+**When:** About pages, social posts, product pages and newsletters of small businesses, makers and local services.
+**Problem:** Lists of products and services inform but are forgotten; people remember what moved them, and a page without a story is interchangeable.
+**Do:**
+- Tell one true moment: why you started, what you do that others skip (the 4 a.m. start, the first sack of beans).
+- Put a real photo of the person or place next to it.
+- Link the story to the offer in one sentence, then let the products follow.
+**Avoid:** Invented anecdotes, stock photos of "the team", a long biography before any useful information.
+**Build:** Story block near the top of About and in the footer of product pages; `alt` text that describes the real scene; keep it short enough to read on a phone screen.
+**Check:** A week later, can a customer retell one thing about you that is not a product?
+**Evidence:** research · [Cahill & McGaugh](https://doi.org/10.1006/ccog.1995.1048) (Consciousness and Cognition, 1995): with the same slides, people who heard an emotionally arousing narration remembered the story better two weeks later than those who heard a neutral one.
+
