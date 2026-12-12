@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.16.0
+- SELL-27 loss framing, SELL-28 price order, SELL-29 plain decline; SELL-18 enriched
+
 ## 1.15.0
 - SELL-26 one product per row on mobile; FB-17, PAY-02, PAY-06, NAV-16, LOOK-04 enriched
 

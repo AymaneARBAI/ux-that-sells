@@ -1,6 +1,6 @@
 # Pattern index
 
-Generated from the pattern files. 164 patterns.
+Generated from the pattern files. 167 patterns.
 
 ## checkout.md
 
@@ -184,6 +184,9 @@ Generated from the pattern files. 164 patterns.
 | SELL-24 | Turn "sold out" into "tell me when it is back" | Out-of-stock products, sold-out dates, seasonal items, waiting lists. | research |
 | SELL-25 | Show prices, or a range and what moves it | Services, quotes, made-to-order work: any offer currently priced "on request". | research |
 | SELL-26 | Test one product per row on mobile when the detail sells | Mobile catalogs of products chosen by look or texture: food, fashion, furniture, art, crafts. | case-study |
+| SELL-27 | Show what a real deadline will cost, not only what it gives | Reminders, carts, welcome offers and bookings with a genuine expiry date or a limited real stock. | research |
+| SELL-28 | List the richest real option first when options sit side by side | Price lists, plans, menus, boxes or bundles shown in a row or a horizontal carousel. | research |
+| SELL-29 | Let people say no in plain words | Discount pop-ups, newsletter prompts, upsells, cookie and permission requests: any offer with a decline button. | research |
 
 ## visual.md
 

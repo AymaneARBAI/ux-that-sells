@@ -233,10 +233,11 @@
 - Give that setting the hero image, the background and the first line; the product follows.
 - For a genuine promotion, lead with the price instead.
 - Keep the setting true to the product: it frames the facts, it never replaces them.
+- Present the same facts with care: a sharp photo, the maker or origin, one sensory line. Presentation changes perceived value at the same price.
 **Avoid:** Imagery that promises what the product does not deliver, backgrounds that hide the price or conditions, ambient effects that slow the page or never stop moving.
 **Build:** Hero placed above the product block, compressed and sized (CONT-10, VIS-11); a text alternative that describes the scene; test hero variants against a real goal (add to cart, quote request), not clicks.
 **Check:** Show the page for five seconds to someone new: which quality do they name first, and is it the one you chose?
-**Evidence:** research · [Mandel & Johnson, *When Web Pages Influence Choice*](https://business.columbia.edu/sites/default/files-efs/pubfiles/1156/when_web_pages_influence_choice.pdf) (Journal of Consumer Research, 2002): a background of clouds on a furniture site made comfort weigh more in sofa choices, a background of coins made price weigh more. [North, Hargreaves & McKendrick](https://www.nature.com/articles/36484) (Nature, 1997): French wine outsold German wine in a supermarket while French music played, and the reverse with German music.
+**Evidence:** research · [Mandel & Johnson, *When Web Pages Influence Choice*](https://business.columbia.edu/sites/default/files-efs/pubfiles/1156/when_web_pages_influence_choice.pdf) (Journal of Consumer Research, 2002): a background of clouds on a furniture site made comfort weigh more in sofa choices, a background of coins made price weigh more. [North, Hargreaves & McKendrick](https://www.nature.com/articles/36484) (Nature, 1997): French wine outsold German wine in a supermarket while French music played, and the reverse with German music. Context sets value: in the Washington Post's *Pearls Before Breakfast* (Weingarten, 2007), a star violinist playing incognito in a metro station stopped 7 of 1,097 passers-by.
 
 ## SELL-19 — Keep discounts rare and the price explained
 **When:** Product pages, catalogs and newsletters of brands that want to hold their price.
@@ -342,3 +343,40 @@
 **Build:** CSS grid with `grid-template-columns` driven by a density toggle (`<button aria-pressed>`); `aspect-ratio` on images; `srcset` sized for full width; `loading="lazy"` below the first rows.
 **Check:** On a phone, can a shopper judge the key detail of a product without opening it?
 **Evidence:** case-study · [Clean Commit](https://cleancommit.io/ab-tests/single-column-product-grid/) published a Shopify A/B test (2025) where a single-column grid raised revenue per visitor by about 63%; it is one store, with no sample size given, and another single-column test of theirs lowered conversion, so test on your own catalog. Baymard rates most mobile product lists mediocre or worse (2024).
+
+## SELL-27 — Show what a real deadline will cost, not only what it gives
+**When:** Reminders, carts, welcome offers and bookings with a genuine expiry date or a limited real stock.
+**Problem:** "Save 10 €" reads as a bonus people can skip; the same offer framed as something they are about to lose weighs more, because losses loom larger than equal gains.
+**Do:**
+- Name what is at stake and when it ends: "Your 10 € voucher ends Sunday at 23:59".
+- State the deadline once, in plain words, next to the action.
+- Keep the offer usable after the reminder: one tap to apply it.
+**Avoid:** Countdowns that reset, invented stock, deadlines that are extended every week, red alarms on every page; a fake loss destroys trust once noticed.
+**Build:** Expiry stored server-side and shown from that date; `<time datetime>` for the deadline; no auto-refreshing timer for screen readers (announce once with `aria-live="polite"` if it changes).
+**Check:** Is the deadline true for every customer, and does the offer really end when it says?
+**Evidence:** research · Loss aversion: [Tversky & Kahneman, *Advances in Prospect Theory*](https://doi.org/10.1007/BF00122574) (Journal of Risk and Uncertainty, 1992) estimated a median loss-aversion coefficient of 2.25; later meta-analyses find smaller but still positive values, so treat "about twice" as an order of magnitude.
+
+## SELL-28 — List the richest real option first when options sit side by side
+**When:** Price lists, plans, menus, boxes or bundles shown in a row or a horizontal carousel.
+**Problem:** People judge each price against the one they saw just before; starting from the cheapest makes every next step feel like an extra cost.
+**Do:**
+- Order side-by-side options from the most complete to the simplest.
+- Make the first option genuinely better (more pieces, longer aging, more service), and say how.
+- Keep prices and contents equally readable for every option.
+**Avoid:** A fake premium option nobody can buy, hiding the cheapest option, mixing orders between pages.
+**Build:** One ordered data list rendered in the same order on mobile and desktop; equal card sizes (VIS-19); prices as text, not images.
+**Check:** Is the first option real, available, and worth its price on its own?
+**Evidence:** research · [Suk, Lee & Lichtenstein, *The Influence of Price Presentation Order on Consumer Choice*](https://doi.org/10.1509/jmr.11.0309) (Journal of Marketing Research, 2012): options presented in descending price order led to more expensive choices than ascending order, when price signals quality. Vertical lists may behave differently, so test the layout you use.
+
+## SELL-29 — Let people say no in plain words
+**When:** Discount pop-ups, newsletter prompts, upsells, cookie and permission requests: any offer with a decline button.
+**Problem:** Decline buttons written to shame ("No, I prefer paying full price") pressure people and make the brand feel manipulative, even when they lift sign-ups.
+**Do:**
+- Write the refusal as a neutral choice: "No thanks", "Not now".
+- Give it the same size, contrast and reach as the accept button.
+- Close the prompt at once and do not show it again in the same visit.
+**Avoid:** Guilt, irony or insults in the decline text; a tiny gray "x"; re-opening the prompt on every page.
+**Build:** Two real `<button>` elements of equal weight; `Esc` and the close button both dismiss; focus returns to where it was; store the refusal (cookie or account) for at least a few weeks.
+**Check:** Read the decline text aloud to a customer: would they feel respected?
+**Evidence:** research · [Mathur et al., *Dark Patterns at Scale*](https://arxiv.org/abs/1907.07032) (Princeton, CSCW 2019) found confirmshaming on 164 shopping sites, most often in pop-ups trading an email for a discount. Luguri & Strahilevitz (Journal of Legal Analysis, 2021) found it can raise acceptance in the short term: it is a dark pattern, not a proven loss of sales, so the case rests on trust and regulation.
+
