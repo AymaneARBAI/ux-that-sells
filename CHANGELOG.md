@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.17.1
+- Add evidence on skeleton timing tests and shared-element transitions
+
 ## 1.17.0
 - CONT-24 readable quotes, CONT-25 true story; CONT-06 enriched
 

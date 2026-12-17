@@ -65,7 +65,7 @@ starting points to tune by eye; every pattern needs a reduced-motion version.
 **Avoid:** Several travelers; long flights; distorted text while scaling.
 **Build:** `view-transition-name` on the shared element in both states, with a plain navigation fallback; native shared-element transitions in apps. About 300-450 ms.
 **Check:** Freeze it at the midpoint: is there one clear object, with no text ghosting?
-**Evidence:** practice
+**Evidence:** practice · Same-document view transitions work in all three major engines [since October 2025](https://web.dev/blog/same-document-view-transitions-are-now-baseline-newly-available); check support before relying on the cross-document kind. iOS 18 added a system [zoom transition](https://developer.apple.com/videos/play/wwdc2024/10145) in which the tapped cell becomes the next screen and shrinks back on return.
 
 ## MOT-06 — Add depth by speed, gently
 **When:** Story or brand pages with layered visuals.
