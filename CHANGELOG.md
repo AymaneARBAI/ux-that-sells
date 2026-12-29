@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.18.0
+- SELL-30 trial before the final decision, SELL-31 customers finish the product; FB-03 enriched
+
 ## 1.17.1
 - Add evidence on skeleton timing tests and shared-element transitions
 

@@ -1,6 +1,6 @@
 # Pattern index
 
-Generated from the pattern files. 169 patterns.
+Generated from the pattern files. 171 patterns.
 
 ## checkout.md
 
@@ -189,6 +189,8 @@ Generated from the pattern files. 169 patterns.
 | SELL-27 | Show what a real deadline will cost, not only what it gives | Reminders, carts, welcome offers and bookings with a genuine expiry date or a limited real stock. | research |
 | SELL-28 | List the richest real option first when options sit side by side | Price lists, plans, menus, boxes or bundles shown in a row or a horizontal carousel. | research |
 | SELL-29 | Let people say no in plain words | Discount pop-ups, newsletter prompts, upsells, cookie and permission requests: any offer with a decline button. | research |
+| SELL-30 | Let people live with it before the decision is final | Clothing, furniture, equipment, software, subscriptions: anything people hesitate over because they cannot judge it from a page. | research |
+| SELL-31 | Let customers finish the product themselves | Gifts, boxes, meals, furniture, prints, plans: products that can be composed or personalized. | research |
 
 ## visual.md
 

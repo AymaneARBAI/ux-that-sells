@@ -380,3 +380,28 @@
 **Check:** Read the decline text aloud to a customer: would they feel respected?
 **Evidence:** research · [Mathur et al., *Dark Patterns at Scale*](https://arxiv.org/abs/1907.07032) (Princeton, CSCW 2019) found confirmshaming on 164 shopping sites, most often in pop-ups trading an email for a discount. Luguri & Strahilevitz (Journal of Legal Analysis, 2021) found it can raise acceptance in the short term: it is a dark pattern, not a proven loss of sales, so the case rests on trust and regulation.
 
+## SELL-30 — Let people live with it before the decision is final
+**When:** Clothing, furniture, equipment, software, subscriptions: anything people hesitate over because they cannot judge it from a page.
+**Problem:** Before purchase, the shopper only sees the cost. People value a thing more once it is theirs, and a page alone cannot give that feeling.
+**Do:**
+- Offer a real trial or a home try-on, with the length stated next to the price ("Try it at home for 30 days").
+- Say what a return involves in the same place: who pays, how long it takes, when the money comes back.
+- For software, let people keep the work they made during the trial, whatever they decide.
+- Remind them before the trial ends, with the date and a one-step way to stop.
+**Avoid:** Trials that convert silently, return costs revealed after delivery, a return form harder to find than the order button.
+**Build:** Trial length and return terms as text on the product page and in the confirmation email; a return started from the order page without calling; the end date as `<time datetime>`.
+**Check:** Can a customer send it back, or cancel, in the same number of steps it took to order?
+**Evidence:** research · [Kahneman, Knetsch & Thaler, *Experimental Tests of the Endowment Effect and the Coase Theorem*](https://doi.org/10.1086/261737) (Journal of Political Economy, 1990): people given a mug asked for about $7 to part with it, while those without one offered about $3. This is a lab result on ownership, not a measured effect of free trials: test it, and count returns.
+
+## SELL-31 — Let customers finish the product themselves
+**When:** Gifts, boxes, meals, furniture, prints, plans: products that can be composed or personalized.
+**Problem:** A ready-made item is easy to compare on price alone. A thing the customer helped make is worth more to them.
+**Do:**
+- Give a small, real part to do: choose the three jars, write the card, place the photo.
+- Start from a good default, so that nobody faces an empty builder.
+- Show the result after each choice, with the price up to date.
+- Keep it short enough to finish in one sitting, and save it if they leave.
+**Avoid:** Long configurators, choices that change nothing, losing the creation at login or checkout.
+**Build:** Real form controls (radio groups, text fields) next to the preview; announce price changes with `aria-live="polite"`; store the draft locally until the order.
+**Check:** Do people who start the builder finish it? If many stop, remove a step.
+**Evidence:** research · [Norton, Mochon & Ariely, *The IKEA effect: When labor leads to love*](https://doi.org/10.1016/j.jcps.2011.08.002) (Journal of Consumer Psychology, 2012): people bid 63% more for a plain storage box they had assembled than for the same box already built. The effect disappeared when they failed to finish.
