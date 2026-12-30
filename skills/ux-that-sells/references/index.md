@@ -1,6 +1,6 @@
 # Pattern index
 
-Generated from the pattern files. 175 patterns.
+Generated from the pattern files. 176 patterns.
 
 ## checkout.md
 
@@ -68,6 +68,7 @@ Generated from the pattern files. 175 patterns.
 | FB-17 | Show what can be clicked before the click | Clickable cards, product tiles, list rows, images that open something. | research |
 | FB-18 | Let a changed number count to its new value | Loyalty points, balances, totals, scores, stock levels, statistics that update while people watch. | research |
 | FB-19 | Show that someone is on the other side of a chat | Contact chat on a business site, support, booking by message, marketplace conversations. | research |
+| FB-20 | Show people their place in the line, and who is really behind them | Virtual queues, ticket launches, support lines, click and collect at busy hours, waiting lists. | research |
 
 ## forms.md
 

@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.20.0
+- Add FB-20 (place in line), extend VIS-20 (keep frequent buttons in place)
+
 ## 1.19.0
 - Four new selling patterns: free as a signal, the middle position, honest framing, fees that read as prices
 

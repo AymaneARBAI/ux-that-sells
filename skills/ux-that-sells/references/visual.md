@@ -250,10 +250,11 @@
 - Give each action one look, one label and one place: same color, shape, wording and position relative to the price.
 - Use that same component on product pages, in lists, in the cart and in emails.
 - Follow the placements people know from other sites (cart at top right, logo back to home).
+- In a redesign, change the decoration first and leave the button regular customers press most where it was.
 **Avoid:** Restyling per page, synonyms for one action, the main action as a plain link, color tests per page that leave nothing matching.
 **Build:** One button component with its variants defined once in the design system; labels in a shared string file; visual regression tests to catch one-off styles.
 **Check:** Screenshot the main action on five different page types: are look, words and placement identical?
-**Evidence:** practice · Jakob's law: people spend most of their time on other sites and expect yours to work the same way ([Nielsen Norman Group](https://www.nngroup.com/articles/end-of-web-design/)). See VIS-01 and FB-02.
+**Evidence:** practice · Jakob's law: people spend most of their time on other sites and expect yours to work the same way ([Nielsen Norman Group](https://www.nngroup.com/articles/end-of-web-design/)). Habits lean on familiar surroundings: in a cinema, people used to eating popcorn there ate as much of it stale as fresh, but not in a meeting room ([Neal, Wood, Wu & Kurlander, 2011](https://doi.org/10.1177/0146167211419863)); carrying this over to interfaces is our reading. See VIS-01 and FB-02.
 
 ## VIS-21 — Show a schedule as a real week
 **When:** Booking pages for hairdressers, clinics, classes, rentals; staff planning; any list of time slots.

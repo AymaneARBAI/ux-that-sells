@@ -245,3 +245,16 @@
 **Build:** Send typing events with a short timeout; an `aria-live="polite"` log for new messages; respect `prefers-reduced-motion` by fading instead of sliding; timestamps and a delivered/read state.
 **Check:** Send a message from the site: within a few seconds, do you know whether a person has seen it and when an answer will come?
 **Evidence:** research · Across 1.25 million inbound sales leads, firms that responded within an hour were nearly seven times as likely to qualify the lead as those that responded later ([Oldroyd, McElheran & Elkington, 2011, *Harvard Business Review*](https://hbr.org/2011/03/the-short-life-of-online-sales-leads)).
+
+## FB-20 — Show people their place in the line, and who is really behind them
+**When:** Virtual queues, ticket launches, support lines, click and collect at busy hours, waiting lists.
+**Problem:** Online, a person who waits sees nobody. With no place, no movement and no company, leaving costs nothing.
+**Do:**
+- Give the position as a number, and update it as soon as it changes.
+- Say how many are ahead first; add how many are waiting behind when that number is real.
+- Give an estimated time as a range, and offer to notify the person so they can leave the screen.
+- Keep the place through a reload, a lost connection or a locked phone, and say so.
+**Avoid:** Invented crowds, a position that moves backward without explanation, a line shown when there is no wait, using the count to pressure people into buying.
+**Build:** Position from the server, never computed in the browser; a token stored so the place survives a reload; an `aria-live="polite"` region that announces meaningful changes, not every tick; no looping animation under `prefers-reduced-motion`.
+**Check:** Join the line, close the tab, come back: is your place still there, and does the number behind you match the server?
+**Evidence:** research · [Zhou & Soman, *Looking Back*](https://doi.org/10.1086/346247) (Journal of Consumer Research, 2003): as the number of people behind grew, those waiting felt better and were less likely to leave. The study covers queues in general; showing the count on a site is our application. See FB-03 for shorter waits.
