@@ -1,6 +1,6 @@
 # Pattern index
 
-Generated from the pattern files. 171 patterns.
+Generated from the pattern files. 175 patterns.
 
 ## checkout.md
 
@@ -191,6 +191,10 @@ Generated from the pattern files. 171 patterns.
 | SELL-29 | Let people say no in plain words | Discount pop-ups, newsletter prompts, upsells, cookie and permission requests: any offer with a decline button. | research |
 | SELL-30 | Let people live with it before the decision is final | Clothing, furniture, equipment, software, subscriptions: anything people hesitate over because they cannot judge it from a page. | research |
 | SELL-31 | Let customers finish the product themselves | Gifts, boxes, meals, furniture, prints, plans: products that can be composed or personalized. | research |
+| SELL-32 | Treat "free" as a strong signal, and keep it clean | Free delivery thresholds, samples, gifts with purchase, free tiers. | research |
+| SELL-33 | Among near-identical options, give the middle to the best one | Short lists or rows of similar items: scents, colors, bundles, time slots. | research |
+| SELL-34 | State the good share, and keep the full figure within reach | Composition, success rates, availability, satisfaction, anything expressed as a percentage. | research |
+| SELL-35 | Before charging for bad behavior, ask if it will read as a price | Late returns, missed appointments, late pick-ups, last-minute changes. | research |
 
 ## visual.md
 

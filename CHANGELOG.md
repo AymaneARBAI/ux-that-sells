@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.19.0
+- Four new selling patterns: free as a signal, the middle position, honest framing, fees that read as prices
+
 ## 1.18.0
 - SELL-30 trial before the final decision, SELL-31 customers finish the product; FB-03 enriched
 

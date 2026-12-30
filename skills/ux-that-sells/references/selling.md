@@ -405,3 +405,51 @@
 **Build:** Real form controls (radio groups, text fields) next to the preview; announce price changes with `aria-live="polite"`; store the draft locally until the order.
 **Check:** Do people who start the builder finish it? If many stop, remove a step.
 **Evidence:** research · [Norton, Mochon & Ariely, *The IKEA effect: When labor leads to love*](https://doi.org/10.1016/j.jcps.2011.08.002) (Journal of Consumer Psychology, 2012): people bid 63% more for a plain storage box they had assembled than for the same box already built. The effect disappeared when they failed to finish.
+
+## SELL-32 — Treat "free" as a strong signal, and keep it clean
+**When:** Free delivery thresholds, samples, gifts with purchase, free tiers.
+**Problem:** Free is not just a very low price: it can pull people away from the option that suits them better, and a hidden condition turns the pleasure into distrust.
+**Do:**
+- Make the free thing useful on its own, and say in the same line what it depends on.
+- Next to a free option, state what the paid one adds, in one plain sentence.
+- Prefer one clearly free element (delivery, a sample) to several tiny discounts.
+**Avoid:** "Free" with a card required and no mention of it, a gift added to the cart that starts a paid plan, raising the price to fund the gift.
+**Build:** The condition as text beside the word "free", not in a footnote or tooltip; show the 0 line in the order summary; announce a reached threshold with `role="status"`.
+**Check:** Would the customer still call it free after reading the receipt?
+**Evidence:** research · [Shampanier, Mazar & Ariely, *Zero as a Special Price*](https://doi.org/10.1287/mksc.1060.0254) (Marketing Science, 2007): with the price gap between two products kept constant, far more people chose the cheaper one once it cost nothing, and far fewer chose the better one.
+
+## SELL-33 — Among near-identical options, give the middle to the best one
+**When:** Short lists or rows of similar items: scents, colors, bundles, time slots.
+**Problem:** When nothing separates the options, position helps decide, and the ends of the list are weak places for the item you would recommend.
+**Do:**
+- In a short set of similar items, place the one you honestly recommend in the center, and say why in a few words.
+- Keep a meaningful order when there is one: price, size, date or alphabet comes first.
+- Reorder from real results, not from what is overstocked.
+**Avoid:** Breaking a sorted list to push an item, a "most popular" badge without the numbers behind it.
+**Build:** Put the order in the data, so that DOM, keyboard and screen order match; do not reposition with CSS `order`. For descending price rows, see SELL-28.
+**Check:** With labels hidden, is the order still explainable to a customer?
+**Evidence:** research · [Rodway, Schepman & Lambert, *Preferring the One in the Middle*](https://doi.org/10.1002/acp.1812) (Applied Cognitive Psychology, 2012): people picking among five items, including identical pairs of socks hung vertically, favored the center. Placing a best offer there is an inference, so test it.
+
+## SELL-34 — State the good share, and keep the full figure within reach
+**When:** Composition, success rates, availability, satisfaction, anything expressed as a percentage.
+**Problem:** The same fact reads better or worse depending on which side is named, so a clumsy label can make a good product look poor.
+**Do:**
+- Lead with the share the customer wants: "80% cotton", "9 orders in 10 arrive the next day".
+- Give the other side too when it affects health, money or safety.
+- Use the same framing for every product being compared.
+**Avoid:** Positive wording that hides a risk or a fee, switching the framing between your product and a competitor's.
+**Build:** Store the raw value once and generate both wordings from it; keep the complete composition as text on the product page.
+**Check:** If the sentence were flipped, would the customer feel misled?
+**Evidence:** research · [Levin & Gaeth, *How Consumers Are Affected by the Framing of Attribute Information*](https://doi.org/10.1086/209174) (Journal of Consumer Research, 1988): beef described by its lean share was rated better than the same beef described by its fat share. The gap shrank after tasting: wording does not rescue a weak product.
+
+## SELL-35 — Before charging for bad behavior, ask if it will read as a price
+**When:** Late returns, missed appointments, late pick-ups, last-minute changes.
+**Problem:** A small fee can replace a sense of obligation with a tariff: people pay it and stop feeling late.
+**Do:**
+- Start with what prevents the problem: a dated reminder, one-tap rescheduling, a note about who is waiting.
+- If a fee is needed, cover the real cost, and show it before booking.
+- Watch the behavior itself after launch, not only the fees collected.
+**Avoid:** A symbolic fee, a surprise charge after the fact, assuming that removing the fee restores the old habits.
+**Build:** The rule and amount as text above the confirm button; reminder with reschedule and cancel links; a log of late cases before and after.
+**Check:** Did lateness fall, or did it only become paid?
+**Evidence:** research · [Gneezy & Rustichini, *A Fine Is a Price*](https://doi.org/10.1086/468061) (The Journal of Legal Studies, 2000): in daycare centers that introduced a fine for late pick-up, lateness increased, and it did not drop back when the fine was removed.
